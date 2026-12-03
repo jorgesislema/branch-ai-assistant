@@ -1,0 +1,41 @@
+id_empleado,id_sucursal,nombre_completo,cedula,cargo,departamento,fecha_ingreso,salario_base,tipo_contrato,email,telefono,estado,creado_en
+1,1,María Fernanda López Rivadeneira,1712345678,Gerente General,Gerencia,2022-01-10,1800.00,Tiempo completo,m.lopez@tecnologiaandina.ec,+593998765401,Activo,2022-01-10
+2,1,Carlos Eduardo Morales Vera,1723456789,Subgerente,Gerencia,2022-01-15,1350.00,Tiempo completo,c.morales@tecnologiaandina.ec,+593998765402,Activo,2022-01-15
+3,1,Ana Patricia Jiménez Torres,1734567890,Contadora Senior,Contabilidad,2022-02-01,1200.00,Tiempo completo,a.jimenez@tecnologiaandina.ec,+593998765403,Activo,2022-02-01
+4,1,Luis Alberto Salazar Peña,1745678901,Técnico Senior,Técnico,2022-02-15,850.00,Tiempo completo,l.salazar@tecnologiaandina.ec,+593998765404,Activo,2022-02-15
+5,1,Gabriela Sofía Herrera Muñoz,1756789012,Técnico,Técnico,2022-03-01,720.00,Tiempo completo,g.herrera@tecnologiaandina.ec,+593998765405,Activo,2022-03-01
+6,1,Juan Sebastián Reyes Castillo,1767890123,Técnico,Técnico,2022-04-10,720.00,Tiempo completo,j.reyes@tecnologiaandina.ec,+593998765406,Activo,2022-04-10
+7,1,Verónica Alejandra Paredes Silva,1778901234,Administrativo,Administración,2022-03-15,650.00,Tiempo completo,v.paredes@tecnologiaandina.ec,+593998765407,Activo,2022-03-15
+8,1,Diego Armando Flores Ortiz,1789012345,Vendedor Senior,Ventas,2022-05-01,620.00,Tiempo completo,d.flores@tecnologiaandina.ec,+593998765408,Activo,2022-05-01
+9,1,Carmen Lucía Vega Andrade,1790123456,Recepcionista,Recepción,2022-06-01,470.00,Tiempo completo,c.vega@tecnologiaandina.ec,+593998765409,Activo,2022-06-01
+10,1,José Miguel Guamán Poma,1701234567,Conserje,Limpieza,2022-07-01,470.00,Tiempo completo,j.guaman@tecnologiaandina.ec,+593998765410,Activo,2022-07-01
+11,2,Roberto Carlos Mendoza Solís,0912345678,Gerente Regional,Gerencia,2022-01-20,1650.00,Tiempo completo,r.mendoza@tecnologiaandina.ec,+593998765411,Activo,2022-01-20
+12,2,Patricia Isabel Cedeño Zambrano,0923456789,Contadora,Contabilidad,2022-02-10,1100.00,Tiempo completo,p.cedeno@tecnologiaandina.ec,+593998765412,Activo,2022-02-10
+13,2,Fernando Javier Alcivar Bazurto,0934567890,Técnico Senior,Técnico,2022-03-01,820.00,Tiempo completo,f.alcivar@tecnologiaandina.ec,+593998765413,Activo,2022-03-01
+14,2,María José Macías Intriago,0945678901,Técnico,Técnico,2022-04-15,700.00,Tiempo completo,mj.macias@tecnologiaandina.ec,+593998765414,Activo,2022-04-15
+15,2,Andrés Felipe Villacís Choez,0956789012,Técnico,Técnico,2022-05-20,700.00,Tiempo completo,a.villacis@tecnologiaandina.ec,+593998765415,Activo,2022-05-20
+16,2,Sandra Lorena Briones Arteaga,0967890123,Administrativo,Administración,2022-04-01,620.00,Tiempo completo,s.briones@tecnologiaandina.ec,+593998765416,Activo,2022-04-01
+17,2,Ricardo Antonio Caicedo Preciado,0978901234,Vendedor,Ventas,2022-06-10,550.00,Tiempo completo,r.caicedo@tecnologiaandina.ec,+593998765417,Activo,2022-06-10
+18,2,Liliana Beatriz Moreira Vera,0989012345,Recepcionista,Recepción,2022-07-15,470.00,Tiempo completo,l.moreira@tecnologiaandina.ec,+593998765418,Activo,2022-07-15
+19,2,Manuel de Jesús Santana Ruiz,0990123456,Conserje,Limpieza,2022-08-01,470.00,Tiempo completo,m.santana@tecnologiaandina.ec,+593998765419,Activo,2022-08-01
+20,3,Rosa Elena Orellana Cárdenas,0112345678,Gerente de Sucursal,Gerencia,2022-02-01,1500.00,Tiempo completo,r.orellana@tecnologiaandina.ec,+593998765420,Activo,2022-02-01
+21,3,Julio César Pinos Bermeo,0123456789,Contador,Contabilidad,2022-03-10,1050.00,Tiempo completo,j.pinos@tecnologiaandina.ec,+593998765421,Activo,2022-03-10
+22,3,Katherine Estefanía Serrano Loja,0134567890,Técnico,Técnico,2022-04-20,700.00,Tiempo completo,k.serrano@tecnologiaandina.ec,+593998765422,Activo,2022-04-20
+23,3,Pablo Esteban Delgado Cordero,0145678901,Técnico,Técnico,2022-05-15,700.00,Tiempo completo,p.delgado@tecnologiaandina.ec,+593998765423,Activo,2022-05-15
+24,3,María Belén Astudillo Carrión,0156789012,Administrativo,Administración,2022-06-01,600.00,Tiempo completo,mb.astudillo@tecnologiaandina.ec,+593998765424,Activo,2022-06-01
+25,3,Fabián Alejandro Vázquez Quezada,0167890123,Vendedor,Ventas,2022-07-10,540.00,Tiempo completo,f.vazquez@tecnologiaandina.ec,+593998765425,Activo,2022-07-10
+26,3,Andrea Carolina Molina Palacios,0178901234,Recepcionista,Recepción,2022-08-15,470.00,Tiempo completo,a.molina@tecnologiaandina.ec,+593998765426,Activo,2022-08-15
+27,3,Luis Enrique Toledo Sánchez,0189012345,Conserje,Limpieza,2022-09-01,470.00,Tiempo completo,l.toledo@tecnologiaandina.ec,+593998765427,Activo,2022-09-01
+28,4,Miguel Ángel Bustamante Rivas,0923456701,Gerente de Operaciones,Gerencia,2022-04-15,1450.00,Tiempo completo,m.bustamante@serviciosdelpacifico.ec,+593998765428,Activo,2022-04-15
+29,4,Evelyn Tatiana Cevallos Vera,0934567802,Contadora,Contabilidad,2022-05-01,1000.00,Tiempo completo,e.cevallos@serviciosdelpacifico.ec,+593998765429,Activo,2022-05-01
+30,4,Javier Alejandro Pino Zambrano,0945678903,Técnico Senior,Técnico,2022-06-10,780.00,Tiempo completo,j.pino@serviciosdelpacifico.ec,+593998765430,Activo,2022-06-10
+31,4,Natalia Soledad Anchundia Cedeño,0956789004,Técnico,Técnico,2022-07-20,680.00,Tiempo completo,n.anchundia@serviciosdelpacifico.ec,+593998765431,Activo,2022-07-20
+32,4,Raúl Fernando Toala Mendoza,0967890105,Administrativo,Administración,2022-08-01,580.00,Tiempo completo,r.toala@serviciosdelpacifico.ec,+593998765432,Activo,2022-08-01
+33,4,Luz María Quijije Arteaga,0978901206,Recepcionista,Recepción,2022-09-15,470.00,Tiempo completo,lm.quijije@serviciosdelpacifico.ec,+593998765433,Activo,2022-09-15
+34,4,Washington Patricio Gracia Solórzano,0989012307,Conserje,Limpieza,2022-10-01,470.00,Tiempo completo,w.gracia@serviciosdelpacifico.ec,+593998765434,Activo,2022-10-01
+35,5,Franklin Geovanny Rodríguez Zamora,1312345678,Gerente de Sucursal,Gerencia,2022-06-01,1400.00,Tiempo completo,f.rodriguez@serviciosdelpacifico.ec,+593998765435,Activo,2022-06-01
+36,5,Mónica Patricia Bravo Alcívar,1323456789,Contadora,Contabilidad,2022-07-15,980.00,Tiempo completo,m.bravo@serviciosdelpacifico.ec,+593998765436,Activo,2022-07-15
+37,5,Edwin Patricio Saltos Chica,1334567890,Técnico,Técnico,2022-08-10,680.00,Tiempo completo,e.saltos@serviciosdelpacifico.ec,+593998765437,Activo,2022-08-10
+38,5,Tatiana Mercedes Cedeño Macías,1345678901,Administrativo,Administración,2022-09-20,560.00,Tiempo completo,t.cedeno@serviciosdelpacifico.ec,+593998765438,Activo,2022-09-20
+39,5,Roberto Carlos Vera Pico,1356789012,Recepcionista,Recepción,2022-10-15,470.00,Tiempo completo,r.vera@serviciosdelpacifico.ec,+593998765439,Activo,2022-10-15
+40,5,Jaime Antonio Delgado Macías,1367890123,Conserje,Limpieza,2022-11-01,470.00,Medio tiempo,j.delgado@serviciosdelpacifico.ec,+593998765440,Activo,2022-11-01
