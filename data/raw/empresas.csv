@@ -1,0 +1,4 @@
+id_empresa,nombre,identificacion_fiscal,pais,moneda,telefono,email,activa,creado_en,actualizado_en
+1,Tecnología Andina S.A.,1792345678001,Ecuador,USD,+59322345678,contacto@tecnologiaandina.ec,1,2026-01-15,2026-12-03
+2,Servicios del Pacífico Ltda.,0992876543001,Ecuador,USD,+59342987654,info@serviciosdelpacifico.ec,1,2026-03-10,2026-11-28
+3,Comercial Sierra Azul S.A.,0192456789001,Ecuador,USD,+59372345987,ventas@sierraazul.ec,0,2025-06-20,2026-09-15
