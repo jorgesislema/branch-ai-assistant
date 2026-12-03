@@ -1,0 +1,1366 @@
+{
+ "empresas": {
+  "primary_key": "id_empresa",
+  "columns": [
+   {
+    "name": "id_empresa",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "nombre",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "identificacion_fiscal",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "pais",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "moneda",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "telefono",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "email",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "activa",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "actualizado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "sucursales": {
+  "primary_key": "id_sucursal",
+  "columns": [
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_empresa",
+    "type": "integer",
+    "required": true,
+    "references": "empresas",
+    "classification": "internal"
+   },
+   {
+    "name": "nombre",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "direccion",
+    "type": "text",
+    "required": true,
+    "classification": "confidential"
+   },
+   {
+    "name": "ciudad",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "provincia",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "pais",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "telefono",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "whatsapp",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "email",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "horario",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "latitud",
+    "type": "number",
+    "required": true,
+    "classification": "confidential"
+   },
+   {
+    "name": "longitud",
+    "type": "number",
+    "required": true,
+    "classification": "confidential"
+   },
+   {
+    "name": "activa",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "actualizado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "servicios": {
+  "primary_key": "id_servicio",
+  "columns": [
+   {
+    "name": "id_servicio",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "nombre",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "descripcion",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "categoria",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Capacitación",
+     "Consultoría",
+     "Instalación",
+     "Logística",
+     "Mantenimiento",
+     "Soporte"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "unidad",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "GB",
+     "cámara",
+     "equipo",
+     "hora",
+     "persona",
+     "visita"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "precio_base",
+    "type": "number",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "moneda",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "duracion_minutos",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "activo",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "actualizado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ],
+  "overflow_column": "descripcion"
+ },
+ "sucursal_servicio": {
+  "primary_key": "id_sucursal_servicio",
+  "columns": [
+   {
+    "name": "id_sucursal_servicio",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "id_servicio",
+    "type": "integer",
+    "required": true,
+    "references": "servicios",
+    "classification": "internal"
+   },
+   {
+    "name": "precio_final",
+    "type": "number",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "disponibilidad",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Bajo reserva",
+     "Disponible",
+     "No disponible"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "capacidad_diaria",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "notas",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "activo",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "actualizado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "empleados": {
+  "primary_key": "id_empleado",
+  "columns": [
+   {
+    "name": "id_empleado",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "nombre_completo",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "cedula",
+    "type": "integer",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "cargo",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "departamento",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Administración",
+     "Contabilidad",
+     "Gerencia",
+     "Limpieza",
+     "Recepción",
+     "Técnico",
+     "Ventas"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_ingreso",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "salario_base",
+    "type": "number",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "tipo_contrato",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Medio tiempo",
+     "Tiempo completo"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "email",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "telefono",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "estado",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Activo"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "facturacion_clientes": {
+  "primary_key": "id_factura",
+  "columns": [
+   {
+    "name": "id_factura",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "id_servicio",
+    "type": "integer",
+    "required": true,
+    "references": "servicios",
+    "classification": "internal"
+   },
+   {
+    "name": "numero_factura",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_emision",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_vencimiento",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "cliente_nombre",
+    "type": "text",
+    "required": true,
+    "classification": "confidential"
+   },
+   {
+    "name": "cliente_ruc",
+    "type": "integer",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "cantidad",
+    "type": "integer",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "precio_unitario",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "subtotal",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "iva_porcentaje",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "iva",
+    "type": "number",
+    "required": true,
+    "classification": "confidential"
+   },
+   {
+    "name": "total",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "estado",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Pagada",
+     "Pendiente",
+     "Vencida"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_pago",
+    "type": "date",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "dias_cobro",
+    "type": "integer",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "metodo_pago",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Efectivo",
+     "Tarjeta",
+     "Transferencia"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "vendedor_id",
+    "type": "integer",
+    "required": true,
+    "references": "empleados",
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "compras_insumos": {
+  "primary_key": "id_compra",
+  "columns": [
+   {
+    "name": "id_compra",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_compra",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "proveedor",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "categoria",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Cafetería",
+     "Limpiedad",
+     "Limpieza",
+     "Oficina",
+     "Papelería",
+     "Tecnología"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "descripcion",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "cantidad",
+    "type": "integer",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "precio_unitario",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "monto_total",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "metodo_pago",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Efectivo",
+     "Tarjeta",
+     "Transferencia"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "factura_numero",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "estado",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Cancelado",
+     "Pagado",
+     "Pendiente"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "servicios_basicos": {
+  "primary_key": "id_registro",
+  "columns": [
+   {
+    "name": "id_registro",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "tipo_servicio",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Agua",
+     "Guardianía",
+     "Internet",
+     "Luz",
+     "Telefonía Celular",
+     "Telefonía Fija"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "periodo",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "año",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "mes",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "consumo",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "unidad",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Mbps",
+     "kWh",
+     "líneas",
+     "m3",
+     "servicio"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "tarifa_unitaria",
+    "type": "number",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "monto_total",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "estado",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Cancelado",
+     "Pagado",
+     "Pendiente"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_pago",
+    "type": "date",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "observaciones",
+    "type": "text",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "eventos_mantenimiento": {
+  "primary_key": "id_evento",
+  "columns": [
+   {
+    "name": "id_evento",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "tipo_evento",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Eléctrico",
+     "Internet",
+     "Mobiliario",
+     "Tubería"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "categoria",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Emergencia",
+     "Mantenimiento",
+     "Preventivo",
+     "Reparación"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "descripcion",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_inicio",
+    "type": "datetime",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_fin",
+    "type": "datetime",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "horas_parado",
+    "type": "number",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "costo_mano_obra",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "costo_materiales",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "costo_total",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "proveedor",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "cubrimiento_seguro",
+    "type": "integer",
+    "required": true,
+    "allowed": [
+     "0",
+     "1"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "gravedad",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Alta",
+     "Baja",
+     "Crítica",
+     "Media"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "estado",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "En proceso",
+     "Resuelto"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "observaciones",
+    "type": "text",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "inventario_equipos": {
+  "primary_key": "id_equipo",
+  "columns": [
+   {
+    "name": "id_equipo",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "tipo_equipo",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "marca",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "modelo",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "numero_serie",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "ubicacion_local",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_compra",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "costo_compra",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "vida_util_meses",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "estado",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Dado de baja",
+     "En reparación",
+     "Operativo"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "ultimo_mantenimiento",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "proximo_mantenimiento",
+    "type": "date",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "quejas_reclamos": {
+  "primary_key": "id_reclamo",
+  "columns": [
+   {
+    "name": "id_reclamo",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "id_servicio",
+    "type": "integer",
+    "required": true,
+    "references": "servicios",
+    "classification": "internal"
+   },
+   {
+    "name": "id_evento",
+    "type": "integer",
+    "required": false,
+    "references": "eventos_mantenimiento",
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_reclamo",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "cliente_nombre",
+    "type": "text",
+    "required": true,
+    "classification": "confidential"
+   },
+   {
+    "name": "cliente_contacto",
+    "type": "text",
+    "required": true,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "canal_recepcion",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Email",
+     "Presencial",
+     "Teléfono",
+     "WhatsApp"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "tipo_reclamo",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Atención",
+     "Calidad",
+     "Capacitación",
+     "Consultoría",
+     "Demora",
+     "Facturación",
+     "Instalación",
+     "Logística",
+     "Seguridad"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "descripcion",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "gravedad",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Alta",
+     "Baja",
+     "Media"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "estado",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Cerrado",
+     "En proceso",
+     "Recibido",
+     "Resuelto"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "fecha_resolucion",
+    "type": "date",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "dias_resolucion",
+    "type": "integer",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "solucion_aplicada",
+    "type": "text",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "satisfaccion_cliente",
+    "type": "number",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "costo_compensacion",
+    "type": "number",
+    "required": false,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "empleado_responsable",
+    "type": "integer",
+    "required": true,
+    "references": "empleados",
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
+ },
+ "asistencia_personal": {
+  "primary_key": "id_asistencia",
+  "columns": [
+   {
+    "name": "id_asistencia",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_empleado",
+    "type": "integer",
+    "required": true,
+    "references": "empleados",
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "fecha",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "dia_semana",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Domingo",
+     "Jueves",
+     "Lunes",
+     "Martes",
+     "Miércoles",
+     "Sábado",
+     "Viernes"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "tipo_jornada",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Feriado",
+     "Fin de Semana",
+     "Licencia Maternidad",
+     "Normal",
+     "Permiso",
+     "Reposo Médico",
+     "Trabajo Fin de Semana",
+     "Vacaciones"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "estado",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "Falta",
+     "Justificado",
+     "No Laborable",
+     "Presente",
+     "Tardanza"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "hora_entrada",
+    "type": "time",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "hora_salida",
+    "type": "time",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "inicio_almuerzo",
+    "type": "time",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "fin_almuerzo",
+    "type": "time",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "minutos_almuerzo",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "horas_programadas",
+    "type": "number",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "horas_trabajadas",
+    "type": "number",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "horas_extra",
+    "type": "number",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "horas_ausencia",
+    "type": "number",
+    "required": true,
+    "classification": "internal",
+    "min": 0
+   },
+   {
+    "name": "minutos_tardanza",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "es_feriado",
+    "type": "integer",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "justificacion",
+    "type": "text",
+    "required": false,
+    "classification": "restricted",
+    "pii": true
+   },
+   {
+    "name": "aprobado_por",
+    "type": "text",
+    "required": false,
+    "classification": "internal"
+   },
+   {
+    "name": "observaciones",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ],
+  "headerless_sources": [
+   "personal_baja.csv"
+  ]
+ }
+}
