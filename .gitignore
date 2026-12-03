@@ -1,0 +1,81 @@
+# =====================================================================
+# Branch AI Assistant - archivos que NO se suben a git
+# Cada bloque dice por que. Para dejar de ignorar algo, borra su linea.
+# Ojo: .gitignore no afecta a archivos que git ya sigue (ver "git ls-files").
+# =====================================================================
+
+# ---- Entornos y archivos temporales de Python -----------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ---- Secretos: claves de IA, correo y administrador ------------------
+# .env.example SI se sube (es la plantilla, sin claves).
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Cosas que el programa crea al funcionar -------------------------
+# Base de datos con los datos del cliente (cedulas, salarios, RUC)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+# Archivos que sube el cliente
+data/uploads/
+# Informes en Word, PDF y Excel
+data/reports/
+# Copias de seguridad
+data/backups/
+# Filas rechazadas en la carga inicial
+data/quarantine/
+# Datos listos para Power BI (contienen datos del negocio)
+data/powerbi/
+*.pbix
+# Ancla de la bitacora (se genera en cada instalacion)
+data/audit_anchor.txt
+logs/
+*.log
+
+# ---- Datos de ejemplo ------------------------------------------------
+# data/raw y data/synthetic SI se suben: todos sus datos son ficticios.
+# Si algun dia se cargan datos REALES de una empresa, descomenta esta linea antes:
+# data/raw/
+# Resultado de la auditoria de datos (documento interno)
+data/audit_result.json
+
+# ---- Prompts y documentacion interna de construccion -----------------
+# Son para quien construye el programa, no para quien lo usa.
+docs/PROMPTS_*.md
+docs/AUDITORIA_DATOS.md
+# Trazabilidad: matriz de controles, modelo de amenazas, informe de entrega y capturas
+docs/COMPLIANCE_MATRIX.md
+docs/SECURITY.md
+docs/ENTREGA.md
+docs/capturas/
+docs/trazabilidad/
+
+# ---- Pruebas y herramientas de calidad -------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+
+# ---- Editor y sistema operativo --------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+# Archivo temporal que Excel crea al abrir un libro
+~$*
