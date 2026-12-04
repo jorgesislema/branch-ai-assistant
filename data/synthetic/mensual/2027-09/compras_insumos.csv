@@ -1,0 +1,11 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+191,1,2027-09-15,Supermaxi,Limpieza,Kit de limpieza general,5,18.01,90.05,Tarjeta,FAC-SU-6885,Pagado,2027-09-15
+192,1,2027-09-20,Supermaxi,Cafetería,Servilletas paquete 100,10,1.77,17.70,Tarjeta,FAC-SU-4717,Pagado,2027-09-20
+193,1,2027-09-20,Limpieza Total,Limpieza,Aspiradora industrial,1,284.54,284.54,Efectivo,FAC-LI-9132,Pagado,2027-09-20
+194,2,2027-09-15,Supermaxi,Limpieza,Kit de limpieza general,1,21.42,21.42,Efectivo,FAC-SU-8695,Pagado,2027-09-15
+195,3,2027-09-21,Supermaxi,Cafetería,Agua embotellada 625ml,2,0.45,0.90,Transferencia,FAC-SU-6297,Pagado,2027-09-21
+196,3,2027-09-07,TechSupply EC,Tecnología,Hubs USB 4 puertos,1,15.09,15.09,Efectivo,FAC-TE-9663,Pagado,2027-09-07
+197,4,2027-09-03,Café Ecuador,Cafetería,Café molido 500g,20,7.34,146.80,Transferencia,FAC-CA-7586,Pagado,2027-09-03
+198,4,2027-09-17,Supermaxi,Limpieza,Detergente industrial,2,9.85,19.70,Transferencia,FAC-SU-5187,Pagado,2027-09-17
+199,5,2027-09-28,Supermaxi,Limpieza,Papel toalla rollo industrial,50,3.91,195.50,Efectivo,FAC-SU-1932,Pagado,2027-09-28
+200,5,2027-09-22,Kyper,Papelería,Tijeras de oficina,2,3.61,7.22,Tarjeta,FAC-KY-8080,Pagado,2027-09-22

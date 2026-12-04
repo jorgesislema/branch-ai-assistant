@@ -1,0 +1,55 @@
+id_asistencia,id_empleado,id_sucursal,fecha,dia_semana,tipo_jornada,estado,hora_entrada,hora_salida,inicio_almuerzo,fin_almuerzo,minutos_almuerzo,horas_programadas,horas_trabajadas,horas_extra,horas_ausencia,minutos_tardanza,es_feriado,justificacion,aprobado_por,observaciones,creado_en
+1,1,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+2,2,1,2026-01-05,Lunes,Normal,Presente,08:05,17:05,13:00,14:00,60,8.00,8.00,0.00,0.00,5,0,,,Llegó 5 minutos tarde pero recuperó al final,2026-01-05
+20,3,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+21,4,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+22,5,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+23,6,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+24,7,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+25,8,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+26,9,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+27,10,1,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+28,11,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+29,12,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+30,13,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+31,14,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+32,15,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+33,16,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+34,17,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+35,18,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+36,19,2,2026-01-05,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+37,20,3,2026-01-05,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Horario de Cuenca 9am-6pm,2026-01-05
+38,20,3,2026-01-06,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Horario de Cuenca 9am-6pm,2026-01-05
+39,21,3,2026-01-05,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Horario de Cuenca 9am-6pm,2026-01-05
+40,22,3,2026-01-05,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Horario de Cuenca 9am-6pm,2026-01-05
+41,23,3,2026-01-05,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+42,4,1,2026-01-06,Martes,Normal,Tardanza,08:30,17:30,13:00,14:00,60,8.00,8.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2026-01-06
+43,5,1,2026-01-06,Martes,Normal,Tardanza,08:15,17:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó los 15 min,2026-01-06
+44,8,1,2026-01-06,Martes,Normal,Tardanza,08:45,17:00,13:00,14:00,60,8.00,7.25,0.00,0.75,45,0,,,Tardanza grave,2026-01-06
+45,6,1,2026-01-07,Miércoles,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2026-01-07
+46,3,1,2026-01-07,Miércoles,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2026-01-07
+47,4,1,2026-01-08,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-05
+48,5,1,2026-01-09,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2026-01-09
+49,6,1,2026-01-10,Sábado,Fin de Semana,No Laborable,,,,,0,0.00,0.00,0.00,0.00,0,0,,,No laborable por contrato,2026-01-10
+50,6,1,2026-01-11,Domingo,Fin de Semana,No Laborable,,,,,0,0.00,0.00,0.00,0.00,0,0,,,No laborable por contrato,2026-01-10
+51,6,1,2026-01-12,Lunes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2026-01-12
+52,8,1,2026-01-12,Lunes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2026-01-12
+53,7,1,2026-01-12,Lunes,Permiso,Justificado,08:00,13:00,,,0,4.00,4.00,0.00,4.00,0,0,Permiso personal por trámite bancario,Carlos Eduardo Morales Vera,Media jornada por permiso,2026-01-12
+54,7,1,2026-01-13,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 1 de 15 días de vacaciones,2026-01-13
+54,7,1,2026-01-14,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 2 de 15 días de vacaciones,2026-01-14
+55,7,1,2026-01-15,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 3 de 15 días de vacaciones,2026-01-15
+56,7,1,2026-01-16,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 4 de 15 días de vacaciones,2026-01-16
+57,7,1,2026-01-17,Sábado,Fin de Semana,No Laborable,,,,,0,0.00,0.00,0.00,0.00,0,0,,,No laborable,2026-01-17
+58,7,1,2026-01-18,Domingo,Fin de Semana,No Laborable,,,,,0,0.00,0.00,0.00,0.00,0,0,,,No laborable,2026-01-18
+59,7,1,2026-01-19,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 5 de 15 días de vacaciones,2026-01-19
+60,7,1,2026-01-20,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 6 de 15 días de vacaciones,2026-01-19
+61,7,1,2026-01-21,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 7 de 15 días de vacaciones,2026-01-21
+62,7,1,2026-01-22,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 8 de 15 días de vacaciones,2026-01-22
+63,7,1,2026-01-23,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 9 de 15 días de vacaciones,2026-01-23
+64,7,1,2026-01-24,Sábado,Fin de Semana,No Laborable,,,,,0,0.00,0.00,0.00,0.00,0,0,,,No laborable,2026-01-24
+65,7,1,2026-01-25,Domingo,Fin de Semana,No Laborable,,,,,0,0.00,0.00,0.00,0.00,0,0,,,No laborable,2026-01-25
+66,7,1,2026-01-26,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 10 de 15 días de vacaciones,2026-01-26
+67,7,1,2026-01-27,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 11 de 15 días de vacaciones,2026-01-27
+68,7,1,2026-01-28,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 12 de 15 días de vacaciones,2026-01-28
+69,7,1,2026-01-29,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 13 de 15 días de vacaciones,2026-01-29
+70,7,1,2026-01-30,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Día 14 de 15 días de vacaciones,2026-01-30

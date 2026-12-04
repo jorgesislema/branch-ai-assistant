@@ -1,0 +1,101 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+1,1,2022-01-10,Kyper,Papelería,Resmas de papel A4,20,6.50,130.00,Transferencia,FAC-2022-0012,Pagado,2022-01-10
+2,1,2022-01-10,Kyper,Papelería,Bolígrafos azules,50,0.45,22.50,Transferencia,FAC-2022-0012,Pagado,2022-01-10
+3,2,2022-01-15,Megaoffice,Papelería,Carpetas colgantes,30,1.20,36.00,Transferencia,MGO-8834,Pagado,2022-01-15
+4,3,2022-01-20,Supermaxi,Limpieza,Kit de limpieza general,5,18.50,92.50,Tarjeta,FAC-SM-4521,Pagado,2022-01-20
+5,4,2022-01-25,Toner Express,Tecnología,Tóner HP 26A,3,75.00,225.00,Transferencia,TE-2022-0045,Pagado,2022-01-25
+6,5,2022-02-03,Café Ecuador,Cafetería,Café en grano 1kg,4,12.50,50.00,Efectivo,FE-00231,Pagado,2022-02-03
+7,1,2022-02-08,Supermaxi,Cafetería,Vasos descartables 8oz,500,0.08,40.00,Tarjeta,FAC-SM-4658,Pagado,2022-02-08
+8,2,2022-02-12,Limpieza Total,Limpieza,Detergente industrial,6,9.80,58.80,Transferencia,LT-7823,Pagado,2022-02-12
+9,3,2022-02-18,Kyper,Papelería,Post-it colores,20,2.50,50.00,Efectivo,FAC-2022-0089,Pagado,2022-02-18
+10,4,2022-02-22,TechSupply EC,Tecnología,Cables HDMI 2m,10,8.50,85.00,Transferencia,TSE-1123,Pagado,2022-02-22
+11,5,2022-03-05,Megaoffice,Oficina,Sillas ergonómicas,3,180.00,540.00,Transferencia,MGO-9102,Pagado,2022-03-05
+12,1,2022-03-10,Café Ecuador,Cafetería,Azúcar blanca 5kg,4,4.50,18.00,Efectivo,FE-00298,Pagado,2022-03-10
+13,2,2022-03-18,Kyper,Papelería,Resaltadores colores,40,0.75,30.00,Efectivo,FAC-2022-0156,Pagado,2022-03-18
+14,3,2022-03-25,Supermaxi,Limpieza,Jabas de limpieza,12,3.20,38.40,Tarjeta,FAC-SM-4901,Pagado,2022-03-25
+15,4,2022-04-02,Toner Express,Tecnología,Tóner Brother TN-2420,2,65.00,130.00,Transferencia,TE-2022-0178,Pagado,2022-04-02
+16,5,2022-04-10,Kyper,Papelería,Cuadernos ejecutivos,15,5.80,87.00,Transferencia,FAC-2022-0223,Pagado,2022-04-10
+17,1,2022-04-18,Limpieza Total,Limpieza,Desinfectante multiusos,8,6.50,52.00,Transferencia,LT-8456,Pagado,2022-04-18
+18,2,2022-04-25,Café Ecuador,Cafetería,Galletas surtidas,20,2.20,44.00,Efectivo,FE-00367,Pagado,2022-04-25
+19,3,2022-05-03,TechSupply EC,Tecnología,Mouses inalámbricos,5,18.00,90.00,Transferencia,TSE-1298,Pagado,2022-05-03
+20,4,2022-05-10,Megaoffice,Papelería,Grapadora industrial,2,28.00,56.00,Efectivo,MGO-9487,Pagado,2022-05-10
+21,5,2022-05-18,Supermaxi,Cafetería,Agua embotellada 625ml,100,0.45,45.00,Tarjeta,FAC-SM-5234,Pagado,2022-05-18
+22,1,2022-05-25,Kyper,Papelería,Clips metálicos caja 100,10,1.80,18.00,Efectivo,FAC-2022-0345,Pagado,2022-05-25
+23,2,2022-06-02,Toner Express,Tecnología,Tóner HP 85A,4,55.00,220.00,Transferencia,TE-2022-0312,Pagado,2022-06-02
+24,3,2022-06-10,Limpieza Total,Limpieza,Escobas industriales,4,12.50,50.00,Efectivo,LT-9123,Pagado,2022-06-10
+25,4,2022-06-18,Café Ecuador,Cafetería,Café molido 500g,8,6.50,52.00,Efectivo,FE-00445,Pagado,2022-06-18
+26,5,2022-06-25,Kyper,Papelería,Folders manila,50,0.35,17.50,Efectivo,FAC-2022-0478,Pagado,2022-06-25
+27,1,2022-07-05,Supermaxi,Limpieza,Papel toalla rollo industrial,24,3.80,91.20,Tarjeta,FAC-SM-5567,Pagado,2022-07-05
+28,2,2022-07-12,TechSupply EC,Tecnología,Teclados USB,5,22.00,110.00,Transferencia,TSE-1467,Pagado,2022-07-12
+29,3,2022-07-20,Megaoffice,Oficina,Escritorios ejecutivos,2,350.00,700.00,Transferencia,MGO-9812,Pagado,2022-07-20
+30,4,2022-07-28,Kyper,Papelería,Block de notas A5,30,1.50,45.00,Efectivo,FAC-2022-0612,Pagado,2022-07-28
+31,5,2022-08-05,Limpieza Total,Limpiedad,Guantes de látex caja 100,5,8.50,42.50,Efectivo,LT-10234,Pagado,2022-08-05
+32,1,2022-08-12,Toner Express,Tecnología,Tambor Brother DR-2400,1,95.00,95.00,Transferencia,TE-2022-0523,Pagado,2022-08-12
+33,2,2022-08-20,Café Ecuador,Cafetería,Cremora para café,6,3.20,19.20,Efectivo,FE-00578,Pagado,2022-08-20
+34,3,2022-08-28,Supermaxi,Cafetería,Servilletas paquete 100,15,1.80,27.00,Tarjeta,FAC-SM-5834,Pagado,2022-08-28
+35,4,2022-09-05,Kyper,Papelería,Tijeras de oficina,10,3.50,35.00,Efectivo,FAC-2022-0756,Pagado,2022-09-05
+36,5,2022-09-12,Megaoffice,Tecnología,Memorias USB 32GB,8,12.50,100.00,Transferencia,MGO-10234,Pagado,2022-09-12
+37,1,2022-09-20,Limpieza Total,Limpiedad,Limpiador de vidrios 1L,10,4.20,42.00,Transferencia,LT-11567,Pagado,2022-09-20
+38,2,2022-09-28,Supermaxi,Limpiedad,Bolsas de basura 50L,100,0.18,18.00,Tarjeta,FAC-SM-6123,Pagado,2022-09-28
+39,3,2022-10-06,TechSupply EC,Tecnología,Hubs USB 4 puertos,4,15.00,60.00,Transferencia,TSE-1689,Pagado,2022-10-06
+40,4,2022-10-14,Kyper,Papelería,Envelopes tamaño carta,200,0.12,24.00,Efectivo,FAC-2022-0889,Pagado,2022-10-14
+41,5,2022-10-22,Café Ecuador,Cafetería,Té surtido caja 100,3,18.50,55.50,Efectivo,FE-00678,Pagado,2022-10-22
+42,1,2022-11-01,Toner Express,Tecnología,Tóner HP 26A,3,75.00,225.00,Transferencia,TE-2022-0712,Pagado,2022-11-01
+43,2,2022-11-10,Megaoffice,Papelería,Agendas ejecutivas 2023,10,15.00,150.00,Transferencia,MGO-10789,Pagado,2022-11-10
+44,3,2022-11-18,Supermaxi,Limpiedad,Esponjas multiusos,20,0.85,17.00,Tarjeta,FAC-SM-6478,Pagado,2022-11-18
+45,4,2022-11-26,Limpiedad Total,Limpiedad,Trapeadores industriales,6,15.00,90.00,Efectivo,LT-12345,Pagado,2022-11-26
+46,5,2022-12-05,Kyper,Papelería,Lápices HB caja 12,15,2.20,33.00,Efectivo,FAC-2022-1012,Pagado,2022-12-05
+47,1,2022-12-14,Café Ecuador,Cafetería,Galletas navideñas,15,4.50,67.50,Efectivo,FE-00789,Pagado,2022-12-14
+48,2,2022-12-22,Supermaxi,Cafetería,Chocolate caliente 500g,6,7.80,46.80,Tarjeta,FAC-SM-6734,Pagado,2022-12-22
+49,1,2023-01-08,Kyper,Papelería,Resmas de papel A4,25,6.50,162.50,Transferencia,FAC-2023-0023,Pagado,2023-01-08
+50,2,2023-01-15,Megaoffice,Oficina,Papelera de oficina,8,18.00,144.00,Efectivo,MGO-11234,Pagado,2023-01-15
+51,3,2023-01-22,Toner Express,Tecnología,Tóner Canon 054,4,68.00,272.00,Transferencia,TE-2023-0045,Pagado,2023-01-22
+52,4,2023-02-01,Limpiedad Total,Limpiedad,Desinfectante multiusos,10,6.50,65.00,Transferencia,LT-13456,Pagado,2023-02-01
+53,5,2023-02-08,Supermaxi,Limpiedad,Paños de microfibra,25,2.80,70.00,Tarjeta,FAC-SM-6987,Pagado,2023-02-08
+54,1,2023-02-16,Café Ecuador,Cafetería,Café en grano 1kg,5,12.50,62.50,Efectivo,FE-00867,Pagado,2023-02-16
+55,2,2023-02-24,TechSupply EC,Tecnología,Audífonos USB,6,25.00,150.00,Transferencia,TSE-1834,Pagado,2023-02-24
+56,3,2023-03-05,Kyper,Papelería,Correctores líquidos,15,1.80,27.00,Efectivo,FAC-2023-0089,Pagado,2023-03-05
+57,4,2023-03-13,Megaoffice,Oficina,Lámparas de escritorio,5,42.00,210.00,Transferencia,MGO-11567,Pagado,2023-03-13
+58,5,2023-03-21,Supermaxi,Cafetería,Vasos descartables 8oz,600,0.08,48.00,Tarjeta,FAC-SM-7123,Pagado,2023-03-21
+59,1,2023-04-02,Toner Express,Tecnología,Tóner HP 26A,3,75.00,225.00,Transferencia,TE-2023-0234,Pagado,2023-04-02
+60,2,2023-04-10,Limpiedad Total,Limpiedad,Jabas de limpieza,15,3.20,48.00,Efectivo,LT-14567,Pagado,2023-04-10
+61,3,2023-04-18,Kyper,Papelería,Bolígrafos azules,60,0.45,27.00,Efectivo,FAC-2023-0178,Pagado,2023-04-18
+62,4,2023-04-26,Café Ecuador,Cafetería,Azúcar morena 5kg,4,5.20,20.80,Efectivo,FE-00945,Pagado,2023-04-26
+63,5,2023-05-04,TechSupply EC,Tecnología,Adaptadores HDMI-VGA,8,9.50,76.00,Transferencia,TSE-2012,Pagado,2023-05-04
+64,1,2023-05-14,Megaoffice,Oficina,Archivadores metálicos,2,280.00,560.00,Transferencia,MGO-11890,Pagado,2023-05-14
+65,2,2023-05-22,Supermaxi,Limpiedad,Detergente industrial,8,9.80,78.40,Tarjeta,FAC-SM-7456,Pagado,2023-05-22
+66,3,2023-06-01,Limpiedad Total,Limpiedad,Desinfectante multiusos,10,6.50,65.00,Transferencia,LT-15678,Pagado,2023-06-01
+67,4,2023-06-10,Kyper,Papelería,Resmas de papel A4,18,6.50,117.00,Transferencia,FAC-2023-0289,Pagado,2023-06-10
+68,5,2023-06-18,Café Ecuador,Cafetería,Café molido 500g,10,6.50,65.00,Efectivo,FE-01023,Pagado,2023-06-18
+69,1,2023-07-02,Toner Express,Tecnología,Tóner Brother TN-2420,2,65.00,130.00,Transferencia,TE-2023-0456,Pagado,2023-07-02
+70,2,2023-07-12,Kyper,Papelería,Post-it colores,25,2.50,62.50,Efectivo,FAC-2023-0378,Pagado,2023-07-12
+71,3,2023-07-22,Supermaxi,Cafetería,Agua embotellada 625ml,150,0.45,67.50,Tarjeta,FAC-SM-7789,Pagado,2023-07-22
+72,4,2023-08-01,TechSupply EC,Tecnología,Alfombrillas para mouse,12,5.50,66.00,Efectivo,TSE-2234,Pagado,2023-08-01
+73,5,2023-08-10,Megaoffice,Papelería,Carpetas colgantes,40,1.20,48.00,Transferencia,MGO-12234,Pagado,2023-08-10
+74,1,2023-08-20,Limpiedad Total,Limpiedad,Papel toalla rollo industrial,30,3.80,114.00,Transferencia,LT-16789,Pagado,2023-08-20
+75,2,2023-09-01,Café Ecuador,Cafetería,Galletas surtidas,25,2.20,55.00,Efectivo,FE-01123,Pagado,2023-09-01
+76,3,2023-09-10,Toner Express,Tecnología,Tóner HP 85A,5,55.00,275.00,Transferencia,TE-2023-0678,Pagado,2023-09-10
+77,4,2023-09-20,Kyper,Papelería,Resaltadores colores,50,0.75,37.50,Efectivo,FAC-2023-0512,Pagado,2023-09-20
+78,5,2023-10-02,Supermaxi,Limpiedad,Kit de limpieza general,6,18.50,111.00,Tarjeta,FAC-SM-8123,Pagado,2023-10-02
+79,1,2023-10-12,Megaoffice,Tecnología,Regletas de 6 tomas,8,12.50,100.00,Transferencia,MGO-12678,Pagado,2023-10-12
+80,2,2023-10-22,Limpiedad Total,Limpiedad,Bolsas de basura 50L,150,0.18,27.00,Efectivo,LT-17890,Pagado,2023-10-22
+81,3,2023-11-03,Café Ecuador,Cafetería,Té surtido caja 100,4,18.50,74.00,Efectivo,FE-01234,Pagado,2023-11-03
+82,4,2023-11-15,Kyper,Papelería,Cuadernos ejecutivos,20,5.80,116.00,Transferencia,FAC-2023-0645,Pagado,2023-11-15
+83,5,2023-11-28,TechSupply EC,Tecnología,Webcams HD 1080p,4,45.00,180.00,Transferencia,TSE-2567,Pagado,2023-11-28
+84,1,2024-01-10,Toner Express,Tecnología,Tóner HP 26A,4,75.00,300.00,Transferencia,TE-2024-0023,Pagado,2024-01-10
+85,2,2024-02-08,Megaoffice,Oficina,Sillas ergonómicas,4,195.00,780.00,Transferencia,MGO-13234,Pagado,2024-02-08
+86,3,2024-03-12,Supermaxi,Cafetería,Café en grano 1kg,6,13.50,81.00,Tarjeta,FAC-SM-8567,Pagado,2024-03-12
+87,4,2024-04-15,Limpiedad Total,Limpiedad,Aspiradora industrial,1,285.00,285.00,Transferencia,LT-18901,Pagado,2024-04-15
+88,5,2024-05-18,TechSupply EC,Tecnología,Docking station USB-C,3,85.00,255.00,Transferencia,TSE-2789,Pagado,2024-05-18
+89,1,2024-06-20,Kyper,Papelería,Resmas de papel A4,30,6.80,204.00,Transferencia,FAC-2024-0156,Pagado,2024-06-20
+90,2,2024-07-25,Toner Express,Tecnología,Tóner Canon 054,5,70.00,350.00,Transferencia,TE-2024-0312,Pagado,2024-07-25
+91,3,2024-09-10,Café Ecuador,Cafetería,Café molido 500g,12,7.00,84.00,Efectivo,FE-01456,Pagado,2024-09-10
+92,1,2025-02-15,Supermaxi,Limpiedad,Kit de limpieza general,8,20.50,164.00,Tarjeta,FAC-SM-9123,Pagado,2025-02-15
+93,2,2025-05-20,Megaoffice,Oficina,Escritorios ejecutivos,2,375.00,750.00,Transferencia,MGO-14567,Pagado,2025-05-20
+94,3,2025-08-28,TechSupply EC,Tecnología,Monitores 24" LED,4,185.00,740.00,Transferencia,TSE-3123,Pagado,2025-08-28
+95,4,2026-11-15,Kyper,Papelería,Resmas de papel A4,25,7.50,187.50,Transferencia,FAC-2026-0234,Pendiente,2026-11-15
+96,5,2026-11-20,Café Ecuador,Cafetería,Café en grano 1kg,6,14.50,87.00,Efectivo,FE-01789,Pendiente,2026-11-20
+97,1,2026-11-25,Toner Express,Tecnología,Tóner HP 26A,3,80.00,240.00,Transferencia,TE-2026-0456,Pendiente,2026-11-25
+98,2,2026-11-28,Supermaxi,Limpiedad,Detergente industrial,10,11.50,115.00,Tarjeta,FAC-SM-10234,Cancelado,2026-11-28
+99,3,2026-12-01,Limpiedad Total,Limpiedad,Desinfectante multiusos,12,7.80,93.60,Transferencia,LT-21234,Pendiente,2026-12-01
+100,4,2026-12-02,Megaoffice,Oficina,Papelera de oficina,10,20.00,200.00,Efectivo,MGO-15234,Pendiente,2026-12-02

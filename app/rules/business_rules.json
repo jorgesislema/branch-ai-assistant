@@ -1,0 +1,17 @@
+{
+  "_nota": "Reglas entre columnas del ETL. Avisos RULE_MISMATCH, no errores. Tolerancia para comparar decimales. Editable sin tocar codigo.",
+  "tolerancia": 0.011,
+  "reglas": [
+    {"id": "fac_subtotal", "tabla": "facturacion_clientes", "descripcion": "subtotal = cantidad x precio_unitario"},
+    {"id": "fac_total", "tabla": "facturacion_clientes", "descripcion": "total = subtotal + iva"},
+    {"id": "fac_iva", "tabla": "facturacion_clientes", "descripcion": "iva = subtotal x iva_porcentaje / 100"},
+    {"id": "com_monto", "tabla": "compras_insumos", "descripcion": "monto_total = cantidad x precio_unitario"},
+    {"id": "sb_monto", "tabla": "servicios_basicos", "descripcion": "monto_total = consumo x tarifa_unitaria (solo m3, kWh y líneas; Mbps y servicio son tarifa fija)"},
+    {"id": "ev_costo", "tabla": "eventos_mantenimiento", "descripcion": "costo_total = mano de obra + materiales"},
+    {"id": "ev_fechas", "tabla": "eventos_mantenimiento", "descripcion": "fecha_fin no puede ser antes de fecha_inicio"},
+    {"id": "ev_horas", "tabla": "eventos_mantenimiento", "descripcion": "horas_parado <= duración del evento"},
+    {"id": "fac_dias_cobro", "tabla": "facturacion_clientes", "descripcion": "dias_cobro = fecha_pago - fecha_emision"},
+    {"id": "rec_dias_resol", "tabla": "quejas_reclamos", "descripcion": "dias_resolucion = fecha_resolucion - fecha_reclamo"},
+    {"id": "fac_pagada_fecha", "tabla": "facturacion_clientes", "descripcion": "estado Pagada exige fecha_pago"}
+  ]
+}

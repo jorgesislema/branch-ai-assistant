@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informes - Branch AI Assistant</title>
+<link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/theme.css">
+</head>
+<body>
+<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
+<header class="barra">
+<button id="menu" aria-label="menu">☰</button>
+<nav><a href="/" data-i18n="app.inicio">Inicio</a> · <a href="/informes">Informes</a></nav>
+<span class="franja-vivo"><span id="punto" aria-hidden="true">●</span><span id="estado-vivo" data-i18n="vivo.conectando">Conectando…</span> <span id="hace"></span></span>
+<button id="tema" type="button">Claro/Oscuro</button>
+<button id="idioma" type="button">ES/EN</button>
+</header>
+<div style="display:flex">
+<aside class="lateral" id="lateral"><nav><a href="/resumen">Resumen</a><br><a href="/informes">Informes</a><br><a href="/auditoria">Auditoría</a></nav></aside>
+<main class="rejilla">
+<div class="c4" id="lista"></div>
+<div class="c8" id="editor" hidden>
+<h2 id="ed-titulo"></h2>
+<p>Estado: <span id="ed-estado"></span> · sha: <span id="ed-sha"></span></p>
+<textarea id="ed-texto" rows="20" style="width:100%"></textarea>
+<div id="ed-vista" class="panel"></div>
+<p><button id="b-guardar">Guardar</button> <button id="b-regenerar">Regenerar con IA</button> <button id="b-aprobar">Aprobar</button> <a id="b-exportar" href="#">Exportar</a> <button id="b-enviar">Enviar</button></p>
+<div id="envio" hidden></div>
+</div>
+</main>
+</div>
+<script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/ui.js" defer></script>
+<script src="/static/js/informes.js" defer></script>
+<script src="/static/js/campana.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+171,1,2027-07-16,Supermaxi,Cafetería,Café en grano 1kg,50,14.09,704.50,Transferencia,FAC-SU-9275,Pagado,2027-07-16
+172,1,2027-07-19,Limpieza Total,Limpieza,Aspiradora industrial,10,292.87,2928.70,Transferencia,FAC-LI-4398,Pagado,2027-07-19
+173,2,2027-07-26,Supermaxi,Cafetería,Chocolate caliente 500g,50,7.58,379.00,Efectivo,FAC-SU-4459,Pagado,2027-07-26
+174,2,2027-07-19,Café Ecuador,Cafetería,Té surtido caja 100,2,19.50,39.00,Transferencia,FAC-CA-3543,Pagado,2027-07-19
+175,2,2027-07-22,Limpieza Total,Limpieza,Limpiador de vidrios 1L,1,4.17,4.17,Transferencia,FAC-LI-5562,Pagado,2027-07-22
+176,3,2027-07-28,Limpieza Total,Limpieza,Desinfectante multiusos,1,6.73,6.73,Efectivo,FAC-LI-3725,Pagado,2027-07-28
+177,3,2027-07-06,TechSupply EC,Tecnología,Alfombrillas para mouse,50,5.67,283.50,Tarjeta,FAC-TE-5093,Pagado,2027-07-06
+178,4,2027-07-12,Kyper,Papelería,Resmas de papel A4,10,7.38,73.80,Efectivo,FAC-KY-7506,Pagado,2027-07-12
+179,4,2027-07-09,Kyper,Papelería,Correctores líquidos,10,1.80,18.00,Transferencia,FAC-KY-3172,Pagado,2027-07-09
+180,4,2027-07-22,Café Ecuador,Cafetería,Café molido 500g,2,6.63,13.26,Efectivo,FAC-CA-2842,Pagado,2027-07-22
+181,5,2027-07-12,TechSupply EC,Tecnología,Audífonos USB,10,24.58,245.80,Tarjeta,FAC-TE-7881,Pagado,2027-07-12
+182,5,2027-07-21,Café Ecuador,Cafetería,Café en grano 1kg,50,14.80,740.00,Efectivo,FAC-CA-5102,Pagado,2027-07-21
+183,5,2027-07-09,Kyper,Papelería,Correctores líquidos,50,1.84,92.00,Efectivo,FAC-KY-3669,Pagado,2027-07-09

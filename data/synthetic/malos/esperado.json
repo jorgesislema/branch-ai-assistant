@@ -1,0 +1,214 @@
+[
+ {
+  "file": "00_bueno.csv",
+  "table": "facturacion_clientes",
+  "can_commit": true,
+  "errors": [],
+  "warnings": []
+ },
+ {
+  "file": "01_fecha_mala.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "row": 4,
+    "column": "fecha_emision",
+    "code": "BAD_TYPE"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "02_falta_obligatorio.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "row": 3,
+    "column": "cliente_nombre",
+    "code": "MISSING_REQUIRED"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "03_sucursal_inexistente.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "row": 2,
+    "column": "id_sucursal",
+    "code": "FK_NOT_FOUND"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "04_id_repetido.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "row": 5,
+    "column": "id_factura",
+    "code": "DUPLICATE_PK"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "05_numero_en_letras.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "row": 6,
+    "column": "cantidad",
+    "code": "BAD_TYPE"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "06_cantidad_negativa.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "row": 2,
+    "column": "cantidad",
+    "code": "OUT_OF_RANGE"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "07_formula_en_texto.csv",
+  "can_commit": true,
+  "errors": [],
+  "warnings": [
+   {
+    "row": 3,
+    "column": "cliente_nombre",
+    "code": "FORMULA_LIKE"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "08_total_no_cuadra.csv",
+  "can_commit": true,
+  "errors": [],
+  "warnings": [
+   {
+    "row": 5,
+    "code": "RULE_MISMATCH"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "09_iva_viejo_2026.csv",
+  "can_commit": true,
+  "errors": [],
+  "warnings": [
+   {
+    "row": 2,
+    "code": "IVA_TARIFA"
+   }
+  ],
+  "note": "Regla nueva sugerida: desde 2024-04-01 el IVA general es 15%. Verificar con el SRI.",
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "10_falta_columna.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "code": "MISSING_COLUMN",
+    "column": "cliente_ruc"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "11_columnas_en_otro_orden.csv",
+  "can_commit": true,
+  "errors": [],
+  "warnings": [],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "12_punto_y_coma.csv",
+  "can_commit": true,
+  "errors": [],
+  "warnings": [],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "13_tildes_rotas.csv",
+  "can_commit": true,
+  "errors": [],
+  "warnings": [],
+  "note": "El programa debe guardar 'Cafetería de prueba' (arregla el texto)",
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "14_no_es_excel.xlsx",
+  "can_commit": false,
+  "errors": [
+   {
+    "code": "NOT_A_SPREADSHEET"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "15_sin_titulos.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "code": "UNKNOWN_TABLE"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "16_varios_errores.csv",
+  "can_commit": false,
+  "errors": [
+   {
+    "row": 2,
+    "column": "id_sucursal",
+    "code": "FK_NOT_FOUND"
+   },
+   {
+    "row": 4,
+    "column": "subtotal",
+    "code": "BAD_TYPE"
+   },
+   {
+    "row": 6,
+    "column": "cantidad",
+    "code": "MISSING_REQUIRED"
+   }
+  ],
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "17_excel_bueno.xlsx",
+  "can_commit": true,
+  "errors": [],
+  "warnings": [],
+  "note": "Fechas y numeros son celdas reales de Excel",
+  "table": "facturacion_clientes"
+ },
+ {
+  "file": "18_excel_fecha_texto.xlsx",
+  "can_commit": false,
+  "errors": [
+   {
+    "row": 3,
+    "column": "fecha_emision",
+    "code": "BAD_TYPE"
+   }
+  ],
+  "table": "facturacion_clientes"
+ }
+]

@@ -1,0 +1,7 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+91,1,1,,2027-02-15,Cliente de prueba 01,+593996526954,Teléfono,Calidad,Diagnóstico inicial incorrecto,Media,Resuelto,2027-02-17,2,Se realizó diagnóstico correctivo sin costo,4,0.00,3,2027-02-15
+92,2,11,,2027-02-12,Cliente de prueba 38,+593995600551,WhatsApp,Consultoría,Recomendaciones poco claras en informe de consultoría,Baja,Resuelto,2027-02-16,4,Se entregó informe corregido con ejemplos,3,25.00,17,2027-02-12
+93,2,5,,2027-02-12,Cliente de prueba 11,+593999226588,Email,Instalación,Cámaras no se integraron al sistema existente,Alta,Resuelto,2027-02-15,3,Se integró al sistema DVR existente sin costo,4,55.00,14,2027-02-12
+94,3,4,,2027-02-18,Cliente de prueba 52,+593987170028,Teléfono,Calidad,Equipo no quedó calibrado correctamente,Media,Resuelto,2027-02-22,4,Se realizó calibración adicional,4,25.00,24,2027-02-18
+95,4,4,,2027-02-04,Cliente de prueba 10,+593988070265,Email,Demora,Tiempo de espera excesivo en recepción,Media,Resuelto,2027-02-07,3,Se reforzó personal de recepción en hora pico,4,40.00,32,2027-02-04
+96,5,3,,2027-02-11,Cliente de prueba 37,+593996547099,Email,Logística,Equipo llegó con rayadura menor,Media,Resuelto,2027-02-15,4,Se pulió detalle estético sin costo,4,0.00,36,2027-02-11

@@ -1,0 +1,7 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+85,1,7,,2027-01-07,Cliente de prueba 03,+593999807002,WhatsApp,Demora,Sucursal sin agua caliente por rotura de tubería,Alta,Resuelto,2027-01-12,5,Se atendió desde otra sucursal y se compensó traslado,5,0.00,7,2027-01-07
+86,2,3,,2027-01-19,Cliente de prueba 46,+593986270949,WhatsApp,Instalación,Cámaras sin configuración de alertas,Alta,Resuelto,2027-01-23,4,Se configuraron alertas por movimiento,3,25.00,13,2027-01-19
+87,3,4,,2027-01-12,Cliente de prueba 43,+593997856406,Teléfono,Instalación,Cámara grababa solo de día,Media,Resuelto,2027-01-17,5,Se reconfiguró grabación 24 horas,4,55.00,20,2027-01-12
+88,4,11,,2027-01-22,Cliente de prueba 22,+593995265140,Teléfono,Calidad,Backup no verificó integridad de datos,Media,Resuelto,2027-01-25,3,Se verificó integridad y se entregó reporte,5,0.00,31,2027-01-22
+89,4,3,,2027-01-20,Cliente de prueba 68,+593981174407,Teléfono,Calidad,Router no cubría toda la oficina,Baja,Resuelto,2027-01-21,1,Se instaló repetidor WiFi sin costo,5,0.00,34,2027-01-20
+90,5,3,,2027-01-12,Cliente de prueba 01,+593993925110,Teléfono,Calidad,Red quedó sin segmentación de seguridad,Alta,Resuelto,2027-01-15,3,Se implementó VLAN de seguridad sin costo,3,0.00,40,2027-01-12

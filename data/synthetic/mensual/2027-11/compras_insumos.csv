@@ -1,0 +1,13 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+209,1,2027-11-23,Café Ecuador,Cafetería,Azúcar blanca 5kg,50,4.73,236.50,Tarjeta,FAC-CA-2126,Pagado,2027-11-23
+210,2,2027-11-11,Limpieza Total,Limpieza,Aspiradora industrial,50,284.47,14223.50,Tarjeta,FAC-LI-7249,Pagado,2027-11-11
+211,2,2027-11-18,Megaoffice,Oficina,Escritorios ejecutivos,20,385.20,7704.00,Efectivo,FAC-ME-6731,Pagado,2027-11-18
+212,2,2027-11-01,Kyper,Papelería,Clips metálicos caja 100,1,1.91,1.91,Transferencia,FAC-KY-1748,Pagado,2027-11-01
+213,3,2027-11-05,TechSupply EC,Tecnología,Audífonos USB,20,25.40,508.00,Transferencia,FAC-TE-9275,Pagado,2027-11-05
+214,3,2027-11-24,Café Ecuador,Cafetería,Azúcar blanca 5kg,2,4.46,8.92,Efectivo,FAC-CA-8456,Pagado,2027-11-24
+215,4,2027-11-09,Limpieza Total,Limpieza,Jabas de limpieza,10,3.32,33.20,Tarjeta,FAC-LI-9691,Pagado,2027-11-09
+216,4,2027-11-22,TechSupply EC,Tecnología,"Monitores 24"" LED",2,184.81,369.62,Transferencia,FAC-TE-9327,Pagado,2027-11-22
+217,4,2027-11-25,Supermaxi,Limpieza,Esponjas multiusos,10,0.90,9.00,Efectivo,FAC-SU-1131,Pagado,2027-11-25
+218,5,2027-11-23,Kyper,Papelería,Clips metálicos caja 100,10,1.75,17.50,Transferencia,FAC-KY-4190,Pagado,2027-11-23
+219,5,2027-11-08,Kyper,Papelería,Correctores líquidos,50,1.77,88.50,Transferencia,FAC-KY-8384,Pagado,2027-11-08
+220,5,2027-11-24,Kyper,Papelería,Resmas de papel A4,50,6.61,330.50,Efectivo,FAC-KY-6275,Pagado,2027-11-24

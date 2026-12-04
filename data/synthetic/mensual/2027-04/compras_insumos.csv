@@ -1,0 +1,12 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+143,1,2027-04-01,TechSupply EC,Tecnología,Teclados USB,2,21.65,43.30,Transferencia,FAC-TE-6894,Pagado,2027-04-01
+144,1,2027-04-12,Supermaxi,Limpieza,Paños de microfibra,50,2.92,146.00,Transferencia,FAC-SU-3291,Pagado,2027-04-12
+145,1,2027-04-08,Kyper,Papelería,Block de notas A5,50,1.58,79.00,Efectivo,FAC-KY-9916,Pagado,2027-04-08
+146,2,2027-04-13,Supermaxi,Limpieza,Detergente industrial,20,11.34,226.80,Tarjeta,FAC-SU-1037,Pagado,2027-04-13
+147,2,2027-04-07,Supermaxi,Limpieza,Jabas de limpieza,1,3.25,3.25,Transferencia,FAC-SU-6912,Pagado,2027-04-07
+148,3,2027-04-15,Café Ecuador,Cafetería,Café molido 500g,10,7.30,73.00,Tarjeta,FAC-CA-2764,Pagado,2027-04-15
+149,3,2027-04-28,Limpieza Total,Limpieza,Jabas de limpieza,5,3.25,16.25,Tarjeta,FAC-LI-6872,Pagado,2027-04-28
+150,4,2027-04-19,Kyper,Papelería,Lápices HB caja 12,5,2.21,11.05,Transferencia,FAC-KY-9146,Pagado,2027-04-19
+151,4,2027-04-01,Supermaxi,Limpieza,Bolsas de basura 50L,20,0.18,3.60,Efectivo,FAC-SU-2040,Pagado,2027-04-01
+152,5,2027-04-14,Supermaxi,Cafetería,Chocolate caliente 500g,2,7.93,15.86,Transferencia,FAC-SU-2918,Pagado,2027-04-14
+153,5,2027-04-28,Limpieza Total,Limpieza,Aspiradora industrial,50,279.10,13955.00,Transferencia,FAC-LI-1567,Pagado,2027-04-28

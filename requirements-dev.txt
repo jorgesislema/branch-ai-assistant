@@ -1,0 +1,6 @@
+# Dependencias solo para desarrollo y revision automatica (no van al servidor final).
+# Instalar:  pip install -r requirements-dev.txt
+# Los navegadores se descargan aparte una vez:  python -m playwright install chromium
+
+# playwright: capturas automaticas de pantallas en claro/oscuro y es/en (Tareas 09 a 14)
+playwright==1.65.3

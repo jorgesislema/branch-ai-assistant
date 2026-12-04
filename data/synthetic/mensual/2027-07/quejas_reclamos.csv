@@ -1,0 +1,9 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+117,1,2,,2027-07-02,Cliente de prueba 40,+593990977794,Teléfono,Demora,Sucursal sin agua caliente por rotura de tubería,Alta,Resuelto,2027-07-03,1,Se atendió desde otra sucursal y se compensó traslado,5,0.00,3,2027-07-02
+118,1,1,,2027-07-07,Cliente de prueba 38,+593991517123,WhatsApp,Instalación,Cámaras no se integraron al sistema existente,Alta,Resuelto,2027-07-08,1,Se integró al sistema DVR existente sin costo,3,40.00,5,2027-07-07
+119,2,9,,2027-07-07,Cliente de prueba 43,+593994718726,WhatsApp,Demora,Recepción inundada por tubería de desagüe,Media,Resuelto,2027-07-10,3,Se reubicó atención en área temporal,4,0.00,16,2027-07-07
+120,3,2,,2027-07-14,Cliente de prueba 13,+593982709486,WhatsApp,Demora,Cita reprogramada por falta de técnico,Media,Resuelto,2027-07-16,2,Se contrató técnico de refuerzo temporal,4,55.00,21,2027-07-14
+121,3,4,,2027-07-15,Cliente de prueba 51,+593996695370,Teléfono,Calidad,Mantenimiento preventivo sin checklist entregado,Baja,Resuelto,2027-07-16,1,Se entregó checklist completo,4,40.00,24,2027-07-15
+122,4,4,,2027-07-20,Cliente de prueba 29,+593986849705,Email,Demora,Soporte no disponible por caída masiva de red,Media,Resuelto,2027-07-21,1,Se atendió telefónicamente y se dio descuento,4,25.00,29,2027-07-20
+123,5,2,,2027-07-09,Cliente de prueba 51,+593993272422,WhatsApp,Calidad,Backup no incluía archivos de configuración,Baja,Resuelto,2027-07-11,2,Se incluyeron archivos de configuración,4,40.00,39,2027-07-09
+124,5,3,,2027-07-20,Cliente de prueba 38,+593999062564,Email,Demora,Soporte remoto fuera de SLA,Alta,Resuelto,2027-07-23,3,Se ajustó cola de atención,4,25.00,39,2027-07-20

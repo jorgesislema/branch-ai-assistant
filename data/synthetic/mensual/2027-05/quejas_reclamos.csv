@@ -1,0 +1,7 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+107,1,3,,2027-05-06,Cliente de prueba 23,+593996062028,WhatsApp,Demora,Sucursal sin agua caliente por rotura de tubería,Baja,Resuelto,2027-05-07,1,Se atendió desde otra sucursal y se compensó traslado,3,55.00,5,2027-05-06
+108,2,3,,2027-05-12,Cliente de prueba 31,+593988308519,WhatsApp,Demora,Tiempo de respuesta excedido,Media,Resuelto,2027-05-16,4,,5,25.00,18,2027-05-12
+109,2,2,,2027-05-13,Cliente de prueba 25,+593994500005,WhatsApp,Demora,Tiempo de respuesta excedido,Alta,Resuelto,2027-05-16,3,,4,25.00,15,2027-05-13
+110,3,1,,2027-05-17,Cliente de prueba 60,+593981851247,Teléfono,Demora,Respuesta fuera de plazo en soporte remoto,Media,Resuelto,2027-05-21,4,Se reasignó caso con prioridad alta,3,0.00,25,2027-05-17
+111,4,4,,2027-05-18,Cliente de prueba 39,+593984652144,WhatsApp,Demora,Cita reprogramada por falta de técnico,Media,Resuelto,2027-05-20,2,Se contrató técnico de refuerzo temporal,4,55.00,32,2027-05-18
+112,4,11,,2027-05-03,Cliente de prueba 63,+593982372253,Email,Demora,Sin respuesta en horario extendido prometido,Alta,Resuelto,2027-05-04,1,Se ajustó turno de soporte,5,0.00,32,2027-05-03

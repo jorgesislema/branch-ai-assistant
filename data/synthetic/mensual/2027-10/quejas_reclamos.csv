@@ -1,0 +1,14 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+133,2,11,,2027-10-12,Cliente de prueba 24,+593996959086,Email,Demora,Soporte remoto fuera de SLA,Media,Resuelto,2027-10-14,2,Se ajustó cola de atención,4,55.00,18,2027-10-12
+134,3,1,,2027-10-08,Cliente de prueba 18,+593986169405,Teléfono,Capacitación,Certificados no entregados a tiempo,Media,Resuelto,2027-10-20,12,Se enviaron certificados digitales el mismo día,2,91.47,20,2027-10-08
+135,3,2,,2027-10-14,Cliente de prueba 45,+593981348096,WhatsApp,Demora,Respuesta tardía en soporte remoto,Media,Resuelto,2027-10-26,12,,2,96.19,21,2027-10-14
+136,3,2,,2027-10-15,Cliente de prueba 59,+593993003183,Email,Calidad,Backup no incluía archivos de configuración,Media,Resuelto,2027-10-24,9,Se incluyeron archivos de configuración,1,88.67,26,2027-10-15
+137,3,1,,2027-10-14,Cliente de prueba 42,+593998996672,WhatsApp,Demora,Técnico llegó 45 minutos tarde a soporte programado,Baja,Resuelto,2027-10-24,10,Se reprogramó visita sin costo y se ofreció descuento del 10%,3,108.60,24,2027-10-14
+138,3,6,,2027-10-11,Cliente de prueba 63,+593981091888,WhatsApp,Logística,Equipo llegó con rayadura menor,Baja,Resuelto,2027-10-19,8,Se pulió detalle estético sin costo,3,72.29,25,2027-10-11
+139,3,1,,2027-10-21,Cliente de prueba 56,+593982718843,WhatsApp,Seguridad,Vulnerabilidad crítica no detectada,Baja,Resuelto,2027-10-31,10,Se aplicó parche de seguridad sin costo,3,102.40,20,2027-10-21
+140,3,1,,2027-10-13,Cliente de prueba 28,+593981678633,WhatsApp,Seguridad,Vulnerabilidad crítica no detectada,Alta,Resuelto,2027-10-26,13,Se aplicó parche de seguridad sin costo,3,88.93,20,2027-10-13
+141,3,2,,2027-10-21,Cliente de prueba 65,+593999234338,WhatsApp,Capacitación,Material del curso no entregado,Media,Resuelto,2027-10-30,9,,3,92.46,23,2027-10-21
+142,3,6,,2027-10-14,Cliente de prueba 14,+593989321564,WhatsApp,Demora,Técnico no llegó en ventana horaria acordada,Baja,Resuelto,2027-10-25,11,Se reprogramó con técnico senior,3,68.14,25,2027-10-14
+143,4,1,,2027-10-12,Cliente de prueba 19,+593998611305,Teléfono,Atención,Cliente recibió trato descortés,Media,Resuelto,2027-10-15,3,,3,40.00,28,2027-10-12
+144,5,7,,2027-10-18,Cliente de prueba 17,+593991883480,Teléfono,Atención,Cliente sintió maltrato del personal de recepción,Alta,Resuelto,2027-10-22,4,Capacitación al personal y disculpa formal,5,55.00,35,2027-10-18
+145,5,2,,2027-10-19,Cliente de prueba 08,+593983667303,Teléfono,Calidad,Red WiFi quedó inestable después de la configuración,Alta,Resuelto,2027-10-20,1,Se reconfiguró el equipo y se hizo prueba de estrés,4,25.00,35,2027-10-19

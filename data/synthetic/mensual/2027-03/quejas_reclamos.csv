@@ -1,0 +1,4 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+97,1,2,,2027-03-18,Cliente de prueba 33,+593991672379,Email,Instalación,Cámaras no se integraron al sistema existente,Alta,Resuelto,2027-03-19,1,Se integró al sistema DVR existente sin costo,4,0.00,8,2027-03-18
+98,2,7,,2027-03-15,Cliente de prueba 22,+593994591593,WhatsApp,Atención,Información de precios errónea,Baja,Resuelto,2027-03-19,4,Se corrigió catálogo de precios,4,55.00,18,2027-03-15
+99,5,2,,2027-03-05,Cliente de prueba 28,+593996889066,WhatsApp,Calidad,Software con viruses detectados post-instalación,Media,Resuelto,2027-03-10,5,Se limpió equipo y se instaló antivirus corporativo,3,25.00,39,2027-03-05

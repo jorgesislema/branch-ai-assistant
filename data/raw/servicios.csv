@@ -1,0 +1,13 @@
+id_servicio,nombre,descripcion,categoria,unidad,precio_base,moneda,duracion_minutos,activo,creado_en,actualizado_en
+1,Soporte Técnico Remoto,Asistencia técnica a distancia para resolución de problemas informáticos,Soporte,visita,25.00,USD,30,1,2026-01-20,2026-12-01
+2,Instalación de Software,Instalación y configuración de programas y aplicaciones,Soporte,visita,35.00,USD,60,1,2026-01-20,2026-12-01
+3,Mantenimiento Preventivo PC,Limpieza, optimización y revisión completa de equipos de cómputo,Mantenimiento,equipo,50.00,USD,90,1,2026-01-20,2026-12-01
+4,Configuración de Red,Instalación y configuración de redes locales y WiFi,Soporte,visita,80.00,USD,120,1,2026-01-20,2026-12-01
+5,Backup y Recuperación,Copias de seguridad de datos y restauración en caso de pérdida,Soporte,GB,15.00,USD,45,1,2026-01-20,2026-12-01
+6,Consultoría TI Básica,Asesoría en soluciones tecnológicas para pequeñas empresas,Consultoría,hora,60.00,USD,60,1,2026-02-01,2026-12-01
+7,Curso Básico de Office,Capacitación en Word, Excel y PowerPoint nivel básico,Capacitación,persona,40.00,USD,180,1,2026-02-01,2026-12-01
+8,Reparación de Impresoras,Diagnóstico y reparación de impresoras de inyección y láser,Mantenimiento,equipo,45.00,USD,75,0,2026-02-01,2026-11-15
+9,Mudanza de Equipos,Traslado seguro de equipos de cómputo entre oficinas,Logística,equipo,70.00,USD,120,1,2026-03-01,2026-12-01
+10,Auditoría de Seguridad,Revisión de vulnerabilidades y recomendaciones de ciberseguridad,Consultoría,visita,150.00,USD,240,1,2026-03-01,2026-12-01
+11,Instalación de Cámaras,Montaje y configuración de sistemas de videovigilancia,Instalación,cámara,120.00,USD,180,1,2026-03-01,2026-12-01
+12,Limpieza de Virus,Eliminación de malware y optimización post-infección,Soporte,visita,40.00,USD,90,0,2026-03-01,2026-11-20

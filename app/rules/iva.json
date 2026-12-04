@@ -1,0 +1,10 @@
+{
+ "_nota": "Tarifa general del IVA en Ecuador por fecha de emision. Editable sin tocar codigo. Verificar con el SRI antes de usar en un informe para un cliente.",
+ "verificado_el": "2026-12-03",
+ "tarifas": [
+  {"desde": "2000-01-01", "hasta": "2024-03-31", "porcentaje": 12, "fuente": "Tarifa general historica"},
+  {"desde": "2024-04-01", "hasta": null, "porcentaje": 15, "fuente": "Ley Organica para Enfrentar el Conflicto Armado Interno; mantenida en 2026 por la Resolucion NAC-DGECCGC25-00000006"}
+ ],
+ "otras_tarifas_validas": [0, 5, 8],
+ "_otras": "0% (bienes y servicios que la ley exonera), 5% (algunos materiales de construccion), 8% (turismo en feriados). Si una factura usa una de estas, el programa avisa para que un humano confirme."
+}

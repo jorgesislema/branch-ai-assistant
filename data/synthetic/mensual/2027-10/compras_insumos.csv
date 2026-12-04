@@ -1,0 +1,9 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+201,1,2027-10-20,TechSupply EC,Tecnología,"Monitores 24"" LED",50,194.37,9718.50,Tarjeta,FAC-TE-8427,Pagado,2027-10-20
+202,1,2027-10-14,Megaoffice,Oficina,Escritorios ejecutivos,20,364.56,7291.20,Tarjeta,FAC-ME-3613,Pagado,2027-10-14
+203,2,2027-10-05,Supermaxi,Limpieza,Paños de microfibra,5,2.94,14.70,Efectivo,FAC-SU-1063,Pagado,2027-10-05
+204,3,2027-10-07,Supermaxi,Limpieza,Detergente industrial,10,12.05,120.50,Efectivo,FAC-SU-4641,Pagado,2027-10-07
+205,3,2027-10-06,Megaoffice,Oficina,Sillas ergonómicas,5,186.83,934.15,Efectivo,FAC-ME-6213,Pagado,2027-10-06
+206,4,2027-10-20,Supermaxi,Cafetería,Servilletas paquete 100,2,1.75,3.50,Efectivo,FAC-SU-4638,Pagado,2027-10-20
+207,4,2027-10-15,TechSupply EC,Tecnología,Hubs USB 4 puertos,1,15.43,15.43,Tarjeta,FAC-TE-8210,Pagado,2027-10-15
+208,5,2027-10-27,Megaoffice,Papelería,Agendas ejecutivas 2023,1,15.81,15.81,Efectivo,FAC-ME-5608,Pagado,2027-10-27

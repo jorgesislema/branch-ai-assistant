@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cargar datos - Branch AI Assistant</title>
+<link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/theme.css">
+</head>
+<body>
+<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
+<header>
+<nav><a href="/" data-i18n="app.inicio">Inicio</a> · <a href="/cargar" data-i18n="carga.titulo">Cargar datos</a> · <a href="/about" data-i18n="app.acerca">Acerca de</a></nav>
+<div id="vivo"><span id="punto" aria-hidden="true">●</span> <span id="estado-vivo" data-i18n="vivo.conectando">Conectando…</span> <span id="hace"></span></div>
+</header>
+<main>
+<h1 data-i18n="carga.titulo">Cargar datos</h1>
+<div id="zona" tabindex="0" role="button" aria-label="Arrastra el archivo">
+<p data-i18n="carga.arrastra">Arrastra el archivo aquí o haz clic para elegirlo</p>
+<input type="file" id="archivo" accept=".csv,.xlsx" hidden>
+</div>
+<label><input type="checkbox" id="es-prueba"> <span data-i18n="carga.es_prueba">Son datos de prueba</span></label>
+<div id="tarjeta" hidden>
+<p><strong data-i18n="carga.tabla">Tabla detectada</strong>: <span id="tabla"></span></p>
+<p id="resumen"></p>
+<table id="errores"><thead><tr><th>Fila</th><th>Columna</th><th>Valor</th><th>Mensaje</th></tr></thead><tbody></tbody></table>
+<p>
+<button id="confirmar" data-i18n="carga.confirmar">Confirmar carga</button>
+<button id="cancelar" data-i18n="carga.cancelar">Cancelar</button>
+<a id="plantilla" href="#" data-i18n="carga.plantilla">Descargar plantilla</a>
+</p>
+</div>
+</main>
+<script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/cargar.js" defer></script>
+<script src="/static/js/chat.js" defer></script>
+<script src="/static/js/campana.js" defer></script>
+</body>
+</html>

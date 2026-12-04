@@ -1,0 +1,44 @@
+# =====================================================================
+# Branch AI Assistant - librerias necesarias
+# Versiones exactas probadas con Python 3.13 en Windows (el 2026-12-03).
+# Instalar:  pip install -r requirements.txt
+# Se instalan tambien otras librerias que estas necesitan (numpy, pydantic, starlette...).
+# Antes de subir una version nueva: correr las pruebas y "pip-audit" si esta instalado.
+# =====================================================================
+
+# --- Servidor ---------------------------------------------------------
+# fastapi: el servidor web y la API (login, subir archivos, KPIs, chat)
+fastapi==0.161.1
+# uvicorn: el programa que arranca el servidor en el puerto libre
+uvicorn==0.54.0
+# python-multipart: permite recibir archivos Excel y CSV que sube el cliente
+python-multipart==0.0.18
+# pydantic-settings: lee el archivo .env y valida cada ajuste
+pydantic-settings==2.15.0
+
+# --- Datos: ETL y analisis ----------------------------------------------
+# pandas: limpiar los datos, perfilarlos (EDA) y calcular KPIs
+pandas==3.1.0
+# openpyxl: leer y escribir Excel (.xlsx) con formato, listas desplegables y graficos
+openpyxl==3.1.5
+
+# --- Informes -----------------------------------------------------------
+# python-docx: crear informes en Word
+python-docx==1.1.2
+# reportlab: crear informes en PDF
+reportlab==4.2.5
+# matplotlib: dibujar los graficos que van dentro de los informes
+matplotlib==3.10.1
+
+# --- Conexiones a otros servicios ----------------------------------------
+# httpx: llamar a la API de IA; tambien lo usan las pruebas del servidor
+httpx==0.28.1
+
+# --- Pruebas --------------------------------------------------------------
+# pytest: correr las pruebas automaticas
+pytest==9.1.1
+# pytest-cov: medir cuanto codigo cubren las pruebas
+pytest-cov==6.0.0
+
+# Ya vienen con Python y no se instalan: sqlite3 (base de datos), smtplib (correo),
+# hashlib (claves con scrypt), hmac (doble factor TOTP).

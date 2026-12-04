@@ -1,0 +1,10 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+162,1,2027-06-04,Limpieza Total,Limpieza,Trapeadores industriales,1,15.45,15.45,Efectivo,FAC-LI-3805,Pagado,2027-06-04
+163,1,2027-06-02,Café Ecuador,Cafetería,Galletas surtidas,20,2.21,44.20,Transferencia,FAC-CA-3500,Pagado,2027-06-02
+164,2,2027-06-10,Café Ecuador,Cafetería,Té surtido caja 100,50,18.03,901.50,Transferencia,FAC-CA-4665,Pagado,2027-06-10
+165,3,2027-06-04,Limpieza Total,Limpieza,Desinfectante multiusos,1,8.08,8.08,Efectivo,FAC-LI-8283,Pagado,2027-06-04
+166,3,2027-06-28,Limpieza Total,Limpieza,Limpiador de vidrios 1L,10,4.37,43.70,Efectivo,FAC-LI-9060,Pagado,2027-06-28
+167,4,2027-06-15,Kyper,Papelería,Post-it colores,1,2.48,2.48,Transferencia,FAC-KY-2411,Pagado,2027-06-15
+168,4,2027-06-11,Kyper,Papelería,Lápices HB caja 12,5,2.29,11.45,Efectivo,FAC-KY-3028,Pagado,2027-06-11
+169,4,2027-06-10,TechSupply EC,Tecnología,Hubs USB 4 puertos,5,14.97,74.85,Tarjeta,FAC-TE-7118,Pagado,2027-06-10
+170,5,2027-06-21,TechSupply EC,Tecnología,Adaptadores HDMI-VGA,5,9.68,48.40,Tarjeta,FAC-TE-8827,Pagado,2027-06-21

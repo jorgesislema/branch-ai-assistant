@@ -1,0 +1,16 @@
+{
+  "_nota": "Registro de sistemas de IA (ISO/IEC 42001). La puerta unica (app/ai_gateway.py) rechaza modelos que no esten aqui. Revisar cada trimestre.",
+  "sistemas": [
+    {
+      "nombre": "branch-ai-assistant-redaccion",
+      "proposito": "Redactar resúmenes y explicar cifras ya calculadas por SQL. Nunca calcula números ni ejecuta acciones.",
+      "modelo": "",
+      "proveedor": "Configurable por .env (AI_BASE_URL, formato compatible con OpenAI). Solo modelos gratuitos o muy baratos.",
+      "datos_que_usa": "Solo agregados sin PII (KPIs, conteos, textos de manuales en bloque DATOS no confiable).",
+      "riesgo": "Medio: alucinación de cifras, fuga de datos, inyección de prompts. Controles en app/ai_gateway.py.",
+      "responsable_humano": "Administrador del sistema",
+      "ultima_revision": "2026-12-04"
+    }
+  ],
+  "modelos_permitidos": []
+}

@@ -1,0 +1,12 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+221,1,2027-12-16,Café Ecuador,Cafetería,Azúcar blanca 5kg,2,4.39,8.78,Tarjeta,FAC-CA-9455,Pagado,2027-12-16
+222,1,2027-12-23,Supermaxi,Limpieza,Detergente industrial,20,10.16,203.20,Transferencia,FAC-SU-5748,Pagado,2027-12-23
+223,2,2027-12-14,Kyper,Papelería,Bolígrafos azules,1,0.45,0.45,Tarjeta,FAC-KY-7481,Pagado,2027-12-14
+224,3,2027-12-02,Limpieza Total,Limpieza,Bolsas de basura 50L,2,0.18,0.36,Tarjeta,FAC-LI-5381,Pagado,2027-12-02
+225,3,2027-12-06,Café Ecuador,Cafetería,Café en grano 1kg,50,12.67,633.50,Tarjeta,FAC-CA-1385,Pagado,2027-12-06
+226,3,2027-12-17,Toner Express,Tecnología,Tóner Canon 054,10,73.21,732.10,Tarjeta,FAC-TO-5171,Pagado,2027-12-17
+227,4,2027-12-14,Supermaxi,Limpieza,Kit de limpieza general,1,18.42,18.42,Efectivo,FAC-SU-3848,Pagado,2027-12-14
+228,4,2027-12-28,Kyper,Papelería,Bolígrafos azules,2,0.46,0.92,Transferencia,FAC-KY-2140,Pagado,2027-12-28
+229,5,2027-12-14,Supermaxi,Limpieza,Detergente industrial,5,10.12,50.60,Transferencia,FAC-SU-1872,Pagado,2027-12-14
+230,5,2027-12-07,Limpieza Total,Limpieza,Detergente industrial,10,10.29,102.90,Transferencia,FAC-LI-7718,Pagado,2027-12-07
+231,5,2027-12-15,Supermaxi,Cafetería,Vasos descartables 8oz,50,0.08,4.00,Tarjeta,FAC-SU-4459,Pagado,2027-12-15

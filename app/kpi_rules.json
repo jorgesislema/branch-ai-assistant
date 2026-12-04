@@ -1,0 +1,446 @@
+{
+  "_nota": "Umbrales del semaforo por KPI, editables sin tocar codigo. mejor: alto = mas es mejor, bajo = menos es mejor, info = sin semaforo. Las metas con manual citan la fuente.",
+  "ingresos_subtotal": {
+    "mejor": "alto",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "iva_recaudado": {
+    "mejor": "info",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "facturas_emitidas": {
+    "mejor": "alto",
+    "unidad": "facturas",
+    "meta": null,
+    "manual": ""
+  },
+  "facturas_pagadas": {
+    "mejor": "alto",
+    "unidad": "facturas",
+    "meta": null,
+    "manual": ""
+  },
+  "facturas_vencidas": {
+    "mejor": "bajo",
+    "unidad": "facturas",
+    "meta": null,
+    "manual": ""
+  },
+  "servicios_prestados": {
+    "mejor": "alto",
+    "unidad": "unidades",
+    "meta": null,
+    "manual": ""
+  },
+  "gastos_servicios_basicos": {
+    "mejor": "bajo",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "gastos_mantenimiento": {
+    "mejor": "bajo",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "gastos_insumos": {
+    "mejor": "bajo",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "gastos_nomina": {
+    "mejor": "info",
+    "unidad": "USD",
+    "meta": null,
+    "manual": "Estimacion con salario_base de activos; no hay tabla de nomina"
+  },
+  "compensaciones_clientes": {
+    "mejor": "bajo",
+    "unidad": "USD",
+    "meta": "menos de 2% de los ingresos",
+    "manual": "Manual de Atencion al Cliente: compensaciones < 2% de los ingresos"
+  },
+  "gastos_totales": {
+    "mejor": "bajo",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "utilidad_operativa": {
+    "mejor": "alto",
+    "unidad": "USD",
+    "verde_min": 0,
+    "meta": 0,
+    "manual": ""
+  },
+  "margen_operativo_pct": {
+    "mejor": "alto",
+    "unidad": "%",
+    "verde_min": 0,
+    "amarillo_min": -10,
+    "meta": 0,
+    "manual": ""
+  },
+  "horas_parado": {
+    "mejor": "bajo",
+    "unidad": "h",
+    "verde_max": 10,
+    "amarillo_max": 30,
+    "meta": "menos de 10 por sucursal al ano",
+    "manual": "Manual de Mantenimiento: horas paradas < 10 por sucursal al ano"
+  },
+  "disponibilidad_pct": {
+    "mejor": "alto",
+    "unidad": "%",
+    "verde_min": 99,
+    "amarillo_min": 95,
+    "meta": 99,
+    "manual": ""
+  },
+  "eventos_mantenimiento": {
+    "mejor": "bajo",
+    "unidad": "eventos",
+    "meta": null,
+    "manual": ""
+  },
+  "reclamos_recibidos": {
+    "mejor": "bajo",
+    "unidad": "reclamos",
+    "meta": null,
+    "manual": ""
+  },
+  "satisfaccion_promedio": {
+    "mejor": "alto",
+    "unidad": "1-5",
+    "verde_min": 4,
+    "amarillo_min": 3,
+    "meta": 4,
+    "manual": "Ignora 0 (sin calificar). Manual de Atencion al Cliente"
+  },
+  "empleados_activos": {
+    "mejor": "info",
+    "unidad": "personas",
+    "meta": null,
+    "manual": ""
+  },
+  "horas_trabajadas": {
+    "mejor": "info",
+    "unidad": "h",
+    "meta": null,
+    "manual": ""
+  },
+  "horas_extra": {
+    "mejor": "bajo",
+    "unidad": "h",
+    "meta": "menos de 5% de la nomina",
+    "manual": "Manual de RR.HH.: horas extra < 5% de la nomina"
+  },
+  "ausentismo_pct": {
+    "mejor": "bajo",
+    "unidad": "%",
+    "verde_max": 3,
+    "amarillo_max": 5,
+    "meta": 3,
+    "manual": "Manual de RR.HH.: ausentismo < 3%"
+  },
+  "puntualidad_pct": {
+    "mejor": "alto",
+    "unidad": "%",
+    "verde_min": 95,
+    "amarillo_min": 90,
+    "meta": 95,
+    "manual": "Manual de RR.HH.: puntualidad > 95%"
+  },
+  "ingreso_por_empleado": {
+    "mejor": "alto",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "costo_por_servicio": {
+    "mejor": "bajo",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "cuentas_por_cobrar_total": {
+    "mejor": "bajo",
+    "unidad": "USD",
+    "meta": null,
+    "manual": "Vencida, o Pendiente con vencimiento anterior al cierre"
+  },
+  "dias_cobro_promedio": {
+    "mejor": "bajo",
+    "unidad": "dias",
+    "meta": null,
+    "manual": "Promedio de dias_cobro en pagadas; no es el DSO contable"
+  },
+  "tasa_morosidad_pct": {
+    "mejor": "bajo",
+    "unidad": "%",
+    "verde_max": 5,
+    "amarillo_max": 15,
+    "meta": 5,
+    "manual": ""
+  },
+  "ticket_promedio": {
+    "mejor": "alto",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "top_clientes_pct": {
+    "mejor": "info",
+    "unidad": "%",
+    "meta": null,
+    "manual": "Concentracion top 5 clientes"
+  },
+  "top_proveedores_pct": {
+    "mejor": "info",
+    "unidad": "%",
+    "meta": null,
+    "manual": "Concentracion top 3 proveedores"
+  },
+  "mtbf_horas": {
+    "mejor": "alto",
+    "unidad": "h",
+    "meta": null,
+    "manual": ""
+  },
+  "mttr_horas": {
+    "mejor": "bajo",
+    "unidad": "h",
+    "meta": null,
+    "manual": ""
+  },
+  "costo_mant_por_hora": {
+    "mejor": "bajo",
+    "unidad": "USD/h",
+    "meta": null,
+    "manual": ""
+  },
+  "equipos_vencidos": {
+    "mejor": "bajo",
+    "unidad": "equipos",
+    "verde_max": 0,
+    "amarillo_max": 5,
+    "meta": 0,
+    "manual": ""
+  },
+  "equipos_fuera_vida_pct": {
+    "mejor": "bajo",
+    "unidad": "%",
+    "verde_max": 5,
+    "amarillo_max": 15,
+    "meta": 0,
+    "manual": ""
+  },
+  "mantenimientos_proximos_30d": {
+    "mejor": "info",
+    "unidad": "equipos",
+    "meta": null,
+    "manual": ""
+  },
+  "tasa_resolucion_pct": {
+    "mejor": "alto",
+    "unidad": "%",
+    "verde_min": 90,
+    "amarillo_min": 70,
+    "meta": 90,
+    "manual": ""
+  },
+  "tiempo_medio_resolucion": {
+    "mejor": "bajo",
+    "unidad": "dias",
+    "verde_max": 2,
+    "amarillo_max": 5,
+    "meta": 2,
+    "manual": "Manual de Atencion al Cliente: tiempo medio de resolucion < 2 dias"
+  },
+  "costo_hora_extra": {
+    "mejor": "bajo",
+    "unidad": "USD",
+    "meta": null,
+    "manual": "Estimacion: horas_extra x salario/240 x recargo (ecuador.json)"
+  },
+  "backlog_reclamos": {
+    "mejor": "bajo",
+    "unidad": "reclamos",
+    "verde_max": 0,
+    "amarillo_max": 5,
+    "meta": 0,
+    "manual": ""
+  },
+  "backlog_eventos": {
+    "mejor": "bajo",
+    "unidad": "eventos",
+    "verde_max": 0,
+    "amarillo_max": 3,
+    "meta": 0,
+    "manual": ""
+  },
+  "clientes_activos": {
+    "mejor": "alto",
+    "unidad": "clientes",
+    "meta": null,
+    "manual": ""
+  },
+  "tasa_cobro_pct": {
+    "mejor": "alto",
+    "unidad": "%",
+    "verde_min": 90,
+    "amarillo_min": 70,
+    "meta": 90,
+    "manual": ""
+  },
+  "ratio_nomina_ingresos_pct": {
+    "mejor": "bajo",
+    "unidad": "%",
+    "meta": null,
+    "manual": ""
+  },
+  "intensidad_energetica": {
+    "mejor": "bajo",
+    "unidad": "kWh/emp",
+    "meta": null,
+    "manual": ""
+  },
+  "cumplimiento_sla_pct": {
+    "mejor": "alto",
+    "unidad": "%",
+    "verde_min": 95,
+    "amarillo_min": 80,
+    "meta": 95,
+    "manual": "Plazos del Manual de Atencion al Cliente (Alta 1, Media 2, Baja 3 dias; aproximado en dias corridos)"
+  },
+  "empleados_bajo_sbu": {
+    "mejor": "bajo",
+    "unidad": "personas",
+    "verde_max": 0,
+    "amarillo_max": 0,
+    "meta": 0,
+    "manual": "SBU del ano (ecuador.json); medio tiempo cumple con la mitad"
+  },
+  "cumplimiento_salario_pct": {
+    "mejor": "alto",
+    "unidad": "%",
+    "verde_min": 100,
+    "amarillo_min": 95,
+    "meta": 100,
+    "manual": "Catalogo 155: % empleados con salario >= SBU"
+  },
+  "iva_correcto_pct": {
+    "mejor": "alto",
+    "unidad": "%",
+    "verde_min": 100,
+    "amarillo_min": 95,
+    "meta": 100,
+    "manual": "Tarifa general de iva.json segun fecha_emision"
+  },
+  "tardanzas": {
+    "mejor": "bajo",
+    "unidad": "jornadas",
+    "meta": null,
+    "manual": "Manual de RR.HH.: tolerancia 5 minutos"
+  },
+  "costo_historico": {
+    "mejor": "info",
+    "unidad": "USD",
+    "meta": null,
+    "manual": ""
+  },
+  "depreciacion_mensual": {
+    "mejor": "info",
+    "unidad": "USD",
+    "meta": null,
+    "manual": "Lineal: costo / vida util"
+  },
+  "valor_libros": {
+    "mejor": "info",
+    "unidad": "USD",
+    "meta": null,
+    "manual": "Lineal sin bajar de cero"
+  },
+  "alertas": {
+    "gasto_mant_suc2": {
+      "kpi": "gastos_mantenimiento",
+      "sucursales": [
+        2
+      ],
+      "cond": ">",
+      "umbral": 2000,
+      "tipo": "valor",
+      "mensaje": "Gasto de mantenimiento alto en la sucursal 2",
+      "avisar": false,
+      "avisa_a": [],
+      "porque": "Un mes normal de la sucursal 2 ronda 200 a 1000 USD; en 2027-03 sube a 3065.90 por cuatro emergencias críticas. Umbral 2000: solo salta ese mes."
+    },
+    "agua_luz_suben": {
+      "medida": "agua_luz",
+      "sucursales": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cond": ">",
+      "umbral": 10,
+      "tipo": "variacion_mom",
+      "mensaje": "Subida de agua y luz mayor a 10% en el mes",
+      "avisar": false,
+      "avisa_a": [],
+      "porque": "La tarifa sube 18% en 2027-06 y el monto de agua+luz sube 18.8%, pero el total de servicios básicos solo sube 3.5%. La regla mira agua y luz por separado con variación mensual >10%: solo salta en 2027-06."
+    },
+    "cartera_vencida_alta": {
+      "kpi": "cuentas_por_cobrar_total",
+      "sucursales": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cond": ">",
+      "umbral": 2000,
+      "tipo": "snapshot",
+      "mensaje": "Cartera vencida sobre 2000 USD",
+      "avisar": false,
+      "avisa_a": [],
+      "porque": "La foto de cartera vencida pasa de 1955.00 (2027-08) a 2012.50 (2027-09). Umbral 2000: marca el salto de septiembre sin repetir en octubre-diciembre (solo transiciones). En datos reales equivale al salto documentado de 299 a 2875 sobre filas nuevas."
+    },
+    "satisfaccion_baja_suc3": {
+      "kpi": "satisfaccion_promedio",
+      "sucursales": [
+        3
+      ],
+      "cond": "<",
+      "umbral": 3.5,
+      "tipo": "valor",
+      "min_n": 3,
+      "mensaje": "Satisfacción baja en la sucursal 3",
+      "avisar": false,
+      "avisa_a": [],
+      "porque": "Normal 3.7 a 4.6; en 2027-10 cae con 9 reclamos. Se exigen 3+ reclamos para no saltar con meses de 1 caso (mayo y junio tienen 3.0 con un solo reclamo)."
+    },
+    "compensaciones_altas_suc3": {
+      "kpi": "compensaciones_clientes",
+      "sucursales": [
+        3
+      ],
+      "cond": ">",
+      "umbral": 500,
+      "tipo": "valor",
+      "mensaje": "Compensaciones altas en la sucursal 3",
+      "avisar": false,
+      "avisa_a": [],
+      "porque": "Normal 55 a 240; en 2027-10 sube a 809.15 por la ola de 9 reclamos. Umbral 500: solo salta ese mes."
+    }
+  }
+}

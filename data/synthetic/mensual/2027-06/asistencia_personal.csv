@@ -1,0 +1,881 @@
+id_asistencia,id_empleado,id_sucursal,fecha,dia_semana,tipo_jornada,estado,hora_entrada,hora_salida,inicio_almuerzo,fin_almuerzo,minutos_almuerzo,horas_programadas,horas_trabajadas,horas_extra,horas_ausencia,minutos_tardanza,es_feriado,justificacion,aprobado_por,observaciones,creado_en
+5221,1,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5222,1,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5223,1,1,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5224,1,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5225,1,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5226,1,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5227,1,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5228,1,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5229,1,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5230,1,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5231,1,1,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5232,1,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5233,1,1,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5234,1,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5235,1,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5236,1,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5237,1,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5238,1,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5239,1,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5240,1,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5241,1,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5242,1,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5243,2,1,2027-06-01,Martes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-01
+5244,2,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5245,2,1,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5246,2,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5247,2,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5248,2,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5249,2,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5250,2,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5251,2,1,2027-06-11,Viernes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-11
+5252,2,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5253,2,1,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5254,2,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5255,2,1,2027-06-17,Jueves,Normal,Tardanza,08:30,17:30,13:00,14:00,60,8.00,8.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2027-06-17
+5256,2,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5257,2,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5258,2,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5259,2,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5260,2,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5261,2,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5262,2,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5263,2,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5264,2,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5265,3,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5266,3,1,2027-06-02,Miércoles,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-02
+5267,3,1,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5268,3,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5269,3,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5270,3,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5271,3,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5272,3,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5273,3,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5274,3,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5275,3,1,2027-06-15,Martes,Normal,Tardanza,08:05,17:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-06-15
+5276,3,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5277,3,1,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5278,3,1,2027-06-18,Viernes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-18
+5279,3,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5280,3,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5281,3,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5282,3,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5283,3,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5284,3,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5285,3,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5286,3,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5287,4,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5288,4,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5289,4,1,2027-06-03,Jueves,Normal,Tardanza,08:15,17:15,13:00,14:00,60,8.00,8.00,0.00,0.00,15,0,,,Recuperó 15 min al final,2027-06-03
+5290,4,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5291,4,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5292,4,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5293,4,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5294,4,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5295,4,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5296,4,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5297,4,1,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5298,4,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5299,4,1,2027-06-17,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-17
+5300,4,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5301,4,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5302,4,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5303,4,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5304,4,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5305,4,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5306,4,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5307,4,1,2027-06-29,Martes,Normal,Tardanza,08:05,17:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-06-29
+5308,4,1,2027-06-30,Miércoles,Normal,Tardanza,08:10,17:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-06-30
+5309,5,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5310,5,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5311,5,1,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5312,5,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5313,5,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5314,5,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5315,5,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5316,5,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5317,5,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5318,5,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5319,5,1,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5320,5,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5321,5,1,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5322,5,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5323,5,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5324,5,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5325,5,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5326,5,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5327,5,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5328,5,1,2027-06-28,Lunes,Normal,Tardanza,08:30,17:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-06-28
+5329,5,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5330,5,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5331,6,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5332,6,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5333,6,1,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5334,6,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5335,6,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5336,6,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5337,6,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5338,6,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5339,6,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5340,6,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5341,6,1,2027-06-15,Martes,Normal,Tardanza,08:05,17:05,13:00,14:00,60,8.00,8.00,0.00,0.00,5,0,,,Recuperó 5 min al final,2027-06-15
+5342,6,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5343,6,1,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5344,6,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5345,6,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5346,6,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5347,6,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5348,6,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5349,6,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5350,6,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5351,6,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5352,6,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5353,7,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5354,7,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5355,7,1,2027-06-03,Jueves,Normal,Tardanza,08:10,17:00,13:00,14:00,60,8.00,7.83,0.00,0.17,10,0,,,No recuperó 10 min,2027-06-03
+5356,7,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5357,7,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5358,7,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5359,7,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5360,7,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5361,7,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5362,7,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5363,7,1,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5364,7,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5365,7,1,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5366,7,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5367,7,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5368,7,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5369,7,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5370,7,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5371,7,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5372,7,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5373,7,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5374,7,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5375,8,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5376,8,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5377,8,1,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5378,8,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5379,8,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5380,8,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5381,8,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5382,8,1,2027-06-10,Jueves,Normal,Tardanza,08:15,17:15,13:00,14:00,60,8.00,8.00,0.00,0.00,15,0,,,Recuperó 15 min al final,2027-06-10
+5383,8,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5384,8,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5385,8,1,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5386,8,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5387,8,1,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5388,8,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5389,8,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5390,8,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5391,8,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5392,8,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5393,8,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5394,8,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5395,8,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5396,8,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5397,9,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5398,9,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5399,9,1,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5400,9,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5401,9,1,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5402,9,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5403,9,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5404,9,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5405,9,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5406,9,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5407,9,1,2027-06-15,Martes,Normal,Tardanza,08:30,17:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-06-15
+5408,9,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5409,9,1,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5410,9,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5411,9,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5412,9,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5413,9,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5414,9,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5415,9,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5416,9,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5417,9,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5418,9,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5419,10,1,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5420,10,1,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5421,10,1,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5422,10,1,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5423,10,1,2027-06-07,Lunes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-07
+5424,10,1,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5425,10,1,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5426,10,1,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5427,10,1,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5428,10,1,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5429,10,1,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5430,10,1,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5431,10,1,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5432,10,1,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5433,10,1,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5434,10,1,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5435,10,1,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5436,10,1,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5437,10,1,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5438,10,1,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5439,10,1,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5440,10,1,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5441,11,2,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5442,11,2,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5443,11,2,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5444,11,2,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5445,11,2,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5446,11,2,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5447,11,2,2027-06-09,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-09
+5448,11,2,2027-06-10,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-10
+5449,11,2,2027-06-11,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-11
+5450,11,2,2027-06-14,Lunes,Normal,Tardanza,08:10,17:00,13:00,14:00,60,8.00,7.83,0.00,0.17,10,0,,,No recuperó 10 min,2027-06-14
+5451,11,2,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5452,11,2,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5453,11,2,2027-06-17,Jueves,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-17
+5454,11,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5455,11,2,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5456,11,2,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5457,11,2,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5458,11,2,2027-06-24,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-24
+5459,11,2,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5460,11,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5461,11,2,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5462,11,2,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5463,12,2,2027-06-01,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-01
+5464,12,2,2027-06-02,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-02
+5465,12,2,2027-06-03,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-03
+5466,12,2,2027-06-04,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-04
+5467,12,2,2027-06-07,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-07
+5468,12,2,2027-06-08,Martes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-08
+5469,12,2,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5470,12,2,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5471,12,2,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5472,12,2,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5473,12,2,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5474,12,2,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5475,12,2,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5476,12,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5477,12,2,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5478,12,2,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5479,12,2,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5480,12,2,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5481,12,2,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5482,12,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5483,12,2,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5484,12,2,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5485,13,2,2027-06-01,Martes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-01
+5486,13,2,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5487,13,2,2027-06-03,Jueves,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-06-03
+5488,13,2,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5489,13,2,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5490,13,2,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5491,13,2,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5492,13,2,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5493,13,2,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5494,13,2,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5495,13,2,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5496,13,2,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5497,13,2,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5498,13,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5499,13,2,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5500,13,2,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5501,13,2,2027-06-23,Miércoles,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-23
+5502,13,2,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5503,13,2,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5504,13,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5505,13,2,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5506,13,2,2027-06-30,Miércoles,Normal,Tardanza,08:10,17:00,13:00,14:00,60,8.00,7.83,0.00,0.17,10,0,,,No recuperó 10 min,2027-06-30
+5507,14,2,2027-06-01,Martes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-01
+5508,14,2,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5509,14,2,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5510,14,2,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5511,14,2,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5512,14,2,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5513,14,2,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5514,14,2,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5515,14,2,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5516,14,2,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5517,14,2,2027-06-15,Martes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-15
+5518,14,2,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5519,14,2,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5520,14,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5521,14,2,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5522,14,2,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5523,14,2,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5524,14,2,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5525,14,2,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5526,14,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5527,14,2,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5528,14,2,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5529,15,2,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5530,15,2,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5531,15,2,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5532,15,2,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5533,15,2,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5534,15,2,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5535,15,2,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5536,15,2,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5537,15,2,2027-06-11,Viernes,Normal,Tardanza,08:05,17:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-06-11
+5538,15,2,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5539,15,2,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5540,15,2,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5541,15,2,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5542,15,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5543,15,2,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5544,15,2,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5545,15,2,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5546,15,2,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5547,15,2,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5548,15,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5549,15,2,2027-06-29,Martes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-29
+5550,15,2,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5551,16,2,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5552,16,2,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5553,16,2,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5554,16,2,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5555,16,2,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5556,16,2,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5557,16,2,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5558,16,2,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5559,16,2,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5560,16,2,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5561,16,2,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5562,16,2,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5563,16,2,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5564,16,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5565,16,2,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5566,16,2,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5567,16,2,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5568,16,2,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5569,16,2,2027-06-25,Viernes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-25
+5570,16,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5571,16,2,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5572,16,2,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5573,17,2,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5574,17,2,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5575,17,2,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5576,17,2,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5577,17,2,2027-06-07,Lunes,Normal,Tardanza,08:15,17:15,13:00,14:00,60,8.00,8.00,0.00,0.00,15,0,,,Recuperó 15 min al final,2027-06-07
+5578,17,2,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5579,17,2,2027-06-09,Miércoles,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-06-09
+5580,17,2,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5581,17,2,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5582,17,2,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5583,17,2,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5584,17,2,2027-06-16,Miércoles,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-16
+5585,17,2,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5586,17,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5587,17,2,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5588,17,2,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5589,17,2,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5590,17,2,2027-06-24,Jueves,Normal,Tardanza,08:30,17:30,13:00,14:00,60,8.00,8.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2027-06-24
+5591,17,2,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5592,17,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5593,17,2,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5594,17,2,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5595,18,2,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5596,18,2,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5597,18,2,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5598,18,2,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5599,18,2,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5600,18,2,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5601,18,2,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5602,18,2,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5603,18,2,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5604,18,2,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5605,18,2,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5606,18,2,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5607,18,2,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5608,18,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5609,18,2,2027-06-21,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-21
+5610,18,2,2027-06-22,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-22
+5611,18,2,2027-06-23,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-23
+5612,18,2,2027-06-24,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-24
+5613,18,2,2027-06-25,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-25
+5614,18,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5615,18,2,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5616,18,2,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5617,19,2,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5618,19,2,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5619,19,2,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5620,19,2,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5621,19,2,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5622,19,2,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5623,19,2,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5624,19,2,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5625,19,2,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5626,19,2,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5627,19,2,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5628,19,2,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5629,19,2,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5630,19,2,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5631,19,2,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5632,19,2,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5633,19,2,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5634,19,2,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5635,19,2,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5636,19,2,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5637,19,2,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5638,19,2,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5639,20,3,2027-06-01,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5640,20,3,2027-06-02,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5641,20,3,2027-06-03,Jueves,Normal,Tardanza,09:15,18:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-06-03
+5642,20,3,2027-06-04,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5643,20,3,2027-06-07,Lunes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-06-07
+5644,20,3,2027-06-08,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5645,20,3,2027-06-09,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5646,20,3,2027-06-10,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5647,20,3,2027-06-11,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5648,20,3,2027-06-14,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5649,20,3,2027-06-15,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5650,20,3,2027-06-16,Miércoles,Normal,Presente,09:00,19:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-16
+5651,20,3,2027-06-17,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5652,20,3,2027-06-18,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5653,20,3,2027-06-21,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5654,20,3,2027-06-22,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5655,20,3,2027-06-23,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5656,20,3,2027-06-24,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5657,20,3,2027-06-25,Viernes,Normal,Tardanza,09:30,18:30,13:00,14:00,60,8.00,8.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2027-06-25
+5658,20,3,2027-06-28,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5659,20,3,2027-06-29,Martes,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-29
+5660,20,3,2027-06-30,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5661,21,3,2027-06-01,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5662,21,3,2027-06-02,Miércoles,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-02
+5663,21,3,2027-06-03,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5664,21,3,2027-06-04,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5665,21,3,2027-06-07,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5666,21,3,2027-06-08,Martes,Normal,Tardanza,09:15,18:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-06-08
+5667,21,3,2027-06-09,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5668,21,3,2027-06-10,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5669,21,3,2027-06-11,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5670,21,3,2027-06-14,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5671,21,3,2027-06-15,Martes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-06-15
+5672,21,3,2027-06-16,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5673,21,3,2027-06-17,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5674,21,3,2027-06-18,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5675,21,3,2027-06-21,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5676,21,3,2027-06-22,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5677,21,3,2027-06-23,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5678,21,3,2027-06-24,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5679,21,3,2027-06-25,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5680,21,3,2027-06-28,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5681,21,3,2027-06-29,Martes,Normal,Presente,09:00,19:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-29
+5682,21,3,2027-06-30,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5683,22,3,2027-06-01,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5684,22,3,2027-06-02,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5685,22,3,2027-06-03,Jueves,Normal,Tardanza,09:15,18:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-06-03
+5686,22,3,2027-06-04,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5687,22,3,2027-06-07,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5688,22,3,2027-06-08,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5689,22,3,2027-06-09,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5690,22,3,2027-06-10,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5691,22,3,2027-06-11,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5692,22,3,2027-06-14,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5693,22,3,2027-06-15,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5694,22,3,2027-06-16,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5695,22,3,2027-06-17,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5696,22,3,2027-06-18,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5697,22,3,2027-06-21,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5698,22,3,2027-06-22,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5699,22,3,2027-06-23,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5700,22,3,2027-06-24,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5701,22,3,2027-06-25,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5702,22,3,2027-06-28,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5703,22,3,2027-06-29,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5704,22,3,2027-06-30,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5705,23,3,2027-06-01,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-01
+5706,23,3,2027-06-02,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-02
+5707,23,3,2027-06-03,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-03
+5708,23,3,2027-06-04,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5709,23,3,2027-06-07,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5710,23,3,2027-06-08,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5711,23,3,2027-06-09,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5712,23,3,2027-06-10,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5713,23,3,2027-06-11,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5714,23,3,2027-06-14,Lunes,Normal,Tardanza,09:10,18:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-06-14
+5715,23,3,2027-06-15,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5716,23,3,2027-06-16,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5717,23,3,2027-06-17,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5718,23,3,2027-06-18,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5719,23,3,2027-06-21,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5720,23,3,2027-06-22,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5721,23,3,2027-06-23,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5722,23,3,2027-06-24,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5723,23,3,2027-06-25,Viernes,Normal,Presente,09:00,19:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-25
+5724,23,3,2027-06-28,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5725,23,3,2027-06-29,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5726,23,3,2027-06-30,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5727,24,3,2027-06-01,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5728,24,3,2027-06-02,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5729,24,3,2027-06-03,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5730,24,3,2027-06-04,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5731,24,3,2027-06-07,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5732,24,3,2027-06-08,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5733,24,3,2027-06-09,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5734,24,3,2027-06-10,Jueves,Normal,Tardanza,09:15,18:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-06-10
+5735,24,3,2027-06-11,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5736,24,3,2027-06-14,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5737,24,3,2027-06-15,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5738,24,3,2027-06-16,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5739,24,3,2027-06-17,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5740,24,3,2027-06-18,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5741,24,3,2027-06-21,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5742,24,3,2027-06-22,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5743,24,3,2027-06-23,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5744,24,3,2027-06-24,Jueves,Normal,Presente,09:00,19:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-24
+5745,24,3,2027-06-25,Viernes,Normal,Tardanza,09:10,18:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-06-25
+5746,24,3,2027-06-28,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5747,24,3,2027-06-29,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5748,24,3,2027-06-30,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5749,25,3,2027-06-01,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5750,25,3,2027-06-02,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5751,25,3,2027-06-03,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5752,25,3,2027-06-04,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5753,25,3,2027-06-07,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5754,25,3,2027-06-08,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5755,25,3,2027-06-09,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5756,25,3,2027-06-10,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5757,25,3,2027-06-11,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5758,25,3,2027-06-14,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5759,25,3,2027-06-15,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5760,25,3,2027-06-16,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5761,25,3,2027-06-17,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5762,25,3,2027-06-18,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5763,25,3,2027-06-21,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5764,25,3,2027-06-22,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5765,25,3,2027-06-23,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5766,25,3,2027-06-24,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5767,25,3,2027-06-25,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5768,25,3,2027-06-28,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5769,25,3,2027-06-29,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5770,25,3,2027-06-30,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5771,26,3,2027-06-01,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5772,26,3,2027-06-02,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5773,26,3,2027-06-03,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5774,26,3,2027-06-04,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5775,26,3,2027-06-07,Lunes,Normal,Tardanza,09:10,18:00,13:00,14:00,60,8.00,7.83,0.00,0.17,10,0,,,No recuperó 10 min,2027-06-07
+5776,26,3,2027-06-08,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5777,26,3,2027-06-09,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5778,26,3,2027-06-10,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5779,26,3,2027-06-11,Viernes,Normal,Presente,09:00,19:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-11
+5780,26,3,2027-06-14,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5781,26,3,2027-06-15,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5782,26,3,2027-06-16,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5783,26,3,2027-06-17,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5784,26,3,2027-06-18,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5785,26,3,2027-06-21,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5786,26,3,2027-06-22,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5787,26,3,2027-06-23,Miércoles,Normal,Tardanza,09:05,18:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-06-23
+5788,26,3,2027-06-24,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5789,26,3,2027-06-25,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5790,26,3,2027-06-28,Lunes,Normal,Presente,09:00,19:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-28
+5791,26,3,2027-06-29,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5792,26,3,2027-06-30,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5793,27,3,2027-06-01,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5794,27,3,2027-06-02,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5795,27,3,2027-06-03,Jueves,Normal,Tardanza,09:30,18:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-06-03
+5796,27,3,2027-06-04,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5797,27,3,2027-06-07,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5798,27,3,2027-06-08,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5799,27,3,2027-06-09,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5800,27,3,2027-06-10,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5801,27,3,2027-06-11,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5802,27,3,2027-06-14,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5803,27,3,2027-06-15,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5804,27,3,2027-06-16,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5805,27,3,2027-06-17,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5806,27,3,2027-06-18,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5807,27,3,2027-06-21,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5808,27,3,2027-06-22,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5809,27,3,2027-06-23,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5810,27,3,2027-06-24,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5811,27,3,2027-06-25,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5812,27,3,2027-06-28,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5813,27,3,2027-06-29,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5814,27,3,2027-06-30,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5815,28,4,2027-06-01,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5816,28,4,2027-06-02,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5817,28,4,2027-06-03,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5818,28,4,2027-06-04,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5819,28,4,2027-06-07,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5820,28,4,2027-06-08,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5821,28,4,2027-06-09,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5822,28,4,2027-06-10,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5823,28,4,2027-06-11,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5824,28,4,2027-06-14,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5825,28,4,2027-06-15,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5826,28,4,2027-06-16,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5827,28,4,2027-06-17,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5828,28,4,2027-06-18,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5829,28,4,2027-06-21,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5830,28,4,2027-06-22,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5831,28,4,2027-06-23,Miércoles,Normal,Presente,07:00,18:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-23
+5832,28,4,2027-06-24,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5833,28,4,2027-06-25,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5834,28,4,2027-06-28,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5835,28,4,2027-06-29,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5836,28,4,2027-06-30,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5837,29,4,2027-06-01,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5838,29,4,2027-06-02,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5839,29,4,2027-06-03,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5840,29,4,2027-06-04,Viernes,Normal,Tardanza,07:05,16:05,13:00,14:00,60,8.00,8.00,0.00,0.00,5,0,,,Recuperó 5 min al final,2027-06-04
+5841,29,4,2027-06-07,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5842,29,4,2027-06-08,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5843,29,4,2027-06-09,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5844,29,4,2027-06-10,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5845,29,4,2027-06-11,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5846,29,4,2027-06-14,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5847,29,4,2027-06-15,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5848,29,4,2027-06-16,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5849,29,4,2027-06-17,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5850,29,4,2027-06-18,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5851,29,4,2027-06-21,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5852,29,4,2027-06-22,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5853,29,4,2027-06-23,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5854,29,4,2027-06-24,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5855,29,4,2027-06-25,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5856,29,4,2027-06-28,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5857,29,4,2027-06-29,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5858,29,4,2027-06-30,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5859,30,4,2027-06-01,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5860,30,4,2027-06-02,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5861,30,4,2027-06-03,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5862,30,4,2027-06-04,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5863,30,4,2027-06-07,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5864,30,4,2027-06-08,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5865,30,4,2027-06-09,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5866,30,4,2027-06-10,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5867,30,4,2027-06-11,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5868,30,4,2027-06-14,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5869,30,4,2027-06-15,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5870,30,4,2027-06-16,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5871,30,4,2027-06-17,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5872,30,4,2027-06-18,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5873,30,4,2027-06-21,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5874,30,4,2027-06-22,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5875,30,4,2027-06-23,Miércoles,Normal,Tardanza,07:30,16:30,13:00,14:00,60,8.00,8.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2027-06-23
+5876,30,4,2027-06-24,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5877,30,4,2027-06-25,Viernes,Normal,Presente,07:00,17:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-25
+5878,30,4,2027-06-28,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5879,30,4,2027-06-29,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5880,30,4,2027-06-30,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5881,31,4,2027-06-01,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5882,31,4,2027-06-02,Miércoles,Normal,Presente,07:00,17:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-02
+5883,31,4,2027-06-03,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5884,31,4,2027-06-04,Viernes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-06-04
+5885,31,4,2027-06-07,Lunes,Normal,Presente,07:00,17:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-07
+5886,31,4,2027-06-08,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5887,31,4,2027-06-09,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5888,31,4,2027-06-10,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5889,31,4,2027-06-11,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5890,31,4,2027-06-14,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5891,31,4,2027-06-15,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5892,31,4,2027-06-16,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5893,31,4,2027-06-17,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5894,31,4,2027-06-18,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5895,31,4,2027-06-21,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5896,31,4,2027-06-22,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5897,31,4,2027-06-23,Miércoles,Normal,Tardanza,07:05,16:05,13:00,14:00,60,8.00,8.00,0.00,0.00,5,0,,,Recuperó 5 min al final,2027-06-23
+5898,31,4,2027-06-24,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5899,31,4,2027-06-25,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5900,31,4,2027-06-28,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5901,31,4,2027-06-29,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5902,31,4,2027-06-30,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5903,32,4,2027-06-01,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5904,32,4,2027-06-02,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5905,32,4,2027-06-03,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5906,32,4,2027-06-04,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5907,32,4,2027-06-07,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5908,32,4,2027-06-08,Martes,Normal,Tardanza,07:30,16:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-06-08
+5909,32,4,2027-06-09,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5910,32,4,2027-06-10,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5911,32,4,2027-06-11,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5912,32,4,2027-06-14,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5913,32,4,2027-06-15,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5914,32,4,2027-06-16,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5915,32,4,2027-06-17,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5916,32,4,2027-06-18,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5917,32,4,2027-06-21,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5918,32,4,2027-06-22,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5919,32,4,2027-06-23,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5920,32,4,2027-06-24,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5921,32,4,2027-06-25,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5922,32,4,2027-06-28,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5923,32,4,2027-06-29,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5924,32,4,2027-06-30,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5925,33,4,2027-06-01,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5926,33,4,2027-06-02,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5927,33,4,2027-06-03,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5928,33,4,2027-06-04,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5929,33,4,2027-06-07,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5930,33,4,2027-06-08,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5931,33,4,2027-06-09,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5932,33,4,2027-06-10,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5933,33,4,2027-06-11,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5934,33,4,2027-06-14,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5935,33,4,2027-06-15,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5936,33,4,2027-06-16,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5937,33,4,2027-06-17,Jueves,Normal,Tardanza,07:15,16:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-06-17
+5938,33,4,2027-06-18,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5939,33,4,2027-06-21,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5940,33,4,2027-06-22,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5941,33,4,2027-06-23,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5942,33,4,2027-06-24,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5943,33,4,2027-06-25,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5944,33,4,2027-06-28,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5945,33,4,2027-06-29,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5946,33,4,2027-06-30,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5947,34,4,2027-06-01,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5948,34,4,2027-06-02,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5949,34,4,2027-06-03,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5950,34,4,2027-06-04,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5951,34,4,2027-06-07,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5952,34,4,2027-06-08,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5953,34,4,2027-06-09,Miércoles,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-06-09
+5954,34,4,2027-06-10,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5955,34,4,2027-06-11,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5956,34,4,2027-06-14,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5957,34,4,2027-06-15,Martes,Normal,Tardanza,07:15,16:15,13:00,14:00,60,8.00,8.00,0.00,0.00,15,0,,,Recuperó 15 min al final,2027-06-15
+5958,34,4,2027-06-16,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5959,34,4,2027-06-17,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+5960,34,4,2027-06-18,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5961,34,4,2027-06-21,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5962,34,4,2027-06-22,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5963,34,4,2027-06-23,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5964,34,4,2027-06-24,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5965,34,4,2027-06-25,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5966,34,4,2027-06-28,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5967,34,4,2027-06-29,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5968,34,4,2027-06-30,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5969,35,5,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5970,35,5,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5971,35,5,2027-06-03,Jueves,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-03
+5972,35,5,2027-06-04,Viernes,Normal,Tardanza,08:10,19:00,13:00,14:00,60,8.00,9.83,2.00,0.17,10,0,,,No recuperó 10 min,2027-06-04
+5973,35,5,2027-06-07,Lunes,Normal,Tardanza,08:05,17:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-06-07
+5974,35,5,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5975,35,5,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5976,35,5,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5977,35,5,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+5978,35,5,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+5979,35,5,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+5980,35,5,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+5981,35,5,2027-06-17,Jueves,Normal,Tardanza,08:05,17:05,13:00,14:00,60,8.00,8.00,0.00,0.00,5,0,,,Recuperó 5 min al final,2027-06-17
+5982,35,5,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+5983,35,5,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+5984,35,5,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+5985,35,5,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+5986,35,5,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+5987,35,5,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+5988,35,5,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+5989,35,5,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+5990,35,5,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+5991,36,5,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+5992,36,5,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+5993,36,5,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+5994,36,5,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+5995,36,5,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+5996,36,5,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+5997,36,5,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+5998,36,5,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+5999,36,5,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+6000,36,5,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+6001,36,5,2027-06-15,Martes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-15
+6002,36,5,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+6003,36,5,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+6004,36,5,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+6005,36,5,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+6006,36,5,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+6007,36,5,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+6008,36,5,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+6009,36,5,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+6010,36,5,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+6011,36,5,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+6012,36,5,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+6013,37,5,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+6014,37,5,2027-06-02,Miércoles,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-06-02
+6015,37,5,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+6016,37,5,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+6017,37,5,2027-06-07,Lunes,Normal,Tardanza,08:30,17:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-06-07
+6018,37,5,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+6019,37,5,2027-06-09,Miércoles,Normal,Tardanza,08:10,17:00,13:00,14:00,60,8.00,7.83,0.00,0.17,10,0,,,No recuperó 10 min,2027-06-09
+6020,37,5,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+6021,37,5,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+6022,37,5,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+6023,37,5,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+6024,37,5,2027-06-16,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+6025,37,5,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+6026,37,5,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+6027,37,5,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+6028,37,5,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+6029,37,5,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+6030,37,5,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+6031,37,5,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+6032,37,5,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+6033,37,5,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+6034,37,5,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+6035,38,5,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+6036,38,5,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+6037,38,5,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+6038,38,5,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+6039,38,5,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+6040,38,5,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+6041,38,5,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+6042,38,5,2027-06-10,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-10
+6043,38,5,2027-06-11,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-11
+6044,38,5,2027-06-14,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-14
+6045,38,5,2027-06-15,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+6046,38,5,2027-06-16,Miércoles,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-06-16
+6047,38,5,2027-06-17,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+6048,38,5,2027-06-18,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+6049,38,5,2027-06-21,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+6050,38,5,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+6051,38,5,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+6052,38,5,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+6053,38,5,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+6054,38,5,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+6055,38,5,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+6056,38,5,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+6057,39,5,2027-06-01,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+6058,39,5,2027-06-02,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+6059,39,5,2027-06-03,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+6060,39,5,2027-06-04,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+6061,39,5,2027-06-07,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+6062,39,5,2027-06-08,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+6063,39,5,2027-06-09,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+6064,39,5,2027-06-10,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+6065,39,5,2027-06-11,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+6066,39,5,2027-06-14,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+6067,39,5,2027-06-15,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-15
+6068,39,5,2027-06-16,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-16
+6069,39,5,2027-06-17,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-17
+6070,39,5,2027-06-18,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-18
+6071,39,5,2027-06-21,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-06-21
+6072,39,5,2027-06-22,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+6073,39,5,2027-06-23,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+6074,39,5,2027-06-24,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+6075,39,5,2027-06-25,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+6076,39,5,2027-06-28,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+6077,39,5,2027-06-29,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+6078,39,5,2027-06-30,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30
+6079,40,5,2027-06-01,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-01
+6080,40,5,2027-06-02,Miércoles,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-02
+6081,40,5,2027-06-03,Jueves,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-03
+6082,40,5,2027-06-04,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-04
+6083,40,5,2027-06-07,Lunes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-07
+6084,40,5,2027-06-08,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-08
+6085,40,5,2027-06-09,Miércoles,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-09
+6086,40,5,2027-06-10,Jueves,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-10
+6087,40,5,2027-06-11,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-11
+6088,40,5,2027-06-14,Lunes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-14
+6089,40,5,2027-06-15,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-15
+6090,40,5,2027-06-16,Miércoles,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-16
+6091,40,5,2027-06-17,Jueves,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-17
+6092,40,5,2027-06-18,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-18
+6093,40,5,2027-06-21,Lunes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-21
+6094,40,5,2027-06-22,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-22
+6095,40,5,2027-06-23,Miércoles,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-23
+6096,40,5,2027-06-24,Jueves,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-24
+6097,40,5,2027-06-25,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-25
+6098,40,5,2027-06-28,Lunes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-28
+6099,40,5,2027-06-29,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-29
+6100,40,5,2027-06-30,Miércoles,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-06-30

@@ -1,0 +1,11 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+120,1,2027-02-11,Kyper,Papelería,Envelopes tamaño carta,5,0.12,0.60,Tarjeta,FAC-KY-9962,Pagado,2027-02-11
+121,1,2027-02-26,Kyper,Papelería,Bolígrafos azules,10,0.46,4.60,Tarjeta,FAC-KY-5606,Pagado,2027-02-26
+122,1,2027-02-05,Supermaxi,Limpieza,Kit de limpieza general,5,21.58,107.90,Tarjeta,FAC-SU-9055,Pagado,2027-02-05
+123,2,2027-02-23,Kyper,Papelería,Post-it colores,50,2.52,126.00,Transferencia,FAC-KY-6957,Pagado,2027-02-23
+124,2,2027-02-25,Supermaxi,Cafetería,Chocolate caliente 500g,5,7.91,39.55,Transferencia,FAC-SU-2040,Pagado,2027-02-25
+125,3,2027-02-10,Kyper,Papelería,Block de notas A5,2,1.56,3.12,Transferencia,FAC-KY-1524,Pagado,2027-02-10
+126,3,2027-02-10,Kyper,Papelería,Folders manila,2,0.37,0.74,Tarjeta,FAC-KY-3154,Pagado,2027-02-10
+127,4,2027-02-10,Supermaxi,Limpieza,Esponjas multiusos,50,0.88,44.00,Efectivo,FAC-SU-2227,Pagado,2027-02-10
+128,4,2027-02-25,Megaoffice,Oficina,Lámparas de escritorio,20,44.09,881.80,Efectivo,FAC-ME-6323,Pagado,2027-02-25
+129,5,2027-02-19,Kyper,Papelería,Clips metálicos caja 100,20,1.87,37.40,Tarjeta,FAC-KY-3655,Pagado,2027-02-19

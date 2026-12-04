@@ -1,0 +1,24 @@
+empresas                 leidas=    3 cargadas=    3 cuarentena=  0 avisos=  0 (repaired=0)
+sucursales               leidas=    8 cargadas=    8 cuarentena=  0 avisos=  0 (repaired=0)
+servicios                leidas=   12 cargadas=   12 cuarentena=  0 avisos=  2 (repaired=2)
+sucursal_servicio        leidas=   32 cargadas=   32 cuarentena=  0 avisos=  0 (repaired=0)
+empleados                leidas=   40 cargadas=   40 cuarentena=  0 avisos=  0 (repaired=0)
+facturacion_clientes     leidas=  320 cargadas=  320 cuarentena=  0 avisos=  0 (repaired=0)
+compras_insumos          leidas=  100 cargadas=  100 cuarentena=  0 avisos=  0 (repaired=0)
+servicios_basicos        leidas=   54 cargadas=   54 cuarentena=  0 avisos= 12 (repaired=12)
+eventos_mantenimiento    leidas=  120 cargadas=  120 cuarentena=  0 avisos=  0 (repaired=0)
+inventario_equipos       leidas=  105 cargadas=  105 cuarentena=  0 avisos=  0 (repaired=0)
+quejas_reclamos          leidas=   80 cargadas=   80 cuarentena=  0 avisos=  0 (repaired=0)
+asistencia_personal      leidas=   84 cargadas=   83 cuarentena=  1 avisos=  0 (repaired=0)
+2027-01 []
+2027-02 []
+2027-03 [('gasto_mant_suc2', '2027-03')]
+2027-04 []
+2027-05 []
+2027-06 [('agua_luz_suben', '2027-06')]
+2027-07 []
+2027-08 []
+2027-09 [('cartera_vencida_alta', '2027-09')]
+2027-10 [('satisfaccion_baja_suc3', '2027-10'), ('compensaciones_altas_suc3', '2027-10')]
+2027-11 []
+2027-12 []

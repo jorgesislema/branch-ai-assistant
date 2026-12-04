@@ -1,0 +1,6 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+153,1,1,,2027-12-14,Cliente de prueba 57,+593988062497,Teléfono,Demora,Sin respuesta en horario extendido prometido,Alta,Resuelto,2027-12-16,2,Se ajustó turno de soporte,4,0.00,2,2027-12-14
+154,2,2,,2027-12-21,Cliente de prueba 12,+593999563622,WhatsApp,Demora,Técnico no llegó en ventana horaria acordada,Media,Resuelto,2027-12-24,3,Se reprogramó con técnico senior,5,25.00,19,2027-12-21
+155,3,6,,2027-12-21,Cliente de prueba 66,+593996635593,Teléfono,Calidad,Auditoría sin pruebas de penetración contratadas,Media,Resuelto,2027-12-26,5,Se realizaron pruebas adicionales,5,0.00,27,2027-12-21
+156,4,3,,2027-12-17,Cliente de prueba 17,+593984331824,Email,Calidad,Red WiFi quedó inestable después de la configuración,Media,Resuelto,2027-12-19,2,Se reconfiguró el equipo y se hizo prueba de estrés,4,55.00,32,2027-12-17
+157,4,1,,2027-12-15,Cliente de prueba 38,+593996768275,Email,Calidad,Equipo con polvo interno después del mantenimiento,Alta,Resuelto,2027-12-20,5,Se realizó limpieza correctiva,5,0.00,34,2027-12-15

@@ -1,0 +1,9 @@
+id_sucursal,id_empresa,nombre,direccion,ciudad,provincia,pais,telefono,whatsapp,email,horario,latitud,longitud,activa,creado_en,actualizado_en
+1,1,Sucursal Quito Norte,Av. Amazonas N34-567 y Av. Naciones Unidas,Quito,Pichincha,Ecuador,+59322345678,+593998765432,quito@tecnologiaandina.ec,Lun-Vie 8:00-18:00,-0.1807,-78.4678,1,2026-02-01,2026-12-01
+2,1,Sucursal Guayaquil Centro,Av. 9 de Octubre 456 y Pichincha,Guayaquil,Guayas,Ecuador,+59342987654,+593998765433,guayaquil@tecnologiaandina.ec,Lun-Vie 8:00-18:00,-2.1710,-79.9224,1,2026-02-15,2026-12-01
+3,1,Sucursal Cuenca,Luis Cordero 5-67 y Presidente Córdova,Cuenca,Azuay,Ecuador,+59372345987,+593998765434,cuenca@tecnologiaandina.ec,Lun-Vie 9:00-18:00,-2.9001,-79.0059,1,2026-03-01,2026-11-28
+4,2,Sucursal Guayaquil Puerto,Avenida Malecón 1200,Guayaquil,Guayas,Ecuador,+59342567890,+593998765435,puerto@serviciosdelpacifico.ec,Lun-Sáb 7:00-19:00,-2.1900,-79.8850,1,2026-04-10,2026-11-25
+5,2,Sucursal Manta,Avenida 4 de Noviembre y Calle 15,Manta,Manabí,Ecuador,+59352345678,+593998765436,manta@serviciosdelpacifico.ec,Lun-Vie 8:00-17:00,-0.9677,-80.7089,1,2026-05-20,2026-11-20
+6,2,Sucursal Loja,Av. Cuxibamba y Bolívar,Loja,Loja,Ecuador,+59372987654,+593998765437,loja@serviciosdelpacifico.ec,Lun-Vie 8:00-17:00,-3.9931,-79.2042,0,2026-06-15,2026-11-15
+7,3,Sucursal Ambato Centro,Av. Rodrigo Pachano y Lalama,Ambato,Tungurahua,Ecuador,+59332345987,+593998765438,ambato@sierraazul.ec,Lun-Vie 9:00-18:00,-1.2543,-78.6228,0,2025-07-01,2026-09-15
+8,3,Sucursal Cuenca Feria,Av. Huayna Cápac y Av. Paucarbamba,Cuenca,Azuay,Ecuador,+59372987123,+593998765439,feria@sierraazul.ec,Lun-Dom 10:00-20:00,-2.8850,-79.0100,0,2025-08-10,2026-09-10

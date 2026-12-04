@@ -56,6 +56,7 @@ data/audit_result.json
 # Son para quien construye el programa, no para quien lo usa.
 docs/PROMPTS_*.md
 docs/AUDITORIA_DATOS.md
+docs/QUE_FALTA_AUDITOR.md
 # Trazabilidad: matriz de controles, modelo de amenazas, informe de entrega y capturas
 docs/COMPLIANCE_MATRIX.md
 docs/SECURITY.md

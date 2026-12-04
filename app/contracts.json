@@ -1362,5 +1362,56 @@
   "headerless_sources": [
    "personal_baja.csv"
   ]
+ },
+ "presupuesto_mensual": {
+  "primary_key": "id_presupuesto",
+  "columns": [
+   {
+    "name": "id_presupuesto",
+    "type": "integer",
+    "required": true,
+    "primary_key": true,
+    "classification": "internal"
+   },
+   {
+    "name": "id_sucursal",
+    "type": "integer",
+    "required": true,
+    "references": "sucursales",
+    "classification": "internal"
+   },
+   {
+    "name": "mes",
+    "type": "text",
+    "required": true,
+    "classification": "internal"
+   },
+   {
+    "name": "rubro",
+    "type": "text",
+    "required": true,
+    "allowed": [
+     "servicios_basicos",
+     "mantenimiento",
+     "insumos",
+     "nomina",
+     "compensaciones"
+    ],
+    "classification": "internal"
+   },
+   {
+    "name": "monto",
+    "type": "number",
+    "required": true,
+    "classification": "confidential",
+    "min": 0
+   },
+   {
+    "name": "creado_en",
+    "type": "date",
+    "required": true,
+    "classification": "internal"
+   }
+  ]
  }
 }

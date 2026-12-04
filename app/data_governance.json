@@ -1,0 +1,83 @@
+{
+ "_nota": "Dueno del dato, proposito y retencion por tabla. La clasificacion sale de app/contracts.json. Dias de retencion: tributario 7 anos (2555), personal 5 anos (1825), operativo 2 anos (730).",
+ "tablas": {
+  "empresas": {
+   "dueno": "admin",
+   "proposito": "Maestros de estructura de la empresa",
+   "retencion_dias": 1825,
+   "fuente": "migracion inicial data/raw"
+  },
+  "sucursales": {
+   "dueno": "admin",
+   "proposito": "Maestros de sucursales",
+   "retencion_dias": 1825,
+   "fuente": "migracion inicial data/raw"
+  },
+  "servicios": {
+   "dueno": "gerente",
+   "proposito": "Catalogo comercial de servicios",
+   "retencion_dias": 730,
+   "fuente": "migracion inicial data/raw"
+  },
+  "sucursal_servicio": {
+   "dueno": "gerente",
+   "proposito": "Precios por sucursal",
+   "retencion_dias": 730,
+   "fuente": "migracion inicial data/raw"
+  },
+  "empleados": {
+   "dueno": "admin",
+   "proposito": "Personal y salarios base (estimacion de nomina)",
+   "retencion_dias": 1825,
+   "fuente": "migracion inicial data/raw"
+  },
+  "facturacion_clientes": {
+   "dueno": "gerente",
+   "proposito": "Ingresos, IVA y cobranza",
+   "retencion_dias": 2555,
+   "fuente": "migracion inicial data/raw"
+  },
+  "compras_insumos": {
+   "dueno": "gerente",
+   "proposito": "Gasto en insumos por proveedor",
+   "retencion_dias": 2555,
+   "fuente": "migracion inicial data/raw"
+  },
+  "servicios_basicos": {
+   "dueno": "analista",
+   "proposito": "Gasto en agua, luz e internet",
+   "retencion_dias": 2555,
+   "fuente": "migracion inicial data/raw"
+  },
+  "eventos_mantenimiento": {
+   "dueno": "analista",
+   "proposito": "Paradas y costos de mantenimiento",
+   "retencion_dias": 730,
+   "fuente": "migracion inicial data/raw"
+  },
+  "inventario_equipos": {
+   "dueno": "analista",
+   "proposito": "Equipos y vida util",
+   "retencion_dias": 730,
+   "fuente": "migracion inicial data/raw"
+  },
+  "quejas_reclamos": {
+   "dueno": "gerente",
+   "proposito": "Reclamos, satisfaccion y compensaciones",
+   "retencion_dias": 1825,
+   "fuente": "migracion inicial data/raw"
+  },
+  "asistencia_personal": {
+   "dueno": "admin",
+   "proposito": "Asistencia, ausencias y horas extra",
+   "retencion_dias": 1825,
+   "fuente": "migracion inicial data/raw"
+  },
+  "presupuesto_mensual": {
+   "dueno": "gerente",
+   "proposito": "Presupuesto mensual por rubro que carga el usuario",
+   "retencion_dias": 730,
+   "fuente": "carga del usuario (plantilla)"
+  }
+ }
+}

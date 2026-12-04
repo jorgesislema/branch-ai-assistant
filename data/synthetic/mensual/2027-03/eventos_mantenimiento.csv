@@ -1,0 +1,9 @@
+id_evento,id_sucursal,tipo_evento,categoria,descripcion,fecha_inicio,fecha_fin,horas_parado,costo_mano_obra,costo_materiales,costo_total,proveedor,cubrimiento_seguro,gravedad,estado,observaciones,creado_en
+129,3,Internet,Reparación,Problema con acceso remoto VPN,2027-03-15 09:30,2027-03-15 10:30,1,86.96,0.00,86.96,TechSoporte,0,Baja,Resuelto,,2027-03-15
+130,3,Mobiliario,Reparación,Reemplazo de ruedas de sillas,2027-03-16 10:00,2027-03-16 16:00,6,117.79,20.00,137.79,Mantenimiento General,0,Alta,Resuelto,,2027-03-16
+131,4,Eléctrico,Reparación,Cambio de interruptores defectuosos,2027-03-11 10:30,2027-03-11 15:00,4.5,67.25,0.00,67.25,Electricidad Comercial,1,Media,Resuelto,,2027-03-11
+132,2,Eléctrico,Emergencia,Falla en transformador interno,2027-03-19 08:30,2027-03-19 10:30,2,226.13,80.00,306.13,Electricidad Comercial,0,Media,Resuelto,,2027-03-19
+133,2,Tubería,Emergencia,Obstrucción severa en drenaje principal,2027-03-01 08:00,2027-03-01 16:30,8.5,354.01,247.63,601.64,Hidroservicios,0,Crítica,Resuelto,,2027-03-01
+134,2,Tubería,Emergencia,Limpieza de cisternas,2027-03-03 09:00,2027-03-03 21:42,12.7,410.05,342.97,753.02,Hidroservicios,0,Crítica,Resuelto,,2027-03-03
+135,2,Eléctrico,Emergencia,Cambio de reflectores exteriores,2027-03-23 08:30,2027-03-23 17:42,9.2,407.12,209.99,617.11,Electricidad Comercial,0,Crítica,Resuelto,,2027-03-23
+136,2,Mobiliario,Emergencia,Reparación de puerta corrediza,2027-03-10 15:00,2027-03-11 02:42,11.7,476.92,311.08,788.00,Mantenimiento General,0,Crítica,Resuelto,,2027-03-10

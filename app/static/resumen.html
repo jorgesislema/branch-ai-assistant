@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen - Branch AI Assistant</title>
+<link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/theme.css">
+</head>
+<body>
+<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
+<header class="barra">
+<button id="menu" aria-label="menu">☰</button>
+<nav><a href="/" data-i18n="app.inicio">Inicio</a> · <a href="/resumen" data-i18n="resumen.titulo">Resumen</a> · <a href="/cargar" data-i18n="carga.titulo">Cargar datos</a></nav>
+<span data-i18n="ui.filtros">Filtros</span>
+<select id="f-suc" aria-label="sucursal"></select>
+<input id="f-desde" type="month" value="2027-01" aria-label="desde">
+<input id="f-hasta" type="month" value="2027-12" aria-label="hasta">
+<label><input id="f-comp" type="checkbox" checked> <span data-i18n="ui.comparar">Comparar con periodo anterior</span></label>
+<span class="franja-vivo"><span id="punto" aria-hidden="true">●</span><span id="estado-vivo" data-i18n="vivo.conectando">Conectando…</span> <span id="hace"></span></span>
+<button id="tema" type="button">Claro/Oscuro</button>
+<button id="idioma" type="button">ES/EN</button>
+</header>
+<div style="display:flex">
+<aside class="lateral" id="lateral"><nav><a href="/resumen">Resumen</a><br><a href="/cargar">Cargar</a><br><a href="/calidad">Calidad</a><br><a href="/gobierno">Gobierno</a><br><a href="/demo-ui">Demo</a></nav></aside>
+<main class="rejilla">
+<div data-chips class="c12"></div>
+<div class="c12"><p id="sin-datos" class="vacio" data-i18n="ui.sin_datos" hidden>Sin datos para este filtro</p></div>
+<section class="c4" id="kpi-ingresos_subtotal"></section>
+<section class="c4" id="kpi-gastos_totales"></section>
+<section class="c4" id="kpi-utilidad_operativa"></section>
+<section class="c4" id="kpi-margen_operativo_pct"></section>
+<section class="c4" id="kpi-disponibilidad_pct"></section>
+<section class="c4" id="kpi-satisfaccion_promedio"></section>
+<section class="c8" id="p-inge"></section>
+<section class="c4" id="p-gastos"></section>
+<section class="c6" id="p-mapa"></section>
+<section class="c6" id="p-rank"></section>
+<section class="c6" id="p-alert"></section>
+<section class="c6" id="p-cambio"></section>
+</main>
+</div>
+<script src="/static/vendor/echarts.min.js"></script>
+<script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/ui.js" defer></script>
+<script src="/static/js/resumen.js" defer></script>
+<script src="/static/js/chat.js" defer></script>
+<script src="/static/js/campana.js" defer></script>
+</body>
+</html>

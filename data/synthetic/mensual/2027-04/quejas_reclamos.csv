@@ -1,0 +1,8 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+100,1,4,,2027-04-01,Cliente de prueba 63,+593996292989,WhatsApp,Instalación,Cámara sin acceso remoto configurado,Media,Resuelto,2027-04-04,3,,5,40.00,6,2027-04-01
+101,2,1,,2027-04-07,Cliente de prueba 14,+593983201775,Teléfono,Calidad,Auditoría de seguridad incompleta según contrato,Media,Resuelto,2027-04-12,5,Se completó auditoría y se entregó informe adicional,3,55.00,12,2027-04-07
+102,2,1,,2027-04-12,Cliente de prueba 03,+593985518744,Email,Calidad,No se realizó limpieza interna como prometía el servicio,Alta,Resuelto,2027-04-17,5,Se realizó limpieza interna sin costo,5,0.00,18,2027-04-12
+103,3,4,,2027-04-06,Cliente de prueba 17,+593999752632,Email,Capacitación,Horario del curso no se ajustaba al cliente,Baja,Resuelto,2027-04-07,1,Se ajustó horario y se dio sesión extra,5,0.00,23,2027-04-06
+104,3,6,,2027-04-12,Cliente de prueba 13,+593993031274,Email,Consultoría,Recomendaciones no aplicables al tamaño del negocio,Alta,Resuelto,2027-04-16,4,Se ajustó informe a la realidad del cliente,4,40.00,25,2027-04-12
+105,4,3,,2027-04-08,Cliente de prueba 39,+593995382704,Email,Consultoría,Recomendaciones no aplicables al tamaño del negocio,Alta,Resuelto,2027-04-10,2,Se ajustó informe a la realidad del cliente,5,40.00,28,2027-04-08
+106,5,3,,2027-04-06,Cliente de prueba 15,+593986259769,Teléfono,Seguridad,Servicio afectado por ataque ransomware,Media,Resuelto,2027-04-08,2,Se restauró servicio desde backup y se reforzó seguridad,3,40.00,40,2027-04-06

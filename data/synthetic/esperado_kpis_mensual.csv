@@ -1,0 +1,14 @@
+mes,facturas_emitidas,ingresos_subtotal,iva,servicios_prestados,compras_monto,servicios_basicos_monto,mantenimiento_costo,horas_parado,eventos_mantenimiento,reclamos_recibidos,compensaciones,satisfaccion_promedio,horas_trabajadas,horas_extra,horas_programadas,horas_ausencia,filas_asistencia,escenario
+2026-12,15,2886.0,432.9,57,12534.61,5542.24,451.85,7.5,2,4,105,4.0,6161.16,61.0,6192.0,91.84,840,
+2027-01,16,4040.0,606.0,76,254.1,5540.28,919.2,12.5,4,6,80,4.17,6175.35,69.0,6232.0,125.65,840,
+2027-02,13,3770.0,565.5,62,1245.71,5564.63,220.22,6.5,2,6,145,3.83,5605.91,54.0,5628.0,76.09,800,
+2027-03,18,4160.0,624.0,76,3776.15,5551.86,3357.9,55.6,8,3,80,3.67,6795.08,56.0,6856.0,116.92,920,"Cuatro emergencias criticas en la sucursal 2: el gasto de mantenimiento sube a $3.358 (un mes normal ronda $200 a $1.000) y las horas paradas a 55,6."
+2027-04,13,2769.0,415.35,50,14573.11,5542.81,720.52,15.0,4,7,215,4.29,6705.34,60.0,6732.0,86.66,880,
+2027-05,15,3510.0,526.5,57,14979.13,5550.83,1024.83,14.0,4,6,160,4.0,6153.42,54.0,6152.0,52.58,840,
+2027-06,17,3290.0,493.5,65,1150.11,5747.8,376.74,7.0,2,4,190,4.0,6743.83,45.0,6760.0,61.17,880,"Sube 18% la tarifa de agua y luz en todas las sucursales. El total de servicios basicos sube cerca de 3,5% (de $5.552 a $5.748); se ve claro solo al mirar agua y luz."
+2027-07,15,3385.0,507.75,68,5528.46,5781.35,971.24,10.0,4,8,225,4.0,6839.65,61.0,6872.0,93.35,880,
+2027-08,13,3098.0,464.7,63,1108.78,5756.07,745.25,15.5,4,3,55,4.33,6599.93,79.0,6612.0,91.07,880,"Cobranza lenta: muchas facturas emitidas pasan de 35 dias para pagarse. La cartera vencida se ve en 2027-09 (sube de $299 a $2.875), porque una factura vence 30 dias despues de emitida."
+2027-09,14,2925.0,438.75,62,798.92,5758.69,796.29,15.5,4,5,130,4.4,6762.84,60.0,6772.0,69.16,880,
+2027-10,16,2720.0,408.0,59,18113.79,5765.99,342.94,6.5,2,13,984.15,3.0,6412.27,62.0,6460.0,109.73,840,"Ola de 9 reclamos en la sucursal 3: la satisfaccion promedio baja a 3,0 (normal: 3,7 a 4,6) y las compensaciones suben a $984 (normal: $55 a $240)."
+2027-11,20,5166.0,774.9,109,23531.15,5744.14,351.75,6.5,2,7,240,4.14,6193.24,46.0,6248.0,100.76,880,Mes de ventas fuerte: el subtotal facturado sube a $5.166 (unos 50% sobre un mes normal). Sirve para probar picos en los graficos.
+2027-12,16,4155.0,623.25,79,1755.23,5744.04,1026.06,13.0,4,5,80,4.6,7124.17,68.0,7148.0,91.83,920,

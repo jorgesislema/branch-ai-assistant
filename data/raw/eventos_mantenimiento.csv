@@ -1,0 +1,121 @@
+id_evento,id_sucursal,tipo_evento,categoria,descripcion,fecha_inicio,fecha_fin,horas_parado,costo_mano_obra,costo_materiales,costo_total,proveedor,cubrimiento_seguro,gravedad,estado,observaciones,creado_en
+1,1,Tubería,Emergencia,Fuga en tubería principal del baño,2022-01-15 08:30,2022-01-15 13:00,4.5,180.00,100.00,280.00,Plomería Express,0,Alta,Resuelto,Requirió cierre temporal del servicio,2022-01-15
+2,1,Internet,Reparación,Caída del servicio de internet por falla en router,2022-01-22 10:00,2022-01-22 12:00,2.0,45.00,40.00,85.00,TechSoporte,0,Media,Resuelto,Se reemplazó el router,2022-01-22
+3,2,Eléctrico,Mantenimiento,Revisión de tablero eléctrico principal,2022-02-05 09:00,2022-02-05 11:00,2.0,120.00,30.00,150.00,Electricidad Comercial,1,Baja,Resuelto,Mantenimiento programado,2022-02-05
+4,3,Tubería,Reparación,Desatasco de tubería en cocina,2022-02-10 14:00,2022-02-10 15:30,1.5,95.00,25.00,120.00,Plomería Rápida,0,Media,Resuelto,,2022-02-10
+5,4,Mobiliario,Mantenimiento,Reparación de sillas de oficina,2022-02-18 11:00,2022-02-18 12:30,1.5,60.00,45.00,105.00,Mantenimiento General,0,Baja,Resuelto,,2022-02-18
+6,1,Eléctrico,Emergencia,Cortocircuito en área de servidores,2022-03-03 16:45,2022-03-03 20:30,3.75,250.00,180.00,430.00,Electricidad 24/7,1,Alta,Resuelto,Se activó el seguro,2022-03-03
+7,5,Internet,Reparación,Problemas de conectividad intermitente,2022-03-12 09:30,2022-03-12 11:00,1.5,40.00,35.00,75.00,NetFix Solutions,0,Media,Resuelto,,2022-03-12
+8,2,Tubería,Preventivo,Limpieza de tanques de agua,2022-03-20 08:00,2022-03-20 12:00,4.0,200.00,80.00,280.00,Hidroservicios,1,Baja,Resuelto,Mantenimiento trimestral,2022-03-20
+9,1,Mobiliario,Reparación,Reparación de escritorio dañado,2022-04-05 10:00,2022-04-05 11:30,1.5,70.00,55.00,125.00,Carpintería Moderna,0,Baja,Resuelto,,2022-04-05
+10,3,Eléctrico,Reparación,Falla en sistema de iluminación,2022-04-18 15:20,2022-04-18 17:45,2.4,110.00,90.00,200.00,Electricidad Comercial,0,Media,Resuelto,,2022-04-18
+11,4,Tubería,Emergencia,Rotura de tubería de agua caliente,2022-05-02 07:15,2022-05-02 13:30,6.25,320.00,240.00,560.00,Plomería Express,1,Crítica,Resuelto,Afectó operación matutina completa,2022-05-02
+12,2,Internet,Mantenimiento,Actualización de firmware de equipos de red,2022-05-15 18:00,2022-05-15 20:00,2.0,80.00,0.00,80.00,TechSoporte,0,Baja,Resuelto,Realizado fuera de horario laboral,2022-05-15
+13,5,Eléctrico,Preventivo,Revisión de conexiones eléctricas,2022-06-01 09:00,2022-06-01 12:00,3.0,150.00,45.00,195.00,Electricidad 24/7,1,Baja,Resuelto,,2022-06-01
+14,1,Tubería,Reparación,Fuga en grifo del lavamanos,2022-06-14 11:30,2022-06-14 12:45,1.25,65.00,30.00,95.00,Plomería Rápida,0,Baja,Resuelto,,2022-06-14
+15,3,Mobiliario,Reparación,Reemplazo de ruedas de sillas,2022-06-28 14:00,2022-06-28 15:30,1.5,55.00,40.00,95.00,Mantenimiento General,0,Baja,Resuelto,,2022-06-28
+16,4,Internet,Emergencia,Caída total del servicio por falla ISP,2022-07-10 08:00,2022-07-10 14:30,6.5,120.00,0.00,120.00,NetFix Solutions,0,Alta,Resuelto,Proveedor externo tuvo falla regional,2022-07-10
+17,2,Tubería,Mantenimiento,Limpieza de desagües,2022-07-22 09:00,2022-07-22 11:00,2.0,140.00,60.00,200.00,Hidroservicios,1,Baja,Resuelto,,2022-07-22
+18,5,Eléctrico,Reparación,Falla en aire acondicionado,2022-08-05 13:45,2022-08-05 16:30,2.75,180.00,220.00,400.00,ClimaControl SA,0,Alta,Resuelto,Requirió reemplazo de compresor,2022-08-05
+19,1,Mobiliario,Mantenimiento,Barnizado de mesas de reunión,2022-08-18 08:00,2022-08-18 12:00,4.0,160.00,85.00,245.00,Carpintería Moderna,0,Baja,Resuelto,,2022-08-18
+20,3,Tubería,Reparación,Reemplazo de válvula de agua,2022-09-02 10:30,2022-09-02 12:00,1.5,85.00,65.00,150.00,Plomería Express,0,Media,Resuelto,,2022-09-02
+21,4,Eléctrico,Preventivo,Revisión de generador eléctrico,2022-09-20 09:00,2022-09-20 11:30,2.5,190.00,110.00,300.00,Electricidad 24/7,1,Baja,Resuelto,,2022-09-20
+22,2,Internet,Reparación,Configuración de nuevo firewall,2022-10-05 14:00,2022-10-05 16:00,2.0,95.00,0.00,95.00,TechSoporte,0,Media,Resuelto,,2022-10-05
+23,5,Mobiliario,Reparación,Reparación de puerta de oficina,2022-10-18 11:00,2022-10-18 12:30,1.5,75.00,50.00,125.00,Mantenimiento General,0,Baja,Resuelto,,2022-10-18
+24,1,Tubería,Emergencia,Inundación por tubería rota,2022-11-02 06:30,2022-11-02 11:45,5.25,280.00,195.00,475.00,Plomería Express,1,Crítica,Resuelto,Área fuera de servicio por 5 horas,2022-11-02
+25,3,Eléctrico,Mantenimiento,Cambio de luminarias LED,2022-11-15 09:00,2022-11-15 13:00,4.0,170.00,280.00,450.00,Electricidad Comercial,0,Baja,Resuelto,Mejora de eficiencia energética,2022-11-15
+26,4,Internet,Reparación,Problema con servidor local,2022-12-01 10:00,2022-12-01 12:30,2.5,110.00,0.00,110.00,TechSoporte,0,Media,Resuelto,,2022-12-01
+27,2,Tubería,Reparación,Fuga en tubería de drenaje,2022-12-15 15:30,2022-12-15 17:00,1.5,90.00,55.00,145.00,Plomería Rápida,0,Media,Resuelto,,2022-12-15
+28,1,Eléctrico,Reparación,Falla en UPS de servidores,2023-01-10 14:20,2023-01-10 16:45,2.4,160.00,350.00,510.00,Electricidad 24/7,1,Alta,Resuelto,Se reemplazó batería del UPS,2023-01-10
+29,5,Mobiliario,Mantenimiento,Pintura de paredes de oficina,2023-01-25 08:00,2023-01-25 17:00,9.0,320.00,180.00,500.00,Pinturas Profesionales,0,Baja,Resuelto,Realizado en fin de semana,2023-01-25
+30,3,Internet,Preventivo,Optimización de red WiFi,2023-02-08 09:00,2023-02-08 11:30,2.5,85.00,0.00,85.00,NetFix Solutions,0,Baja,Resuelto,,2023-02-08
+31,4,Tubería,Mantenimiento,Revisión de bomba de agua,2023-02-22 10:00,2023-02-22 12:00,2.0,130.00,70.00,200.00,Hidroservicios,1,Baja,Resuelto,,2023-02-22
+32,2,Eléctrico,Emergencia,Apagón por falla en transformador,2023-03-05 11:30,2023-03-05 16:00,4.5,220.00,0.00,220.00,Empresa Eléctrica,0,Alta,Resuelto,Falla externa de la compañía eléctrica,2023-03-05
+33,1,Mobiliario,Reparación,Reparación de archiveros,2023-03-20 13:00,2023-03-20 14:30,1.5,65.00,35.00,100.00,Mantenimiento General,0,Baja,Resuelto,,2023-03-20
+34,5,Tubería,Reparación,Cambio de llave de paso,2023-04-03 09:45,2023-04-03 11:15,1.5,80.00,45.00,125.00,Plomería Express,0,Media,Resuelto,,2023-04-03
+35,3,Eléctrico,Reparación,Falla en tomacorrientes,2023-04-18 16:30,2023-04-18 18:00,1.5,75.00,60.00,135.00,Electricidad Comercial,0,Media,Resuelto,,2023-04-18
+36,4,Internet,Emergencia,Ataque de denegación de servicio,2023-05-02 10:00,2023-05-02 14:00,4.0,180.00,0.00,180.00,CyberSec Solutions,0,Alta,Resuelto,Se implementaron medidas de seguridad,2023-05-02
+37,2,Mobiliario,Mantenimiento,Limpieza profunda de alfombras,2023-05-18 08:00,2023-05-18 12:00,4.0,240.00,90.00,330.00,Limpieza Profesional,0,Baja,Resuelto,,2023-05-18
+38,1,Tubería,Preventivo,Inspección con cámara de tuberías,2023-06-01 09:00,2023-06-01 11:00,2.0,150.00,0.00,150.00,Plomería Rápida,1,Baja,Resuelto,Diagnóstico preventivo,2023-06-01
+39,5,Eléctrico,Reparación,Cambio de balastros en luminarias,2023-06-15 14:00,2023-06-15 16:30,2.5,95.00,120.00,215.00,Electricidad 24/7,0,Media,Resuelto,,2023-06-15
+40,3,Internet,Reparación,Problema con impresora en red,2023-07-01 11:30,2023-07-01 13:00,1.5,60.00,45.00,105.00,TechSoporte,0,Media,Resuelto,,2023-07-01
+41,4,Tubería,Reparación,Fuga en conexión de lavamanos,2023-07-18 10:00,2023-07-18 11:30,1.5,75.00,35.00,110.00,Plomería Express,0,Baja,Resuelto,,2023-07-18
+42,2,Eléctrico,Mantenimiento,Revisión de sistema de tierra,2023-08-02 09:00,2023-08-02 12:00,3.0,180.00,85.00,265.00,Electricidad Comercial,1,Baja,Resuelto,,2023-08-02
+43,1,Mobiliario,Reparación,Reparación de cerradura de puerta,2023-08-18 15:00,2023-08-18 16:30,1.5,70.00,55.00,125.00,Cerrajería 24h,0,Baja,Resuelto,,2023-08-18
+44,5,Internet,Reparación,Falla en switch de red,2023-09-01 13:30,2023-09-01 15:45,2.25,90.00,180.00,270.00,NetFix Solutions,0,Alta,Resuelto,Se reemplazó el switch,2023-09-01
+45,3,Tubería,Emergencia,Obstrucción severa en drenaje principal,2023-09-20 08:00,2023-09-20 12:30,4.5,220.00,140.00,360.00,Hidroservicios,1,Alta,Resuelto,Requirió equipo especializado,2023-09-20
+46,4,Eléctrico,Reparación,Falla en interruptor diferencial,2023-10-05 16:00,2023-10-05 17:30,1.5,85.00,95.00,180.00,Electricidad 24/7,0,Media,Resuelto,,2023-10-05
+47,2,Mobiliario,Reparación,Reparación de mesa de conferencias,2023-10-20 10:30,2023-10-20 12:00,1.5,80.00,60.00,140.00,Carpintería Moderna,0,Baja,Resuelto,,2023-10-20
+48,1,Tubería,Reparación,Cambio de manguera flexible,2023-11-03 11:00,2023-11-03 12:15,1.25,55.00,25.00,80.00,Plomería Rápida,0,Baja,Resuelto,,2023-11-03
+49,5,Eléctrico,Preventivo,Mantenimiento de tablero eléctrico,2023-11-18 09:00,2023-11-18 11:30,2.5,140.00,40.00,180.00,Electricidad Comercial,1,Baja,Resuelto,,2023-11-18
+50,3,Internet,Mantenimiento,Actualización de antivirus en red,2023-12-01 14:00,2023-12-01 16:00,2.0,95.00,0.00,95.00,CyberSec Solutions,0,Baja,Resuelto,,2023-12-01
+51,4,Tubería,Reparación,Fuga en tubería de PVC,2023-12-15 10:30,2023-12-15 12:00,1.5,70.00,50.00,120.00,Plomería Express,0,Media,Resuelto,,2023-12-15
+52,2,Eléctrico,Emergencia,Sobrecarga en circuito de servidores,2024-01-08 19:30,2024-01-08 22:45,3.25,240.00,320.00,560.00,Electricidad 24/7,1,Alta,Resuelto,Se redistribuyó la carga eléctrica,2024-01-08
+53,1,Mobiliario,Mantenimiento,Ajuste de bisagras y tornillos,2024-01-25 09:00,2024-01-25 11:00,2.0,85.00,30.00,115.00,Mantenimiento General,0,Baja,Resuelto,,2024-01-25
+54,5,Tubería,Reparación,Reemplazo de sifón,2024-02-10 13:00,2024-02-10 14:30,1.5,75.00,40.00,115.00,Plomería Rápida,0,Media,Resuelto,,2024-02-10
+55,3,Eléctrico,Reparación,Cambio de reflectores exteriores,2024-02-25 16:00,2024-02-25 18:00,2.0,110.00,180.00,290.00,Electricidad Comercial,0,Media,Resuelto,,2024-02-25
+56,4,Internet,Reparación,Problema con servidor de archivos,2024-03-12 10:00,2024-03-12 12:30,2.5,105.00,0.00,105.00,TechSoporte,0,Media,Resuelto,,2024-03-12
+57,2,Tubería,Preventivo,Limpieza de cisternas,2024-03-28 08:00,2024-03-28 12:00,4.0,220.00,95.00,315.00,Hidroservicios,1,Baja,Resuelto,,2024-03-28
+58,1,Eléctrico,Reparación,Falla en regulador de voltaje,2024-04-10 14:45,2024-04-10 16:30,1.75,95.00,140.00,235.00,Electricidad 24/7,0,Media,Resuelto,,2024-04-10
+59,5,Mobiliario,Reparación,Reparación de gavetas,2024-04-25 11:30,2024-04-25 13:00,1.5,65.00,40.00,105.00,Carpintería Moderna,0,Baja,Resuelto,,2024-04-25
+60,3,Internet,Emergencia,Caída de servidor de correo,2024-05-10 08:30,2024-05-10 11:45,3.25,140.00,0.00,140.00,TechSoporte,0,Alta,Resuelto,Afectó comunicaciones por 3 horas,2024-05-10
+61,4,Tubería,Reparación,Fuga en tubería de agua fría,2024-05-28 15:00,2024-05-28 16:30,1.5,80.00,55.00,135.00,Plomería Express,0,Media,Resuelto,,2024-05-28
+62,2,Eléctrico,Mantenimiento,Revisión de cableado estructurado,2024-06-12 09:00,2024-06-12 12:00,3.0,165.00,75.00,240.00,Electricidad Comercial,1,Baja,Resuelto,,2024-06-12
+63,1,Mobiliario,Reparación,Reemplazo de manijas de puertas,2024-06-28 10:30,2024-06-28 11:45,1.25,60.00,85.00,145.00,Cerrajería 24h,0,Baja,Resuelto,,2024-06-28
+64,5,Tubería,Emergencia,Rotura de tubería matriz,2024-07-15 07:00,2024-07-15 13:30,6.5,350.00,280.00,630.00,Plomería Express,1,Crítica,Resuelto,Sucursal cerrada medio día,2024-07-15
+65,3,Eléctrico,Reparación,Falla en sistema de alarma,2024-07-30 16:30,2024-07-30 18:00,1.5,90.00,120.00,210.00,Seguridad Total,0,Media,Resuelto,,2024-07-30
+66,4,Internet,Preventivo,Backup de configuraciones de red,2024-08-14 09:00,2024-08-14 11:00,2.0,75.00,0.00,75.00,NetFix Solutions,0,Baja,Resuelto,,2024-08-14
+67,2,Tubería,Reparación,Cambio de empaques de grifos,2024-08-30 13:30,2024-08-30 15:00,1.5,65.00,30.00,95.00,Plomería Rápida,0,Baja,Resuelto,,2024-08-30
+68,1,Eléctrico,Reparación,Instalación de nuevo circuito,2024-09-12 10:00,2024-09-12 13:00,3.0,180.00,220.00,400.00,Electricidad 24/7,0,Media,Resuelto,Para nuevo equipo,2024-09-12
+69,5,Mobiliario,Mantenimiento,Pulido de pisos de madera,2024-09-28 08:00,2024-09-28 17:00,9.0,380.00,150.00,530.00,Pisos y Acabados,0,Baja,Resuelto,Realizado en fin de semana,2024-09-28
+70,3,Internet,Reparación,Problema con acceso remoto VPN,2024-10-15 14:00,2024-10-15 16:00,2.0,85.00,0.00,85.00,TechSoporte,0,Media,Resuelto,,2024-10-15
+71,4,Tubería,Mantenimiento,Revisión de válvulas de seguridad,2024-10-30 09:00,2024-10-30 11:00,2.0,130.00,50.00,180.00,Hidroservicios,1,Baja,Resuelto,,2024-10-30
+72,2,Eléctrico,Emergencia,Falla en transformador interno,2024-11-12 11:00,2024-11-12 15:30,4.5,280.00,450.00,730.00,Electricidad Comercial,1,Crítica,Resuelto,Se activó el seguro,2024-11-12
+73,1,Mobiliario,Reparación,Reparación de estantería,2024-11-28 15:30,2024-11-28 17:00,1.5,70.00,45.00,115.00,Mantenimiento General,0,Baja,Resuelto,,2024-11-28
+74,5,Tubería,Reparación,Desatasco de inodoro,2024-12-10 10:00,2024-12-10 11:15,1.25,60.00,20.00,80.00,Plomería Rápida,0,Baja,Resuelto,,2024-12-10
+75,3,Eléctrico,Preventivo,Mantenimiento de generador,2024-12-28 09:00,2024-12-28 12:00,3.0,200.00,130.00,330.00,Electricidad 24/7,1,Baja,Resuelto,,2024-12-28
+76,4,Internet,Reparación,Configuración de nuevo router,2025-01-15 13:00,2025-01-15 15:00,2.0,90.00,160.00,250.00,NetFix Solutions,0,Media,Resuelto,,2025-01-15
+77,2,Tubería,Reparación,Fuga en conexión de máquina de café,2025-01-30 14:30,2025-01-30 15:45,1.25,55.00,25.00,80.00,Plomería Express,0,Baja,Resuelto,,2025-01-30
+78,1,Eléctrico,Mantenimiento,Revisión de paneles solares,2025-02-12 09:00,2025-02-12 12:00,3.0,220.00,80.00,300.00,Energía Solar EC,1,Baja,Resuelto,,2025-02-12
+79,5,Mobiliario,Reparación,Reparación de silla ergonómica,2025-02-28 11:00,2025-02-28 12:30,1.5,75.00,65.00,140.00,Mobiliario Office,0,Baja,Resuelto,,2025-02-28
+80,3,Tubería,Emergencia,Inundación por tubería de desagüe,2025-03-15 07:30,2025-03-15 12:00,4.5,260.00,180.00,440.00,Hidroservicios,1,Alta,Resuelto,Área de recepción afectada,2025-03-15
+81,4,Eléctrico,Reparación,Falla en sistema de iluminación LED,2025-03-30 16:00,2025-03-30 18:00,2.0,105.00,150.00,255.00,Electricidad Comercial,0,Media,Resuelto,,2025-03-30
+82,2,Internet,Reparación,Problema con telefonía IP,2025-04-15 10:30,2025-04-15 12:45,2.25,95.00,0.00,95.00,TechSoporte,0,Media,Resuelto,,2025-04-15
+83,1,Tubería,Reparación,Cambio de flotador de tanque,2025-04-30 13:30,2025-04-30 14:45,1.25,60.00,35.00,95.00,Plomería Rápida,0,Baja,Resuelto,,2025-04-30
+84,5,Eléctrico,Reparación,Instalación de nuevo tomacorriente,2025-05-18 09:30,2025-05-18 11:00,1.5,70.00,45.00,115.00,Electricidad 24/7,0,Baja,Resuelto,,2025-05-18
+85,3,Mobiliario,Mantenimiento,Limpieza de muebles de oficina,2025-06-02 08:00,2025-06-02 12:00,4.0,280.00,110.00,390.00,Limpieza Profesional,0,Baja,Resuelto,,2025-06-02
+86,4,Tubería,Preventivo,Inspección de tuberías con cámara,2025-06-18 09:00,2025-06-18 11:30,2.5,160.00,0.00,160.00,Plomería Express,1,Baja,Resuelto,,2025-06-18
+87,2,Eléctrico,Reparación,Falla en estabilizador de voltaje,2025-07-05 15:00,2025-07-05 16:45,1.75,85.00,175.00,260.00,Electricidad Comercial,0,Media,Resuelto,,2025-07-05
+88,1,Internet,Emergencia,Ataque ransomware en red local,2025-07-22 09:00,2025-07-22 14:30,5.5,320.00,0.00,320.00,CyberSec Solutions,0,Crítica,Resuelto,Se aisló la red y se restauró desde backup,2025-07-22
+89,5,Tubería,Reparación,Fuga en manguera de lavadora,2025-08-08 14:00,2025-08-08 15:15,1.25,50.00,30.00,80.00,Plomería Rápida,0,Baja,Resuelto,,2025-08-08
+90,3,Eléctrico,Mantenimiento,Revisión de sistema de emergencia,2025-08-25 09:00,2025-08-25 11:30,2.5,175.00,90.00,265.00,Electricidad 24/7,1,Baja,Resuelto,,2025-08-25
+91,4,Mobiliario,Reparación,Reparación de mesa de trabajo,2025-09-10 11:30,2025-09-10 13:00,1.5,75.00,55.00,130.00,Carpintería Moderna,0,Baja,Resuelto,,2025-09-10
+92,2,Tubería,Reparación,Cambio de llave de jardín,2025-09-28 10:00,2025-09-28 11:15,1.25,45.00,25.00,70.00,Plomería Express,0,Baja,Resuelto,,2025-09-28
+93,1,Eléctrico,Reparación,Falla en sistema de CCTV,2025-10-15 16:30,2025-10-15 18:30,2.0,120.00,240.00,360.00,Seguridad Total,0,Alta,Resuelto,Se reemplazaron 3 cámaras,2025-10-15
+94,5,Internet,Reparación,Problema con punto de acceso WiFi,2025-10-30 13:00,2025-10-30 14:45,1.75,70.00,85.00,155.00,NetFix Solutions,0,Media,Resuelto,,2025-10-30
+95,3,Tubería,Reparación,Desatasco de lavabo,2025-11-12 14:30,2025-11-12 15:45,1.25,55.00,20.00,75.00,Plomería Rápida,0,Baja,Resuelto,,2025-11-12
+96,4,Eléctrico,Emergencia,Cortocircuito en oficina principal,2025-11-28 10:00,2025-11-28 13:30,3.5,260.00,195.00,455.00,Electricidad Comercial,1,Alta,Resuelto,,2025-11-28
+97,2,Mobiliario,Mantenimiento,Barnizado de escritorios,2025-12-15 08:00,2025-12-15 16:00,8.0,340.00,220.00,560.00,Carpintería Moderna,0,Baja,Resuelto,Realizado en fin de semana,2025-12-15
+98,1,Tubería,Reparación,Fuga en conexión de calentador,2026-01-08 11:30,2026-01-08 13:00,1.5,80.00,70.00,150.00,Plomería Express,0,Media,Resuelto,,2026-01-08
+99,5,Eléctrico,Preventivo,Revisión de sistema eléctrico completo,2026-01-25 09:00,2026-01-25 13:00,4.0,240.00,100.00,340.00,Electricidad 24/7,1,Baja,Resuelto,,2026-01-25
+100,3,Internet,Reparación,Problema con servidor de impresión,2026-02-10 15:00,2026-02-10 17:00,2.0,85.00,0.00,85.00,TechSoporte,0,Media,Resuelto,,2026-02-10
+101,4,Tubería,Reparación,Cambio de tubería de PVC dañada,2026-02-28 10:30,2026-02-28 12:30,2.0,95.00,85.00,180.00,Plomería Rápida,0,Media,Resuelto,,2026-02-28
+102,2,Eléctrico,Reparación,Falla en sistema de climatización,2026-03-15 14:00,2026-03-15 17:30,3.5,220.00,380.00,600.00,ClimaControl SA,0,Alta,Resuelto,Requirió reemplazo de componentes,2026-03-15
+103,1,Mobiliario,Reparación,Reparación de puerta corrediza,2026-03-30 09:30,2026-03-30 11:30,2.0,90.00,120.00,210.00,Mantenimiento General,0,Media,Resuelto,,2026-03-30
+104,5,Tubería,Emergencia,Rotura de tubería de agua caliente,2026-04-18 06:45,2026-04-18 11:30,4.75,290.00,220.00,510.00,Plomería Express,1,Crítica,Resuelto,Sucursal sin agua caliente por 5 horas,2026-04-18
+105,3,Eléctrico,Reparación,Cambio de interruptores defectuosos,2026-05-05 16:00,2026-05-05 17:30,1.5,75.00,90.00,165.00,Electricidad Comercial,0,Media,Resuelto,,2026-05-05
+106,4,Internet,Mantenimiento,Optimización de ancho de banda,2026-05-22 09:00,2026-05-22 11:30,2.5,100.00,0.00,100.00,NetFix Solutions,0,Baja,Resuelto,,2026-05-22
+107,2,Tubería,Reparación,Fuga en tanque de reserva,2026-06-08 13:30,2026-06-08 15:30,2.0,110.00,140.00,250.00,Hidroservicios,0,Alta,Resuelto,,2026-06-08
+108,1,Eléctrico,Preventivo,Mantenimiento de tablero principal,2026-06-25 09:00,2026-06-25 12:00,3.0,190.00,65.00,255.00,Electricidad 24/7,1,Baja,Resuelto,,2026-06-25
+109,5,Mobiliario,Reparación,Reparación de cajón de archivo,2026-07-12 11:00,2026-07-12 12:15,1.25,55.00,35.00,90.00,Carpintería Moderna,0,Baja,Resuelto,,2026-07-12
+110,3,Tubería,Reparación,Cambio de empaque de grifo,2026-07-30 14:30,2026-07-30 15:45,1.25,50.00,20.00,70.00,Plomería Rápida,0,Baja,Resuelto,,2026-07-30
+111,4,Eléctrico,Reparación,Falla en luces de emergencia,2026-08-15 15:00,2026-08-15 17:00,2.0,95.00,160.00,255.00,Electricidad Comercial,0,Media,Resuelto,,2026-08-15
+112,2,Internet,Emergencia,Caída masiva de red por actualización fallida,2026-09-02 08:00,2026-09-02 12:30,4.5,180.00,0.00,180.00,TechSoporte,0,Alta,Resuelto,Se revirtió la actualización,2026-09-02
+113,1,Tubería,Reparación,Desatasco de drenaje de piso,2026-09-20 10:30,2026-09-20 12:00,1.5,70.00,45.00,115.00,Plomería Express,0,Media,Resuelto,,2026-09-20
+114,5,Eléctrico,Reparación,Instalación de nuevo breaker,2026-10-08 09:30,2026-10-08 11:30,2.0,110.00,130.00,240.00,Electricidad 24/7,0,Media,Resuelto,,2026-10-08
+115,3,Mobiliario,Mantenimiento,Reparación de alfombra dañada,2026-10-25 08:00,2026-10-25 12:00,4.0,260.00,180.00,440.00,Pisos y Acabados,0,Baja,Resuelto,,2026-10-25
+116,4,Tubería,Preventivo,Limpieza de tuberías de desagüe,2026-11-10 09:00,2026-11-10 11:30,2.5,140.00,55.00,195.00,Hidroservicios,1,Baja,Resuelto,,2026-11-10
+117,2,Eléctrico,Reparación,Falla en sistema de acceso biométrico,2026-11-28 14:00,2026-11-28 16:30,2.5,150.00,280.00,430.00,Seguridad Total,0,Alta,Resuelto,,2026-11-28
+118,1,Internet,Reparación,Problema con conexión a sucursal remota,2026-11-30 10:00,2026-11-30 12:30,2.5,110.00,0.00,110.00,NetFix Solutions,0,Media,Resuelto,En proceso de diagnóstico,2026-11-30
+119,5,Tubería,Reparación,Fuga en conexión de dispensador de agua,2026-12-01 15:30,2026-12-01 16:45,1.25,60.00,35.00,95.00,Plomería Rápida,0,Baja,En proceso,Técnico programado para mañana,2026-12-01
+120,3,Eléctrico,Reparación,Cambio de luminarias en área de almacén,2026-12-02 09:00,2026-12-02 11:30,2.5,120.00,195.00,315.00,Electricidad Comercial,0,Media,En proceso,Trabajo en curso,2026-12-02

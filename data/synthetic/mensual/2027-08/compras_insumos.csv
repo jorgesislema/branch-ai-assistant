@@ -1,0 +1,8 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+184,1,2027-08-27,Café Ecuador,Cafetería,Café en grano 1kg,2,14.69,29.38,Tarjeta,FAC-CA-2624,Pagado,2027-08-27
+185,2,2027-08-17,TechSupply EC,Tecnología,Adaptadores HDMI-VGA,2,9.47,18.94,Tarjeta,FAC-TE-5855,Pagado,2027-08-17
+186,3,2027-08-26,Megaoffice,Oficina,Archivadores metálicos,2,274.51,549.02,Transferencia,FAC-ME-3918,Pagado,2027-08-26
+187,3,2027-08-25,Supermaxi,Limpieza,Paños de microfibra,5,2.83,14.15,Transferencia,FAC-SU-2351,Pagado,2027-08-25
+188,4,2027-08-04,Café Ecuador,Cafetería,Té surtido caja 100,10,18.21,182.10,Tarjeta,FAC-CA-8227,Pagado,2027-08-04
+189,4,2027-08-09,Kyper,Papelería,Lápices HB caja 12,50,2.32,116.00,Tarjeta,FAC-KY-9807,Pagado,2027-08-09
+190,5,2027-08-04,Megaoffice,Oficina,Sillas ergonómicas,1,199.19,199.19,Transferencia,FAC-ME-6943,Pagado,2027-08-04

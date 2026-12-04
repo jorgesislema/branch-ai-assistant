@@ -1,0 +1,3 @@
+Archivos de prueba con un defecto cada uno. DATOS SINTETICOS.
+esperado.json dice que debe responder el programa en cada caso.
+Falta aqui un archivo de mas de 10 MB: la prueba automatica lo crea al vuelo.

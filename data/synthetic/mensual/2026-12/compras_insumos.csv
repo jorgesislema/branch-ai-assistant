@@ -1,0 +1,12 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+101,1,2026-12-10,Megaoffice,Oficina,Escritorios ejecutivos,10,383.14,3831.40,Efectivo,FAC-ME-8969,Pagado,2026-12-10
+102,2,2026-12-18,TechSupply EC,Tecnología,Docking station USB-C,50,90.03,4501.50,Tarjeta,FAC-TE-7615,Pagado,2026-12-18
+103,3,2026-12-07,Kyper,Papelería,Resaltadores colores,1,0.77,0.77,Tarjeta,FAC-KY-8998,Pagado,2026-12-07
+104,3,2026-12-18,TechSupply EC,Tecnología,Teclados USB,5,22.56,112.80,Tarjeta,FAC-TE-2091,Pagado,2026-12-18
+105,3,2026-12-18,Limpieza Total,Limpieza,Papel toalla rollo industrial,20,3.98,79.60,Transferencia,FAC-LI-4420,Pagado,2026-12-18
+106,4,2026-12-22,Kyper,Papelería,Correctores líquidos,5,1.75,8.75,Transferencia,FAC-KY-2685,Pagado,2026-12-22
+107,4,2026-12-18,Kyper,Papelería,Clips metálicos caja 100,10,1.82,18.20,Tarjeta,FAC-KY-1406,Pagado,2026-12-18
+108,4,2026-12-16,Kyper,Papelería,Resmas de papel A4,5,6.85,34.25,Efectivo,FAC-KY-1837,Pagado,2026-12-16
+109,5,2026-12-09,Supermaxi,Limpieza,Detergente industrial,2,11.47,22.94,Efectivo,FAC-SU-7850,Pagado,2026-12-09
+110,5,2026-12-17,Megaoffice,Oficina,Sillas ergonómicas,20,196.13,3922.60,Tarjeta,FAC-ME-7520,Pagado,2026-12-17
+111,5,2026-12-18,Supermaxi,Limpieza,Bolsas de basura 50L,10,0.18,1.80,Efectivo,FAC-SU-2223,Pagado,2026-12-18

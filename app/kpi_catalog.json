@@ -1,0 +1,1494 @@
+{
+ "kpis": [
+  {
+   "id": 1,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Ingresos totales",
+   "formula": "SUM(subtotal)",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 2,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Ingresos por sucursal",
+   "formula": "SUM(subtotal) GROUP BY id_sucursal",
+   "tablas": "facturacion + sucursales",
+   "estado": "listo"
+  },
+  {
+   "id": 3,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Ingresos por servicio",
+   "formula": "SUM(subtotal) GROUP BY id_servicio",
+   "tablas": "facturacion + servicios",
+   "estado": "listo"
+  },
+  {
+   "id": 4,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Ingresos por categoría",
+   "formula": "SUM(subtotal) GROUP BY categoria",
+   "tablas": "facturacion + servicios",
+   "estado": "listo"
+  },
+  {
+   "id": 5,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "IVA recaudado",
+   "formula": "SUM(iva)",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 6,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Ticket promedio",
+   "formula": "SUM(subtotal) / COUNT(facturas)",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 7,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Crecimiento YoY",
+   "formula": "(Año_N − Año_N-1) / Año_N-1 × 100",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 8,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Crecimiento MoM",
+   "formula": "(Mes_N − Mes_N-1) / Mes_N-1 × 100",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 9,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "CAGR 5 años",
+   "formula": "((V_final/V_inicial)^(1/4) − 1) × 100",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 10,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Ingreso por empleado",
+   "formula": "SUM(subtotal) / COUNT(empleados)",
+   "tablas": "facturacion + empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 11,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Cartera por cobrar",
+   "formula": "SUM(total) WHERE estado IN ('Pendiente','Vencida')",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 12,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Cartera vencida",
+   "formula": "SUM(total) WHERE estado='Vencida'",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 13,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "% cartera vencida",
+   "formula": "Cartera_vencida / Cartera_total × 100",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 14,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Días promedio de cobro",
+   "formula": "AVG(dias_cobro) de facturas pagadas (no es el DSO contable)",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 15,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Tasa de cobro efectivo",
+   "formula": "COUNT(pagadas) / COUNT(total) × 100",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 16,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Aging de cartera",
+   "formula": "Buckets 0-30 / 31-60 / 61-90 / +90 días",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 17,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Tasa de anulación",
+   "formula": "COUNT(anuladas) / COUNT(total) × 100 — no existe el estado 'Anulada' en los datos",
+   "tablas": "facturacion_clientes",
+   "estado": "falta_dato"
+  },
+  {
+   "id": 18,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Gastos operativos totales",
+   "formula": "Básicos + mantenimiento + insumos + nómina + compensaciones",
+   "tablas": "5 tablas",
+   "estado": "etl"
+  },
+  {
+   "id": 19,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Estructura de costos",
+   "formula": "% de cada rubro sobre total",
+   "tablas": "5 tablas",
+   "estado": "etl"
+  },
+  {
+   "id": 20,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Utilidad operativa",
+   "formula": "Ingresos − Gastos_operativos",
+   "tablas": "5 tablas",
+   "estado": "etl"
+  },
+  {
+   "id": 21,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Margen operativo %",
+   "formula": "Utilidad / Ingresos × 100",
+   "tablas": "5 tablas",
+   "estado": "etl"
+  },
+  {
+   "id": 22,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Ratio nómina / ingresos",
+   "formula": "Nómina / Ingresos × 100",
+   "tablas": "empleados + facturacion",
+   "estado": "listo"
+  },
+  {
+   "id": 23,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Ratio servicios básicos / ingresos",
+   "formula": "Gastos_básicos / Ingresos × 100",
+   "tablas": "servicios_basicos + facturacion",
+   "estado": "etl"
+  },
+  {
+   "id": 24,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "Costo por servicio prestado",
+   "formula": "Gastos_totales / SUM(cantidad)",
+   "tablas": "5 tablas",
+   "estado": "etl"
+  },
+  {
+   "id": 25,
+   "familia": "A",
+   "familia_nombre": "Financieros",
+   "nombre": "EBITDA aproximado",
+   "formula": "Utilidad_operativa + Depreciación",
+   "tablas": "5 tablas + inventario",
+   "estado": "etl"
+  },
+  {
+   "id": 26,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Servicios prestados",
+   "formula": "SUM(cantidad)",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 27,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Mix de servicios",
+   "formula": "% unidades por servicio",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 28,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Servicio más vendido",
+   "formula": "MAX(SUM(cantidad))",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 29,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Precio promedio de venta",
+   "formula": "AVG(precio_unitario)",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 30,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Descuento implícito %",
+   "formula": "(precio_base − precio_venta) / precio_base × 100",
+   "tablas": "facturacion + servicios",
+   "estado": "listo"
+  },
+  {
+   "id": 31,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Utilización de capacidad",
+   "formula": "Servicios_mes / (capacidad_diaria × días_hábiles) × 100",
+   "tablas": "facturacion + sucursal_servicio",
+   "estado": "etl"
+  },
+  {
+   "id": 32,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Cobertura de catálogo",
+   "formula": "Servicios_ofrecidos / Servicios_activos × 100",
+   "tablas": "sucursal_servicio",
+   "estado": "listo"
+  },
+  {
+   "id": 33,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Dispersión de precios",
+   "formula": "(MAX(precio_final) − MIN) / AVG × 100",
+   "tablas": "sucursal_servicio",
+   "estado": "listo"
+  },
+  {
+   "id": 34,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Servicios sin demanda",
+   "formula": "Servicios activos con 0 facturas",
+   "tablas": "servicios + facturacion",
+   "estado": "listo"
+  },
+  {
+   "id": 35,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Servicios por cliente",
+   "formula": "COUNT(DISTINCT id_servicio) / COUNT(DISTINCT cliente)",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 36,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Ventas por vendedor",
+   "formula": "SUM(subtotal) GROUP BY vendedor_id",
+   "tablas": "facturacion + empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 37,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Cuota interna por sucursal",
+   "formula": "Ingresos_sucursal / Ingresos_totales × 100",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 38,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Estacionalidad de ventas",
+   "formula": "Índice por mes vs promedio anual",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 39,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Concentración Pareto servicios",
+   "formula": "% servicios que generan 80% ingresos",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 40,
+   "familia": "B",
+   "familia_nombre": "Comerciales",
+   "nombre": "Ticket por categoría",
+   "formula": "AVG(subtotal) GROUP BY categoria",
+   "tablas": "facturacion + servicios",
+   "estado": "listo"
+  },
+  {
+   "id": 41,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "CSAT promedio",
+   "formula": "AVG(satisfaccion_cliente) escala 1-5, **sin los 0** (0 = sin calificar)",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 42,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Número de reclamos",
+   "formula": "COUNT(*)",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 43,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Tasa de reclamos",
+   "formula": "Reclamos / Servicios_prestados × 100",
+   "tablas": "quejas + facturacion",
+   "estado": "listo"
+  },
+  {
+   "id": 44,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "% reclamos resueltos",
+   "formula": "COUNT(Resuelto+Cerrado) / COUNT(total) × 100",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 45,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Backlog de reclamos",
+   "formula": "COUNT(estado IN ('Recibido','En proceso'))",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 46,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Tiempo medio de resolución",
+   "formula": "AVG(dias_resolucion)",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 47,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "% cumplimiento de SLA",
+   "formula": "Reclamos dentro plazo / Total × 100",
+   "tablas": "quejas + manual (RAG)",
+   "estado": "etl"
+  },
+  {
+   "id": 48,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Mix de tipos de reclamo",
+   "formula": "% por tipo_reclamo",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 49,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Reclamos por canal",
+   "formula": "COUNT GROUP BY canal_recepcion",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 50,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Reclamos por sucursal",
+   "formula": "COUNT GROUP BY id_sucursal",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 51,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Reclamos por servicio",
+   "formula": "COUNT GROUP BY id_servicio",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 52,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Costo total compensaciones",
+   "formula": "SUM(costo_compensacion)",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 53,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Costo promedio por reclamo",
+   "formula": "AVG(costo_compensacion)",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 54,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Compensaciones / ingresos %",
+   "formula": "Compensaciones / Ingresos × 100",
+   "tablas": "quejas + facturacion",
+   "estado": "listo"
+  },
+  {
+   "id": 55,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "% reclamos por falla interna",
+   "formula": "COUNT(id_evento NOT NULL) / Total × 100",
+   "tablas": "quejas_reclamos",
+   "estado": "listo"
+  },
+  {
+   "id": 56,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Clientes activos",
+   "formula": "COUNT(DISTINCT cliente_ruc)",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 57,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Clientes nuevos por año",
+   "formula": "Clientes con primera compra en el año",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 58,
+   "familia": "C",
+   "familia_nombre": "Clientes y calidad",
+   "nombre": "Concentración top 5 clientes",
+   "formula": "Ingresos_top5 / Ingresos_totales × 100",
+   "tablas": "facturacion_clientes",
+   "estado": "listo"
+  },
+  {
+   "id": 59,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Número de eventos",
+   "formula": "COUNT(*)",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 60,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Costo total mantenimiento",
+   "formula": "SUM(costo_total)",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 61,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Costo promedio por evento",
+   "formula": "AVG(costo_total)",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 62,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Mix mano de obra / materiales",
+   "formula": "% de cada componente",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 63,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Costo por tipo de evento",
+   "formula": "SUM(costo_total) GROUP BY tipo_evento",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 64,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Costo por sucursal",
+   "formula": "SUM(costo_total) GROUP BY id_sucursal",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 65,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Horas parado totales",
+   "formula": "SUM(horas_parado)",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 66,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Horas parado por sucursal",
+   "formula": "SUM GROUP BY id_sucursal",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 67,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Disponibilidad operativa %",
+   "formula": "(Horas_hábiles − Horas_parado) / Horas_hábiles × 100",
+   "tablas": "eventos + sucursales",
+   "estado": "etl"
+  },
+  {
+   "id": 68,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "MTTR",
+   "formula": "AVG(fecha_fin − fecha_inicio) en horas",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 69,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "MTBF",
+   "formula": "(Horas_operación − Horas_parado) / N_fallas",
+   "tablas": "eventos + sucursales",
+   "estado": "etl"
+  },
+  {
+   "id": 70,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Ingreso perdido estimado",
+   "formula": "Horas_parado × (Ingreso_mes / Horas_hábiles_mes)",
+   "tablas": "eventos + facturacion",
+   "estado": "etl"
+  },
+  {
+   "id": 71,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Ratio preventivo / correctivo",
+   "formula": "COUNT(Preventivo) / COUNT(Reparación+Emergencia)",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 72,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "% eventos emergencia",
+   "formula": "COUNT(Emergencia) / Total × 100",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 73,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "% eventos críticos",
+   "formula": "COUNT(Crítica) / Total × 100",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 74,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "% cobertura de seguro",
+   "formula": "COUNT(cubrimiento_seguro=1) / Total × 100",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 75,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Backlog de eventos",
+   "formula": "COUNT(estado <> 'Resuelto') (hoy solo existe 'En proceso')",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 76,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Reincidencia",
+   "formula": "Eventos mismo tipo+sucursal en <90 días",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 77,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "Gasto por proveedor",
+   "formula": "SUM(costo_total) GROUP BY proveedor",
+   "tablas": "eventos_mantenimiento",
+   "estado": "listo"
+  },
+  {
+   "id": 78,
+   "familia": "D",
+   "familia_nombre": "Operativos",
+   "nombre": "% eventos que generaron reclamo",
+   "formula": "Eventos con reclamo / Total × 100",
+   "tablas": "eventos + quejas",
+   "estado": "listo"
+  },
+  {
+   "id": 79,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Gasto total servicios básicos",
+   "formula": "SUM(monto_total)",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 80,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Gasto por tipo",
+   "formula": "SUM GROUP BY tipo_servicio",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 81,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Gasto por sucursal",
+   "formula": "SUM GROUP BY id_sucursal",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 82,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Intensidad energética",
+   "formula": "kWh / empleados",
+   "tablas": "servicios_basicos + empleados",
+   "estado": "etl"
+  },
+  {
+   "id": 83,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Intensidad hídrica",
+   "formula": "m³ / empleados",
+   "tablas": "servicios_basicos + empleados",
+   "estado": "etl"
+  },
+  {
+   "id": 84,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Costo por línea celular",
+   "formula": "AVG(tarifa_unitaria) WHERE tipo='Telefonía Celular'",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 85,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Costo por Mbps",
+   "formula": "monto_total / consumo WHERE tipo='Internet'",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 86,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Ancho de banda por empleado",
+   "formula": "Mbps / empleados",
+   "tablas": "servicios_basicos + empleados",
+   "estado": "etl"
+  },
+  {
+   "id": 87,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Inflación tarifaria",
+   "formula": "(Tarifa_2026 − Tarifa_2022) / Tarifa_2022 × 100",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 88,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Variación consumo MoM %",
+   "formula": "(Cons_N − Cons_N-1) / Cons_N-1 × 100",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 89,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Meses con consumo anómalo",
+   "formula": "COUNT(variación > umbral) 30% agua / 25% luz",
+   "tablas": "servicios_basicos + manual",
+   "estado": "etl"
+  },
+  {
+   "id": 90,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "% facturas pagadas",
+   "formula": "COUNT(Pagado) / Total × 100 (no hay fecha de vencimiento: \"a tiempo\" no se puede medir)",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 91,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Costo guardianía / hora operación",
+   "formula": "monto_guardianía / horas_operación_mes",
+   "tablas": "servicios_basicos + sucursales",
+   "estado": "etl"
+  },
+  {
+   "id": 92,
+   "familia": "E",
+   "familia_nombre": "Utilidades",
+   "nombre": "Ratio celular / fija",
+   "formula": "Líneas_celular / Líneas_fijas",
+   "tablas": "servicios_basicos",
+   "estado": "etl"
+  },
+  {
+   "id": 93,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Valor inventario (costo histórico)",
+   "formula": "SUM(costo_compra)",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 94,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Depreciación mensual",
+   "formula": "SUM(costo_compra / vida_util_meses)",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 95,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Depreciación acumulada",
+   "formula": "SUM(MIN(edad × dep_mensual, costo))",
+   "tablas": "inventario_equipos",
+   "estado": "etl"
+  },
+  {
+   "id": 96,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Valor en libros",
+   "formula": "Costo_histórico − Dep_acumulada",
+   "tablas": "inventario_equipos",
+   "estado": "etl"
+  },
+  {
+   "id": 97,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "% equipos fuera de vida útil",
+   "formula": "COUNT(edad > vida_util) / Total × 100",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 98,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Edad promedio del parque",
+   "formula": "AVG(meses desde fecha_compra)",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 99,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "% equipos operativos",
+   "formula": "COUNT(Operativo) / Total × 100",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 100,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "% en reparación",
+   "formula": "COUNT(En reparación) / Total × 100",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 101,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "% dados de baja",
+   "formula": "COUNT(Dado de baja) / Total × 100",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 102,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Equipos por empleado",
+   "formula": "COUNT(equipos) / COUNT(empleados)",
+   "tablas": "inventario + empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 103,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Inversión TI por sucursal",
+   "formula": "SUM(costo_compra) GROUP BY id_sucursal",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 104,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Mantenimientos vencidos",
+   "formula": "COUNT(proximo_mantenimiento < hoy)",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 105,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Presupuesto de renovación",
+   "formula": "SUM(costo_compra) WHERE fuera_vida_util",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 106,
+   "familia": "F",
+   "familia_nombre": "Activos",
+   "nombre": "Concentración por marca",
+   "formula": "% equipos por marca",
+   "tablas": "inventario_equipos",
+   "estado": "listo"
+  },
+  {
+   "id": 107,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Gasto total insumos",
+   "formula": "SUM(monto_total)",
+   "tablas": "compras_insumos",
+   "estado": "listo"
+  },
+  {
+   "id": 108,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Gasto por categoría",
+   "formula": "SUM GROUP BY categoria",
+   "tablas": "compras_insumos",
+   "estado": "listo"
+  },
+  {
+   "id": 109,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Gasto por proveedor",
+   "formula": "SUM GROUP BY proveedor",
+   "tablas": "compras_insumos",
+   "estado": "listo"
+  },
+  {
+   "id": 110,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Concentración top 3 proveedores",
+   "formula": "Gasto_top3 / Gasto_total × 100",
+   "tablas": "compras_insumos",
+   "estado": "listo"
+  },
+  {
+   "id": 111,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Ticket promedio de compra",
+   "formula": "AVG(monto_total)",
+   "tablas": "compras_insumos",
+   "estado": "listo"
+  },
+  {
+   "id": 112,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Inflación de insumos",
+   "formula": "(precio_2026 − precio_2022) / precio_2022 × 100",
+   "tablas": "compras_insumos",
+   "estado": "listo"
+  },
+  {
+   "id": 113,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Compras pendientes de pago",
+   "formula": "SUM(monto_total) WHERE estado='Pendiente'",
+   "tablas": "compras_insumos",
+   "estado": "listo"
+  },
+  {
+   "id": 114,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Mix método de pago",
+   "formula": "% por metodo_pago",
+   "tablas": "compras_insumos",
+   "estado": "listo"
+  },
+  {
+   "id": 115,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "Gasto insumos por empleado",
+   "formula": "Gasto_total / COUNT(empleados)",
+   "tablas": "compras + empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 116,
+   "familia": "G",
+   "familia_nombre": "Compras",
+   "nombre": "DPO (días pago proveedores)",
+   "formula": "AVG(fecha_pago − fecha_compra)",
+   "tablas": "compras_insumos",
+   "estado": "falta_dato"
+  },
+  {
+   "id": 117,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Headcount total",
+   "formula": "COUNT(*) WHERE estado='Activo'",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 118,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Headcount por sucursal",
+   "formula": "COUNT GROUP BY id_sucursal",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 119,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Headcount por departamento",
+   "formula": "COUNT GROUP BY departamento",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 120,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Span of control",
+   "formula": "Empleados / Gerentes",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 121,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Antigüedad promedio",
+   "formula": "AVG(años desde fecha_ingreso)",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 122,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "% medio tiempo",
+   "formula": "COUNT(Medio tiempo) / Total × 100",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 123,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Nómina mensual base",
+   "formula": "SUM(salario_base)",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 124,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Salario promedio",
+   "formula": "AVG(salario_base)",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 125,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Brecha salarial",
+   "formula": "Salario_gerencia / Salario_operativo",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 126,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Ratio salario / SBU",
+   "formula": "salario_base / SBU del año",
+   "tablas": "empleados + ecuador.json",
+   "estado": "listo"
+  },
+  {
+   "id": 127,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "IESS patronal mensual",
+   "formula": "SUM(salario_base) × 0.1115",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 128,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Provisión décimo tercero",
+   "formula": "SUM(salario_base) / 12",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 129,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Provisión décimo cuarto",
+   "formula": "SBU del año / 12 por empleado (proporcional en medio tiempo)",
+   "tablas": "empleados + ecuador.json",
+   "estado": "listo"
+  },
+  {
+   "id": 130,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Provisión fondos de reserva",
+   "formula": "SUM(salario WHERE antigüedad>1a) × 0.0833",
+   "tablas": "empleados",
+   "estado": "listo"
+  },
+  {
+   "id": 131,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Costo total empresa",
+   "formula": "Nómina + IESS + provisiones + extras − descuentos",
+   "tablas": "empleados + asistencia",
+   "estado": "etl"
+  },
+  {
+   "id": 132,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Factor de carga prestacional",
+   "formula": "Costo_total / Nómina_base",
+   "tablas": "empleados",
+   "estado": "etl"
+  },
+  {
+   "id": 133,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Utilidad por empleado",
+   "formula": "Utilidad_operativa / Headcount",
+   "tablas": "múltiples",
+   "estado": "etl"
+  },
+  {
+   "id": 134,
+   "familia": "H",
+   "familia_nombre": "RRHH y nómina",
+   "nombre": "Rotación de personal",
+   "formula": "Bajas / Headcount_promedio × 100",
+   "tablas": "empleados",
+   "estado": "falta_dato"
+  },
+  {
+   "id": 135,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Días trabajados",
+   "formula": "COUNT(horas_trabajadas > 0)",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 136,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Horas trabajadas totales",
+   "formula": "SUM(horas_trabajadas)",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 137,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Cumplimiento de jornada %",
+   "formula": "Horas_trabajadas / Horas_programadas × 100",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 138,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Tasa de ausentismo",
+   "formula": "Horas_ausencia / Horas_programadas × 100",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 139,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Faltas injustificadas",
+   "formula": "COUNT(estado='Falta')",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 140,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Tasa de puntualidad",
+   "formula": "Días sin tardanza / Días trabajados × 100",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 141,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Minutos tardanza promedio",
+   "formula": "AVG(minutos_tardanza) WHERE >0",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 142,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Horas extra totales",
+   "formula": "SUM(horas_extra)",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 143,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Split extra 50% / 100%",
+   "formula": "Separar por tipo_jornada",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 144,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Costo de horas extra",
+   "formula": "Σ(horas × salario_hora × recargo)",
+   "tablas": "asistencia + empleados",
+   "estado": "etl"
+  },
+  {
+   "id": 145,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "% horas extra sobre nómina",
+   "formula": "Costo_extras / Nómina_base × 100",
+   "tablas": "asistencia + empleados",
+   "estado": "etl"
+  },
+  {
+   "id": 146,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Días de vacaciones usados",
+   "formula": "COUNT(tipo_jornada='Vacaciones')",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 147,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Días de reposo médico",
+   "formula": "COUNT(tipo_jornada='Reposo Médico')",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 148,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Días de maternidad",
+   "formula": "COUNT(tipo_jornada='Licencia Maternidad')",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 149,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Costo de ausentismo",
+   "formula": "Σ(horas_ausencia × salario_hora)",
+   "tablas": "asistencia + empleados",
+   "estado": "etl"
+  },
+  {
+   "id": 150,
+   "familia": "I",
+   "familia_nombre": "Tiempo y asistencia",
+   "nombre": "Índice de Bradford",
+   "formula": "S² × D (S=episodios, D=días ausente)",
+   "tablas": "asistencia_personal",
+   "estado": "etl"
+  },
+  {
+   "id": 151,
+   "familia": "J",
+   "familia_nombre": "Cumplimiento",
+   "nombre": "Cumplimiento SLA reclamos",
+   "formula": "% dentro del plazo del manual",
+   "tablas": "quejas + manual atención",
+   "estado": "etl"
+  },
+  {
+   "id": 152,
+   "familia": "J",
+   "familia_nombre": "Cumplimiento",
+   "nombre": "Cumplimiento compensaciones",
+   "formula": "% dentro del monto autorizado",
+   "tablas": "quejas + manual atención",
+   "estado": "etl"
+  },
+  {
+   "id": 153,
+   "familia": "J",
+   "familia_nombre": "Cumplimiento",
+   "nombre": "Cumplimiento mantenimiento preventivo",
+   "formula": "% ejecutado según frecuencia del manual",
+   "tablas": "eventos + manual mantenimiento",
+   "estado": "etl"
+  },
+  {
+   "id": 154,
+   "familia": "J",
+   "familia_nombre": "Cumplimiento",
+   "nombre": "Cumplimiento límite horas extra",
+   "formula": "% días con ≤4h extra",
+   "tablas": "asistencia + manual RRHH",
+   "estado": "etl"
+  },
+  {
+   "id": 155,
+   "familia": "J",
+   "familia_nombre": "Cumplimiento",
+   "nombre": "Cumplimiento salario mínimo",
+   "formula": "% empleados con salario ≥ SBU del año (medio tiempo: ≥ SBU/2)",
+   "tablas": "empleados + ecuador.json",
+   "estado": "listo"
+  },
+  {
+   "id": 156,
+   "familia": "J",
+   "familia_nombre": "Cumplimiento",
+   "nombre": "Exactitud IVA aplicado",
+   "formula": "% facturas cuyo iva_porcentaje coincide con iva.json según fecha_emision",
+   "tablas": "facturacion_clientes + iva.json",
+   "estado": "listo"
+  },
+  {
+   "id": 157,
+   "familia": "J",
+   "familia_nombre": "Cumplimiento",
+   "nombre": "Cumplimiento tolerancia tardanza",
+   "formula": "% tardanzas ≤5 min",
+   "tablas": "asistencia + manual RRHH",
+   "estado": "etl"
+  },
+  {
+   "id": 158,
+   "familia": "J",
+   "familia_nombre": "Cumplimiento",
+   "nombre": "Brecha meta vs real",
+   "formula": "Valor_real − Meta_del_manual por KPI",
+   "tablas": "todos + manuales",
+   "estado": "etl"
+  }
+ ],
+ "resumen": {
+  "total": 158,
+  "listos": 102,
+  "etl": 53,
+  "falta": 3,
+  "por_familia": {
+   "A": {
+    "kpis": 25,
+    "listos": 17,
+    "etl": 7,
+    "falta": 1
+   },
+   "B": {
+    "kpis": 15,
+    "listos": 14,
+    "etl": 1,
+    "falta": 0
+   },
+   "C": {
+    "kpis": 18,
+    "listos": 17,
+    "etl": 1,
+    "falta": 0
+   },
+   "D": {
+    "kpis": 20,
+    "listos": 17,
+    "etl": 3,
+    "falta": 0
+   },
+   "E": {
+    "kpis": 14,
+    "listos": 0,
+    "etl": 14,
+    "falta": 0
+   },
+   "F": {
+    "kpis": 14,
+    "listos": 12,
+    "etl": 2,
+    "falta": 0
+   },
+   "G": {
+    "kpis": 10,
+    "listos": 9,
+    "etl": 0,
+    "falta": 1
+   },
+   "H": {
+    "kpis": 18,
+    "listos": 14,
+    "etl": 3,
+    "falta": 1
+   },
+   "I": {
+    "kpis": 16,
+    "listos": 0,
+    "etl": 16,
+    "falta": 0
+   },
+   "J": {
+    "kpis": 8,
+    "listos": 2,
+    "etl": 6,
+    "falta": 0
+   }
+  }
+ }
+}

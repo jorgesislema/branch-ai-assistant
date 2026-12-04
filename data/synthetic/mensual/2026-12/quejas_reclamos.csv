@@ -1,0 +1,5 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+81,2,1,,2026-12-08,Cliente de prueba 36,+593992721992,Email,Seguridad,Informe de auditoría retrasado,Alta,Resuelto,2026-12-12,4,Se entregó informe con descuento del 20%,5,55.00,18,2026-12-08
+82,3,1,,2026-12-08,Cliente de prueba 45,+593996682760,Teléfono,Atención,Cliente recibió trato descortés,Media,Resuelto,2026-12-10,2,,4,25.00,22,2026-12-08
+83,4,1,,2026-12-14,Cliente de prueba 56,+593999510663,WhatsApp,Calidad,Auditoría de seguridad incompleta según contrato,Baja,Resuelto,2026-12-16,2,Se completó auditoría y se entregó informe adicional,4,0.00,31,2026-12-14
+84,4,1,,2026-12-21,Cliente de prueba 01,+593982786028,Email,Demora,Técnico llegó 45 minutos tarde a soporte programado,Baja,Resuelto,2026-12-23,2,Se reprogramó visita sin costo y se ofreció descuento del 10%,3,25.00,34,2026-12-21

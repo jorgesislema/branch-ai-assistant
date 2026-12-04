@@ -1,0 +1,71 @@
+// Pantalla Informes: lista, editor con vista previa, regenerar y aprobar.
+(function () {
+  let actual = null;
+  let csrf = "";
+  async function lista() {
+    const r = await (await fetch("/api/informes")).json().catch(() => ({ informes: [] }));
+    const el = document.getElementById("lista");
+    const cuerpo = UI.panel(el, "Informes");
+    cuerpo.innerHTML = (r.informes || []).map((x) =>
+      `<div><button data-id="${x.id}">${x.title} (${x.status})</button></div>`).join("") ||
+      `<p class="vacio">${window.__t("ui.sin_datos")}</p>`;
+    cuerpo.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => ver(Number(b.dataset.id))));
+  }
+  async function ver(id) {
+    const r = await (await fetch(`/api/informes/${id}`)).json();
+    actual = r;
+    document.getElementById("editor").hidden = false;
+    document.getElementById("ed-titulo").textContent = r.title;
+    document.getElementById("ed-estado").textContent = r.status;
+    document.getElementById("ed-sha").textContent = (r.hechos_sha || "").slice(0, 12);
+    document.getElementById("ed-texto").value = r.texto || "";
+    document.getElementById("ed-vista").innerHTML = "<pre>" + (r.texto || "").slice(0, 2000) + "</pre>";
+    document.getElementById("b-exportar").href = `/api/informes/${id}/exportar`;
+  }
+  document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("menu").addEventListener("click", () => document.getElementById("lateral").classList.toggle("cerrada"));
+    UI.vivo(document.getElementById("punto"), document.getElementById("estado-vivo"), document.getElementById("hace"));
+    UI.franja();
+    fetch("/api/csrf").then((r) => r.json()).then((j) => { csrf = j.csrf || ""; }).catch(() => {});
+    document.getElementById("b-guardar").addEventListener("click", async () => {
+      if (!actual) return;
+      await fetch(`/api/informes/${actual.id}`, { method: "PUT", headers: { "Content-Type": "application/json", "X-CSRF-Token": csrf }, body: JSON.stringify({ texto: document.getElementById("ed-texto").value }) });
+      ver(actual.id);
+    });
+    document.getElementById("b-regenerar").addEventListener("click", async () => {
+      if (!actual) return;
+      const r = await fetch(`/api/informes/${actual.id}/regenerar`, { method: "POST", headers: { "X-CSRF-Token": csrf } });
+      if (r.ok) ver(actual.id); else UI.toast("Error");
+    });
+    document.getElementById("b-aprobar").addEventListener("click", async () => {
+      if (!actual) return;
+      const r = await fetch(`/api/informes/${actual.id}/aprobar`, { method: "POST", headers: { "X-CSRF-Token": csrf } });
+      if (r.ok) { lista(); ver(actual.id); } else UI.toast("No tienes permiso");
+    });
+    document.getElementById("b-enviar").addEventListener("click", async () => {
+      if (!actual) return;
+      const dest = prompt("Destinatarios separados por coma:");
+      if (!dest) return;
+      const lista = dest.split(",").map((x) => x.trim()).filter(Boolean);
+      const r = await fetch(`/api/informes/${actual.id}/enviar/vista-previa`, { method: "POST", headers: { "Content-Type": "application/json", "X-CSRF-Token": csrf }, body: JSON.stringify({ destinatarios: lista }) });
+      const j = await r.json();
+      const d = document.getElementById("envio");
+      d.hidden = false;
+      if (!r.ok) { d.innerHTML = `<p>${j.detail || "Error"}</p>`; return; }
+      d.innerHTML = `<div class="panel"><h3>Confirmar envío</h3>` +
+        `<p>Para: ${j.destinatarios.join(", ") || "—"}</p>` +
+        j.adjuntos.map((a) => `<p>${a.nombre} · ${(a.bytes / 1024).toFixed(1)} KB · ${a.sha256.slice(0, 12)}</p>`).join("") +
+        `<p>Total: ${(j.total_bytes / 1048576).toFixed(2)} MB</p>` +
+        (j.puede && !j.error_destinatarios ? `<button id="b-confirma-envio">Confirmar envío</button>` : `<p>${j.motivo || j.error_destinatarios || ""}</p>`) +
+        `</div>`;
+      const b = document.getElementById("b-confirma-envio");
+      if (b) b.addEventListener("click", async () => {
+        const r2 = await fetch(`/api/informes/${actual.id}/enviar/confirmar`, { method: "POST", headers: { "Content-Type": "application/json", "X-CSRF-Token": csrf }, body: JSON.stringify({ destinatarios: lista }) });
+        const j2 = await r2.json();
+        d.innerHTML = r2.ok ? "<p>Enviado.</p>" : `<p>${j2.detail || "Error"}</p>`;
+        if (r2.ok) lista();
+      });
+    });
+    lista();
+  });
+})();

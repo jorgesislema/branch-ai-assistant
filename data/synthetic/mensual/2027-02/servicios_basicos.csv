@@ -1,0 +1,61 @@
+id_registro,id_sucursal,tipo_servicio,periodo,año,mes,consumo,unidad,tarifa_unitaria,monto_total,estado,fecha_pago,observaciones,creado_en
+115,1,Agua,2027-02,2027,2,88,m3,0.65,57.20,Pendiente,,Factura por vencer,2027-02-28
+116,1,Guardianía,2027-02,2027,2,1,servicio,650.00,650.00,Pendiente,,Factura por vencer,2027-02-28
+117,1,Internet,2027-02,2027,2,300,Mbps,75.00,75.00,Pendiente,,Factura por vencer,2027-02-28
+118,1,Luz,2027-02,2027,2,1527,kWh,0.15,229.05,Pendiente,,Factura por vencer,2027-02-28
+119,1,Telefonía Celular,2027-02,2027,2,12,líneas,30.00,360.00,Pendiente,,Factura por vencer,2027-02-28
+120,1,Telefonía Fija,2027-02,2027,2,3,líneas,22.00,66.00,Pendiente,,Factura por vencer,2027-02-28
+121,2,Agua,2027-02,2027,2,70,m3,0.62,43.40,Pendiente,,Factura por vencer,2027-02-28
+122,2,Guardianía,2027-02,2027,2,1,servicio,550.00,550.00,Pendiente,,Factura por vencer,2027-02-28
+123,2,Internet,2027-02,2027,2,200,Mbps,65.00,65.00,Pendiente,,Factura por vencer,2027-02-28
+124,2,Luz,2027-02,2027,2,964,kWh,0.15,144.60,Pendiente,,Factura por vencer,2027-02-28
+125,2,Telefonía Celular,2027-02,2027,2,8,líneas,30.00,240.00,Pendiente,,Factura por vencer,2027-02-28
+126,2,Telefonía Fija,2027-02,2027,2,2,líneas,22.00,44.00,Pendiente,,Factura por vencer,2027-02-28
+127,3,Agua,2027-02,2027,2,58,m3,0.40,23.20,Pendiente,,Factura por vencer,2027-02-28
+128,3,Guardianía,2027-02,2027,2,1,servicio,350.00,350.00,Pendiente,,Factura por vencer,2027-02-28
+129,3,Internet,2027-02,2027,2,100,Mbps,45.00,45.00,Pendiente,,Factura por vencer,2027-02-28
+130,3,Luz,2027-02,2027,2,893,kWh,0.11,98.23,Pendiente,,Factura por vencer,2027-02-28
+131,3,Telefonía Celular,2027-02,2027,2,5,líneas,22.00,110.00,Pendiente,,Factura por vencer,2027-02-28
+132,3,Telefonía Fija,2027-02,2027,2,2,líneas,18.00,36.00,Pendiente,,Factura por vencer,2027-02-28
+133,4,Agua,2027-02,2027,2,79,m3,0.52,41.08,Pendiente,,Factura por vencer,2027-02-28
+134,4,Guardianía,2027-02,2027,2,1,servicio,480.00,480.00,Pendiente,,Factura por vencer,2027-02-28
+135,4,Internet,2027-02,2027,2,150,Mbps,60.00,60.00,Pendiente,,Factura por vencer,2027-02-28
+136,4,Luz,2027-02,2027,2,1134,kWh,0.13,147.42,Pendiente,,Factura por vencer,2027-02-28
+137,4,Telefonía Celular,2027-02,2027,2,7,líneas,26.00,182.00,Pendiente,,Factura por vencer,2027-02-28
+138,4,Telefonía Fija,2027-02,2027,2,2,líneas,20.00,40.00,Pendiente,,Factura por vencer,2027-02-28
+139,5,Agua,2027-02,2027,2,84,m3,0.65,54.60,Pendiente,,Factura por vencer,2027-02-28
+140,5,Guardianía,2027-02,2027,2,1,servicio,650.00,650.00,Pendiente,,Factura por vencer,2027-02-28
+141,5,Internet,2027-02,2027,2,300,Mbps,75.00,75.00,Pendiente,,Factura por vencer,2027-02-28
+142,5,Luz,2027-02,2027,2,1479,kWh,0.15,221.85,Pendiente,,Factura por vencer,2027-02-28
+143,5,Telefonía Celular,2027-02,2027,2,12,líneas,30.00,360.00,Pendiente,,Factura por vencer,2027-02-28
+144,5,Telefonía Fija,2027-02,2027,2,3,líneas,22.00,66.00,Pendiente,,Factura por vencer,2027-02-28
+85,1,Agua,2027-01,2027,1,96,m3,0.65,62.40,Pagado,2027-02-06,,2027-01-01
+86,1,Guardianía,2027-01,2027,1,1,servicio,650.00,650.00,Pagado,2027-02-07,,2027-01-01
+87,1,Internet,2027-01,2027,1,300,Mbps,75.00,75.00,Pagado,2027-02-09,,2027-01-01
+88,1,Luz,2027-01,2027,1,1348,kWh,0.15,202.20,Pagado,2027-02-11,,2027-01-01
+89,1,Telefonía Celular,2027-01,2027,1,12,líneas,30.00,360.00,Pagado,2027-02-08,,2027-01-01
+90,1,Telefonía Fija,2027-01,2027,1,3,líneas,22.00,66.00,Pagado,2027-02-12,,2027-01-01
+91,2,Agua,2027-01,2027,1,65,m3,0.62,40.30,Pagado,2027-02-06,,2027-01-01
+92,2,Guardianía,2027-01,2027,1,1,servicio,550.00,550.00,Pagado,2027-02-10,,2027-01-01
+93,2,Internet,2027-01,2027,1,200,Mbps,65.00,65.00,Pagado,2027-02-12,,2027-01-01
+94,2,Luz,2027-01,2027,1,996,kWh,0.15,149.40,Pagado,2027-02-05,,2027-01-01
+95,2,Telefonía Celular,2027-01,2027,1,8,líneas,30.00,240.00,Pagado,2027-02-06,,2027-01-01
+96,2,Telefonía Fija,2027-01,2027,1,2,líneas,22.00,44.00,Pagado,2027-02-05,,2027-01-01
+97,3,Agua,2027-01,2027,1,52,m3,0.40,20.80,Pagado,2027-02-11,,2027-01-01
+98,3,Guardianía,2027-01,2027,1,1,servicio,350.00,350.00,Pagado,2027-02-06,,2027-01-01
+99,3,Internet,2027-01,2027,1,100,Mbps,45.00,45.00,Pagado,2027-02-11,,2027-01-01
+100,3,Luz,2027-01,2027,1,902,kWh,0.11,99.22,Pagado,2027-02-08,,2027-01-01
+101,3,Telefonía Celular,2027-01,2027,1,5,líneas,22.00,110.00,Pagado,2027-02-06,,2027-01-01
+102,3,Telefonía Fija,2027-01,2027,1,2,líneas,18.00,36.00,Pagado,2027-02-06,,2027-01-01
+103,4,Agua,2027-01,2027,1,79,m3,0.52,41.08,Pagado,2027-02-07,,2027-01-01
+104,4,Guardianía,2027-01,2027,1,1,servicio,480.00,480.00,Pagado,2027-02-12,,2027-01-01
+105,4,Internet,2027-01,2027,1,150,Mbps,60.00,60.00,Pagado,2027-02-09,,2027-01-01
+106,4,Luz,2027-01,2027,1,1111,kWh,0.13,144.43,Pagado,2027-02-10,,2027-01-01
+107,4,Telefonía Celular,2027-01,2027,1,7,líneas,26.00,182.00,Pagado,2027-02-08,,2027-01-01
+108,4,Telefonía Fija,2027-01,2027,1,2,líneas,20.00,40.00,Pagado,2027-02-07,,2027-01-01
+109,5,Agua,2027-01,2027,1,96,m3,0.65,62.40,Pagado,2027-02-12,,2027-01-01
+110,5,Guardianía,2027-01,2027,1,1,servicio,650.00,650.00,Pagado,2027-02-08,,2027-01-01
+111,5,Internet,2027-01,2027,1,300,Mbps,75.00,75.00,Pagado,2027-02-07,,2027-01-01
+112,5,Luz,2027-01,2027,1,1427,kWh,0.15,214.05,Pagado,2027-02-11,,2027-01-01
+113,5,Telefonía Celular,2027-01,2027,1,12,líneas,30.00,360.00,Pagado,2027-02-08,,2027-01-01
+114,5,Telefonía Fija,2027-01,2027,1,3,líneas,22.00,66.00,Pagado,2027-02-09,,2027-01-01

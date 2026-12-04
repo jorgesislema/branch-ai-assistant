@@ -1,0 +1,9 @@
+id_compra,id_sucursal,fecha_compra,proveedor,categoria,descripcion,cantidad,precio_unitario,monto_total,metodo_pago,factura_numero,estado,creado_en
+154,1,2027-05-25,Limpieza Total,Limpieza,Bolsas de basura 50L,5,0.19,0.95,Efectivo,FAC-LI-6445,Pagado,2027-05-25
+155,1,2027-05-25,Limpieza Total,Limpieza,Trapeadores industriales,2,15.17,30.34,Transferencia,FAC-LI-7086,Pagado,2027-05-25
+156,1,2027-05-12,Café Ecuador,Cafetería,Té surtido caja 100,10,18.39,183.90,Efectivo,FAC-CA-2466,Pagado,2027-05-12
+157,2,2027-05-20,TechSupply EC,Tecnología,Hubs USB 4 puertos,20,15.61,312.20,Efectivo,FAC-TE-7440,Pagado,2027-05-20
+158,2,2027-05-11,Megaoffice,Oficina,Archivadores metálicos,50,285.75,14287.50,Tarjeta,FAC-ME-1782,Pagado,2027-05-11
+159,3,2027-05-18,Kyper,Papelería,Cuadernos ejecutivos,10,5.98,59.80,Tarjeta,FAC-KY-6451,Pagado,2027-05-18
+160,4,2027-05-26,Café Ecuador,Cafetería,Café en grano 1kg,5,14.76,73.80,Transferencia,FAC-CA-8587,Pagado,2027-05-26
+161,5,2027-05-14,TechSupply EC,Tecnología,Hubs USB 4 puertos,2,15.32,30.64,Efectivo,FAC-TE-9063,Pagado,2027-05-14

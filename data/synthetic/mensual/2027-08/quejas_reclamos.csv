@@ -1,0 +1,4 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+125,1,4,,2027-08-04,Cliente de prueba 12,+593984743956,Teléfono,Demora,Sin respuesta dentro de las 24 horas prometidas,Media,Resuelto,2027-08-08,4,Se atendió con prioridad y se ofreció descuento,3,55.00,8,2027-08-04
+126,3,1,,2027-08-19,Cliente de prueba 46,+593986508485,WhatsApp,Calidad,Software instalado no era la versión solicitada,Baja,Resuelto,2027-08-21,2,Se instaló versión correcta,5,0.00,26,2027-08-19
+127,4,1,,2027-08-09,Cliente de prueba 22,+593982893773,Teléfono,Calidad,Auditoría sin pruebas de penetración contratadas,Media,Resuelto,2027-08-14,5,Se realizaron pruebas adicionales,5,0.00,33,2027-08-09

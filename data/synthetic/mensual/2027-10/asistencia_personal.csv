@@ -1,0 +1,841 @@
+id_asistencia,id_empleado,id_sucursal,fecha,dia_semana,tipo_jornada,estado,hora_entrada,hora_salida,inicio_almuerzo,fin_almuerzo,minutos_almuerzo,horas_programadas,horas_trabajadas,horas_extra,horas_ausencia,minutos_tardanza,es_feriado,justificacion,aprobado_por,observaciones,creado_en
+8741,1,1,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8742,1,1,2027-10-04,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-04
+8743,1,1,2027-10-05,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-05
+8744,1,1,2027-10-06,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-06
+8745,1,1,2027-10-07,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-07
+8746,1,1,2027-10-08,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-08
+8747,1,1,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8748,1,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8749,1,1,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8750,1,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8751,1,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8752,1,1,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8753,1,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8754,1,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8755,1,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8756,1,1,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+8757,1,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8758,1,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8759,1,1,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8760,1,1,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8761,1,1,2027-10-29,Viernes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-29
+8762,2,1,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8763,2,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8764,2,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8765,2,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8766,2,1,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8767,2,1,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8768,2,1,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8769,2,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8770,2,1,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8771,2,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8772,2,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8773,2,1,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8774,2,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8775,2,1,2027-10-20,Miércoles,Normal,Tardanza,08:15,17:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-10-20
+8776,2,1,2027-10-21,Jueves,Normal,Tardanza,08:30,17:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-10-21
+8777,2,1,2027-10-22,Viernes,Normal,Tardanza,08:15,17:15,13:00,14:00,60,8.00,8.00,0.00,0.00,15,0,,,Recuperó 15 min al final,2027-10-22
+8778,2,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8779,2,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8780,2,1,2027-10-27,Miércoles,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-27
+8781,2,1,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8782,2,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8783,3,1,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8784,3,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8785,3,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8786,3,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8787,3,1,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8788,3,1,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8789,3,1,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8790,3,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8791,3,1,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8792,3,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8793,3,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8794,3,1,2027-10-18,Lunes,Normal,Tardanza,08:30,17:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-10-18
+8795,3,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8796,3,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8797,3,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8798,3,1,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+8799,3,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8800,3,1,2027-10-26,Martes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-26
+8801,3,1,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8802,3,1,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8803,3,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8804,4,1,2027-10-01,Viernes,Normal,Tardanza,08:30,17:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-10-01
+8805,4,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8806,4,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8807,4,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8808,4,1,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8809,4,1,2027-10-08,Viernes,Normal,Tardanza,08:10,17:00,13:00,14:00,60,8.00,7.83,0.00,0.17,10,0,,,No recuperó 10 min,2027-10-08
+8810,4,1,2027-10-11,Lunes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-11
+8811,4,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8812,4,1,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8813,4,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8814,4,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8815,4,1,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8816,4,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8817,4,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8818,4,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8819,4,1,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+8820,4,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8821,4,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8822,4,1,2027-10-27,Miércoles,Normal,Tardanza,08:05,17:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-10-27
+8823,4,1,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8824,4,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8825,5,1,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8826,5,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8827,5,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8828,5,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8829,5,1,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8830,5,1,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8831,5,1,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8832,5,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8833,5,1,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8834,5,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8835,5,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8836,5,1,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8837,5,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8838,5,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8839,5,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8840,5,1,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+8841,5,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8842,5,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8843,5,1,2027-10-27,Miércoles,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-27
+8844,5,1,2027-10-28,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-28
+8845,5,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8846,6,1,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8847,6,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8848,6,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8849,6,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8850,6,1,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8851,6,1,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8852,6,1,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8853,6,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8854,6,1,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8855,6,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8856,6,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8857,6,1,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8858,6,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8859,6,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8860,6,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8861,6,1,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+8862,6,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8863,6,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8864,6,1,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8865,6,1,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8866,6,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8867,7,1,2027-10-01,Viernes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-01
+8868,7,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8869,7,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8870,7,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8871,7,1,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8872,7,1,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8873,7,1,2027-10-11,Lunes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-11
+8874,7,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8875,7,1,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8876,7,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8877,7,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8878,7,1,2027-10-18,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-18
+8879,7,1,2027-10-19,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-19
+8880,7,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8881,7,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8882,7,1,2027-10-22,Viernes,Normal,Tardanza,08:15,18:00,13:00,14:00,60,8.00,8.75,1.00,0.25,15,0,,,No recuperó 15 min,2027-10-22
+8883,7,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8884,7,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8885,7,1,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8886,7,1,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8887,7,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8888,8,1,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8889,8,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8890,8,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8891,8,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8892,8,1,2027-10-07,Jueves,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-07
+8893,8,1,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8894,8,1,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8895,8,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8896,8,1,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8897,8,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8898,8,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8899,8,1,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8900,8,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8901,8,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8902,8,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8903,8,1,2027-10-22,Viernes,Normal,Tardanza,08:05,17:05,13:00,14:00,60,8.00,8.00,0.00,0.00,5,0,,,Recuperó 5 min al final,2027-10-22
+8904,8,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8905,8,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8906,8,1,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8907,8,1,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8908,8,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8909,9,1,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8910,9,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8911,9,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8912,9,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8913,9,1,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8914,9,1,2027-10-08,Viernes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-08
+8915,9,1,2027-10-11,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-11
+8916,9,1,2027-10-12,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-12
+8917,9,1,2027-10-13,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-13
+8918,9,1,2027-10-14,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-14
+8919,9,1,2027-10-15,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-15
+8920,9,1,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8921,9,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8922,9,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8923,9,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8924,9,1,2027-10-22,Viernes,Normal,Tardanza,08:30,17:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-10-22
+8925,9,1,2027-10-25,Lunes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-25
+8926,9,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8927,9,1,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8928,9,1,2027-10-28,Jueves,Normal,Tardanza,08:10,17:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-10-28
+8929,9,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8930,10,1,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8931,10,1,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8932,10,1,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8933,10,1,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8934,10,1,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8935,10,1,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8936,10,1,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8937,10,1,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8938,10,1,2027-10-13,Miércoles,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-13
+8939,10,1,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8940,10,1,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8941,10,1,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8942,10,1,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8943,10,1,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8944,10,1,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8945,10,1,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+8946,10,1,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8947,10,1,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8948,10,1,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8949,10,1,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8950,10,1,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8951,11,2,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8952,11,2,2027-10-04,Lunes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-04
+8953,11,2,2027-10-05,Martes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-05
+8954,11,2,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8955,11,2,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8956,11,2,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8957,11,2,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8958,11,2,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8959,11,2,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8960,11,2,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+8961,11,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8962,11,2,2027-10-18,Lunes,Normal,Tardanza,08:10,17:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-10-18
+8963,11,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8964,11,2,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8965,11,2,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+8966,11,2,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+8967,11,2,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8968,11,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8969,11,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8970,11,2,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8971,11,2,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8972,12,2,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8973,12,2,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8974,12,2,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8975,12,2,2027-10-06,Miércoles,Normal,Tardanza,08:10,17:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-10-06
+8976,12,2,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8977,12,2,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+8978,12,2,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+8979,12,2,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+8980,12,2,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+8981,12,2,2027-10-14,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-14
+8982,12,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+8983,12,2,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+8984,12,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+8985,12,2,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+8986,12,2,2027-10-21,Jueves,Normal,Tardanza,08:30,17:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-10-21
+8987,12,2,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+8988,12,2,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+8989,12,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+8990,12,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+8991,12,2,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+8992,12,2,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+8993,13,2,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+8994,13,2,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+8995,13,2,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+8996,13,2,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+8997,13,2,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+8998,13,2,2027-10-08,Viernes,Normal,Tardanza,08:10,17:00,13:00,14:00,60,8.00,7.83,0.00,0.17,10,0,,,No recuperó 10 min,2027-10-08
+8999,13,2,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9000,13,2,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9001,13,2,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9002,13,2,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9003,13,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9004,13,2,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9005,13,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9006,13,2,2027-10-20,Miércoles,Normal,Tardanza,08:10,17:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-10-20
+9007,13,2,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9008,13,2,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9009,13,2,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9010,13,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9011,13,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9012,13,2,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9013,13,2,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9014,14,2,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9015,14,2,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9016,14,2,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9017,14,2,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9018,14,2,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9019,14,2,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9020,14,2,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9021,14,2,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9022,14,2,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9023,14,2,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9024,14,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9025,14,2,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9026,14,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9027,14,2,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9028,14,2,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9029,14,2,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9030,14,2,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9031,14,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9032,14,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9033,14,2,2027-10-28,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-28
+9034,14,2,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9035,15,2,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9036,15,2,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9037,15,2,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9038,15,2,2027-10-06,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-06
+9039,15,2,2027-10-07,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-07
+9040,15,2,2027-10-08,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-08
+9041,15,2,2027-10-11,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-11
+9042,15,2,2027-10-12,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-12
+9043,15,2,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9044,15,2,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9045,15,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9046,15,2,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9047,15,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9048,15,2,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9049,15,2,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9050,15,2,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9051,15,2,2027-10-25,Lunes,Normal,Tardanza,08:05,18:00,13:00,14:00,60,8.00,8.92,1.00,0.08,5,0,,,No recuperó 5 min,2027-10-25
+9052,15,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9053,15,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9054,15,2,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9055,15,2,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9056,16,2,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9057,16,2,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9058,16,2,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9059,16,2,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9060,16,2,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9061,16,2,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9062,16,2,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9063,16,2,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9064,16,2,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9065,16,2,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9066,16,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9067,16,2,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9068,16,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9069,16,2,2027-10-20,Miércoles,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-20
+9070,16,2,2027-10-21,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-21
+9071,16,2,2027-10-22,Viernes,Normal,Tardanza,08:15,17:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-10-22
+9072,16,2,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9073,16,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9074,16,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9075,16,2,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9076,16,2,2027-10-29,Viernes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-29
+9077,17,2,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9078,17,2,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9079,17,2,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9080,17,2,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9081,17,2,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9082,17,2,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9083,17,2,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9084,17,2,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9085,17,2,2027-10-13,Miércoles,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-13
+9086,17,2,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9087,17,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9088,17,2,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9089,17,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9090,17,2,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9091,17,2,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9092,17,2,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9093,17,2,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9094,17,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9095,17,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9096,17,2,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9097,17,2,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9098,18,2,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9099,18,2,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9100,18,2,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9101,18,2,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9102,18,2,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9103,18,2,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9104,18,2,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9105,18,2,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9106,18,2,2027-10-13,Miércoles,Normal,Tardanza,08:15,17:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-10-13
+9107,18,2,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9108,18,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9109,18,2,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9110,18,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9111,18,2,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9112,18,2,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9113,18,2,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9114,18,2,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9115,18,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9116,18,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9117,18,2,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9118,18,2,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9119,19,2,2027-10-01,Viernes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-01
+9120,19,2,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9121,19,2,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9122,19,2,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9123,19,2,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9124,19,2,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9125,19,2,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9126,19,2,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9127,19,2,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9128,19,2,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9129,19,2,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9130,19,2,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9131,19,2,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9132,19,2,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9133,19,2,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9134,19,2,2027-10-22,Viernes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-22
+9135,19,2,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9136,19,2,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9137,19,2,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9138,19,2,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9139,19,2,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9140,20,3,2027-10-01,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9141,20,3,2027-10-04,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9142,20,3,2027-10-05,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9143,20,3,2027-10-06,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9144,20,3,2027-10-07,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9145,20,3,2027-10-08,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9146,20,3,2027-10-11,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9147,20,3,2027-10-12,Martes,Normal,Tardanza,09:05,18:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-10-12
+9148,20,3,2027-10-13,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9149,20,3,2027-10-14,Jueves,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-14
+9150,20,3,2027-10-15,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9151,20,3,2027-10-18,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9152,20,3,2027-10-19,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9153,20,3,2027-10-20,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9154,20,3,2027-10-21,Jueves,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-21
+9155,20,3,2027-10-22,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9156,20,3,2027-10-25,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9157,20,3,2027-10-26,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9158,20,3,2027-10-27,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9159,20,3,2027-10-28,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9160,20,3,2027-10-29,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9161,21,3,2027-10-01,Viernes,Normal,Tardanza,09:05,18:05,13:00,14:00,60,8.00,8.00,0.00,0.00,5,0,,,Recuperó 5 min al final,2027-10-01
+9162,21,3,2027-10-04,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9163,21,3,2027-10-05,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9164,21,3,2027-10-06,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9165,21,3,2027-10-07,Jueves,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-07
+9166,21,3,2027-10-08,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9167,21,3,2027-10-11,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9168,21,3,2027-10-12,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9169,21,3,2027-10-13,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9170,21,3,2027-10-14,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9171,21,3,2027-10-15,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9172,21,3,2027-10-18,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9173,21,3,2027-10-19,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9174,21,3,2027-10-20,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9175,21,3,2027-10-21,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9176,21,3,2027-10-22,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9177,21,3,2027-10-25,Lunes,Normal,Tardanza,09:10,18:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-10-25
+9178,21,3,2027-10-26,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9179,21,3,2027-10-27,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9180,21,3,2027-10-28,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9181,21,3,2027-10-29,Viernes,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-29
+9182,22,3,2027-10-01,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9183,22,3,2027-10-04,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9184,22,3,2027-10-05,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9185,22,3,2027-10-06,Miércoles,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-06
+9186,22,3,2027-10-07,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9187,22,3,2027-10-08,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9188,22,3,2027-10-11,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9189,22,3,2027-10-12,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9190,22,3,2027-10-13,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9191,22,3,2027-10-14,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9192,22,3,2027-10-15,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9193,22,3,2027-10-18,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9194,22,3,2027-10-19,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9195,22,3,2027-10-20,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9196,22,3,2027-10-21,Jueves,Normal,Tardanza,09:15,18:00,13:00,14:00,60,8.00,7.75,0.00,0.25,15,0,,,No recuperó 15 min,2027-10-21
+9197,22,3,2027-10-22,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9198,22,3,2027-10-25,Lunes,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-25
+9199,22,3,2027-10-26,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9200,22,3,2027-10-27,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9201,22,3,2027-10-28,Jueves,Normal,Tardanza,09:30,18:30,13:00,14:00,60,8.00,8.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2027-10-28
+9202,22,3,2027-10-29,Viernes,Normal,Tardanza,09:10,18:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-10-29
+9203,23,3,2027-10-01,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9204,23,3,2027-10-04,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9205,23,3,2027-10-05,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9206,23,3,2027-10-06,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9207,23,3,2027-10-07,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9208,23,3,2027-10-08,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9209,23,3,2027-10-11,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9210,23,3,2027-10-12,Martes,Normal,Presente,09:00,19:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-12
+9211,23,3,2027-10-13,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9212,23,3,2027-10-14,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9213,23,3,2027-10-15,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9214,23,3,2027-10-18,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9215,23,3,2027-10-19,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9216,23,3,2027-10-20,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9217,23,3,2027-10-21,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9218,23,3,2027-10-22,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9219,23,3,2027-10-25,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9220,23,3,2027-10-26,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9221,23,3,2027-10-27,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9222,23,3,2027-10-28,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9223,23,3,2027-10-29,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9224,24,3,2027-10-01,Viernes,Normal,Tardanza,09:05,18:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-10-01
+9225,24,3,2027-10-04,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9226,24,3,2027-10-05,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9227,24,3,2027-10-06,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9228,24,3,2027-10-07,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9229,24,3,2027-10-08,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9230,24,3,2027-10-11,Lunes,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-11
+9231,24,3,2027-10-12,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9232,24,3,2027-10-13,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9233,24,3,2027-10-14,Jueves,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-14
+9234,24,3,2027-10-15,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9235,24,3,2027-10-18,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9236,24,3,2027-10-19,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9237,24,3,2027-10-20,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9238,24,3,2027-10-21,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9239,24,3,2027-10-22,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9240,24,3,2027-10-25,Lunes,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-25
+9241,24,3,2027-10-26,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9242,24,3,2027-10-27,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9243,24,3,2027-10-28,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9244,24,3,2027-10-29,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9245,25,3,2027-10-01,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9246,25,3,2027-10-04,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9247,25,3,2027-10-05,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9248,25,3,2027-10-06,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9249,25,3,2027-10-07,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9250,25,3,2027-10-08,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9251,25,3,2027-10-11,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9252,25,3,2027-10-12,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9253,25,3,2027-10-13,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9254,25,3,2027-10-14,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9255,25,3,2027-10-15,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9256,25,3,2027-10-18,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9257,25,3,2027-10-19,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9258,25,3,2027-10-20,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9259,25,3,2027-10-21,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9260,25,3,2027-10-22,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9261,25,3,2027-10-25,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9262,25,3,2027-10-26,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9263,25,3,2027-10-27,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9264,25,3,2027-10-28,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9265,25,3,2027-10-29,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9266,26,3,2027-10-01,Viernes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-01
+9267,26,3,2027-10-04,Lunes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-04
+9268,26,3,2027-10-05,Martes,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-05
+9269,26,3,2027-10-06,Miércoles,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-06
+9270,26,3,2027-10-07,Jueves,Vacaciones,Justificado,,,,,0,0.00,0.00,0.00,0.00,0,0,Vacaciones anuales aprobadas,Carlos Eduardo Morales Vera,Vacaciones,2027-10-07
+9271,26,3,2027-10-08,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9272,26,3,2027-10-11,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9273,26,3,2027-10-12,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9274,26,3,2027-10-13,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9275,26,3,2027-10-14,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9276,26,3,2027-10-15,Viernes,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-15
+9277,26,3,2027-10-18,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9278,26,3,2027-10-19,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9279,26,3,2027-10-20,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9280,26,3,2027-10-21,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9281,26,3,2027-10-22,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9282,26,3,2027-10-25,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9283,26,3,2027-10-26,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9284,26,3,2027-10-27,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9285,26,3,2027-10-28,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9286,26,3,2027-10-29,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9287,27,3,2027-10-01,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9288,27,3,2027-10-04,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9289,27,3,2027-10-05,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9290,27,3,2027-10-06,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9291,27,3,2027-10-07,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9292,27,3,2027-10-08,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9293,27,3,2027-10-11,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9294,27,3,2027-10-12,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9295,27,3,2027-10-13,Miércoles,Normal,Tardanza,09:05,18:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-10-13
+9296,27,3,2027-10-14,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9297,27,3,2027-10-15,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9298,27,3,2027-10-18,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9299,27,3,2027-10-19,Martes,Normal,Presente,09:00,20:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-19
+9300,27,3,2027-10-20,Miércoles,Normal,Presente,09:00,19:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-20
+9301,27,3,2027-10-21,Jueves,Normal,Tardanza,09:30,18:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-10-21
+9302,27,3,2027-10-22,Viernes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9303,27,3,2027-10-25,Lunes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9304,27,3,2027-10-26,Martes,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9305,27,3,2027-10-27,Miércoles,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9306,27,3,2027-10-28,Jueves,Normal,Presente,09:00,18:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9307,27,3,2027-10-29,Viernes,Normal,Tardanza,09:30,18:00,13:00,14:00,60,8.00,7.50,0.00,0.50,30,0,,,No recuperó 30 min,2027-10-29
+9308,28,4,2027-10-01,Viernes,Normal,Presente,07:00,17:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-01
+9309,28,4,2027-10-04,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9310,28,4,2027-10-05,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9311,28,4,2027-10-06,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9312,28,4,2027-10-07,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9313,28,4,2027-10-08,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9314,28,4,2027-10-11,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9315,28,4,2027-10-12,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9316,28,4,2027-10-13,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9317,28,4,2027-10-14,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9318,28,4,2027-10-15,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9319,28,4,2027-10-18,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9320,28,4,2027-10-19,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9321,28,4,2027-10-20,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9322,28,4,2027-10-21,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9323,28,4,2027-10-22,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9324,28,4,2027-10-25,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9325,28,4,2027-10-26,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9326,28,4,2027-10-27,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9327,28,4,2027-10-28,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9328,28,4,2027-10-29,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9329,29,4,2027-10-01,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9330,29,4,2027-10-04,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9331,29,4,2027-10-05,Martes,Normal,Tardanza,07:05,16:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-10-05
+9332,29,4,2027-10-06,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9333,29,4,2027-10-07,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9334,29,4,2027-10-08,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9335,29,4,2027-10-11,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9336,29,4,2027-10-12,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9337,29,4,2027-10-13,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9338,29,4,2027-10-14,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9339,29,4,2027-10-15,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9340,29,4,2027-10-18,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9341,29,4,2027-10-19,Martes,Normal,Tardanza,07:15,16:15,13:00,14:00,60,8.00,8.00,0.00,0.00,15,0,,,Recuperó 15 min al final,2027-10-19
+9342,29,4,2027-10-20,Miércoles,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-20
+9343,29,4,2027-10-21,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9344,29,4,2027-10-22,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9345,29,4,2027-10-25,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9346,29,4,2027-10-26,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9347,29,4,2027-10-27,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9348,29,4,2027-10-28,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9349,29,4,2027-10-29,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9350,30,4,2027-10-01,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9351,30,4,2027-10-04,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9352,30,4,2027-10-05,Martes,Normal,Tardanza,07:05,16:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-10-05
+9353,30,4,2027-10-06,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9354,30,4,2027-10-07,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9355,30,4,2027-10-08,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9356,30,4,2027-10-11,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9357,30,4,2027-10-12,Martes,Normal,Tardanza,07:05,16:00,13:00,14:00,60,8.00,7.92,0.00,0.08,5,0,,,No recuperó 5 min,2027-10-12
+9358,30,4,2027-10-13,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9359,30,4,2027-10-14,Jueves,Normal,Presente,07:00,17:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-14
+9360,30,4,2027-10-15,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9361,30,4,2027-10-18,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9362,30,4,2027-10-19,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9363,30,4,2027-10-20,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9364,30,4,2027-10-21,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9365,30,4,2027-10-22,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9366,30,4,2027-10-25,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9367,30,4,2027-10-26,Martes,Normal,Presente,07:00,17:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-26
+9368,30,4,2027-10-27,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9369,30,4,2027-10-28,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9370,30,4,2027-10-29,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9371,31,4,2027-10-01,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9372,31,4,2027-10-04,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9373,31,4,2027-10-05,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9374,31,4,2027-10-06,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9375,31,4,2027-10-07,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9376,31,4,2027-10-08,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9377,31,4,2027-10-11,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9378,31,4,2027-10-12,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9379,31,4,2027-10-13,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9380,31,4,2027-10-14,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9381,31,4,2027-10-15,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9382,31,4,2027-10-18,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9383,31,4,2027-10-19,Martes,Normal,Tardanza,07:30,16:30,13:00,14:00,60,8.00,8.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2027-10-19
+9384,31,4,2027-10-20,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9385,31,4,2027-10-21,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9386,31,4,2027-10-22,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9387,31,4,2027-10-25,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9388,31,4,2027-10-26,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9389,31,4,2027-10-27,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9390,31,4,2027-10-28,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9391,31,4,2027-10-29,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9392,32,4,2027-10-01,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9393,32,4,2027-10-04,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9394,32,4,2027-10-05,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9395,32,4,2027-10-06,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9396,32,4,2027-10-07,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9397,32,4,2027-10-08,Viernes,Normal,Tardanza,07:15,16:15,13:00,14:00,60,8.00,8.00,0.00,0.00,15,0,,,Recuperó 15 min al final,2027-10-08
+9398,32,4,2027-10-11,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9399,32,4,2027-10-12,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9400,32,4,2027-10-13,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9401,32,4,2027-10-14,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9402,32,4,2027-10-15,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9403,32,4,2027-10-18,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9404,32,4,2027-10-19,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9405,32,4,2027-10-20,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9406,32,4,2027-10-21,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9407,32,4,2027-10-22,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9408,32,4,2027-10-25,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9409,32,4,2027-10-26,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9410,32,4,2027-10-27,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9411,32,4,2027-10-28,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9412,32,4,2027-10-29,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9413,33,4,2027-10-01,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9414,33,4,2027-10-04,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9415,33,4,2027-10-05,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9416,33,4,2027-10-06,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9417,33,4,2027-10-07,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9418,33,4,2027-10-08,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9419,33,4,2027-10-11,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9420,33,4,2027-10-12,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9421,33,4,2027-10-13,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9422,33,4,2027-10-14,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9423,33,4,2027-10-15,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9424,33,4,2027-10-18,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9425,33,4,2027-10-19,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9426,33,4,2027-10-20,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9427,33,4,2027-10-21,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9428,33,4,2027-10-22,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9429,33,4,2027-10-25,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9430,33,4,2027-10-26,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9431,33,4,2027-10-27,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9432,33,4,2027-10-28,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9433,33,4,2027-10-29,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9434,34,4,2027-10-01,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9435,34,4,2027-10-04,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9436,34,4,2027-10-05,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9437,34,4,2027-10-06,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9438,34,4,2027-10-07,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9439,34,4,2027-10-08,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9440,34,4,2027-10-11,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9441,34,4,2027-10-12,Martes,Normal,Presente,07:00,17:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-12
+9442,34,4,2027-10-13,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9443,34,4,2027-10-14,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9444,34,4,2027-10-15,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9445,34,4,2027-10-18,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9446,34,4,2027-10-19,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9447,34,4,2027-10-20,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9448,34,4,2027-10-21,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9449,34,4,2027-10-22,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9450,34,4,2027-10-25,Lunes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9451,34,4,2027-10-26,Martes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9452,34,4,2027-10-27,Miércoles,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9453,34,4,2027-10-28,Jueves,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9454,34,4,2027-10-29,Viernes,Normal,Presente,07:00,16:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9455,35,5,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9456,35,5,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9457,35,5,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9458,35,5,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9459,35,5,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9460,35,5,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9461,35,5,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9462,35,5,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9463,35,5,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9464,35,5,2027-10-14,Jueves,Normal,Tardanza,08:10,17:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-10-14
+9465,35,5,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9466,35,5,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9467,35,5,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9468,35,5,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9469,35,5,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9470,35,5,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9471,35,5,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9472,35,5,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9473,35,5,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9474,35,5,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9475,35,5,2027-10-29,Viernes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-29
+9476,36,5,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9477,36,5,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9478,36,5,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9479,36,5,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9480,36,5,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9481,36,5,2027-10-08,Viernes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-08
+9482,36,5,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9483,36,5,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9484,36,5,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9485,36,5,2027-10-14,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-14
+9486,36,5,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9487,36,5,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9488,36,5,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9489,36,5,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9490,36,5,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9491,36,5,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9492,36,5,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9493,36,5,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9494,36,5,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9495,36,5,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9496,36,5,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9497,37,5,2027-10-01,Viernes,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-01
+9498,37,5,2027-10-04,Lunes,Normal,Presente,08:00,18:00,13:00,14:00,60,8.00,9.00,1.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-04
+9499,37,5,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9500,37,5,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9501,37,5,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9502,37,5,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9503,37,5,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9504,37,5,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9505,37,5,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9506,37,5,2027-10-14,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-14
+9507,37,5,2027-10-15,Viernes,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-15
+9508,37,5,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9509,37,5,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9510,37,5,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9511,37,5,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9512,37,5,2027-10-22,Viernes,Normal,Tardanza,08:10,17:10,13:00,14:00,60,8.00,8.00,0.00,0.00,10,0,,,Recuperó 10 min al final,2027-10-22
+9513,37,5,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9514,37,5,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9515,37,5,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9516,37,5,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9517,37,5,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9518,38,5,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9519,38,5,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9520,38,5,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9521,38,5,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9522,38,5,2027-10-07,Jueves,Normal,Presente,08:00,19:00,13:00,14:00,60,8.00,10.00,2.00,0.00,0,0,,,Horas extra por cierre contable,2027-10-07
+9523,38,5,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9524,38,5,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9525,38,5,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9526,38,5,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9527,38,5,2027-10-14,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9528,38,5,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9529,38,5,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9530,38,5,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9531,38,5,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9532,38,5,2027-10-21,Jueves,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-21
+9533,38,5,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9534,38,5,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9535,38,5,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9536,38,5,2027-10-27,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9537,38,5,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9538,38,5,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9539,39,5,2027-10-01,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9540,39,5,2027-10-04,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9541,39,5,2027-10-05,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9542,39,5,2027-10-06,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-06
+9543,39,5,2027-10-07,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9544,39,5,2027-10-08,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9545,39,5,2027-10-11,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9546,39,5,2027-10-12,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9547,39,5,2027-10-13,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9548,39,5,2027-10-14,Jueves,Normal,Tardanza,08:30,17:30,13:00,14:00,60,8.00,8.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2027-10-14
+9549,39,5,2027-10-15,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9550,39,5,2027-10-18,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9551,39,5,2027-10-19,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9552,39,5,2027-10-20,Miércoles,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9553,39,5,2027-10-21,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9554,39,5,2027-10-22,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9555,39,5,2027-10-25,Lunes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9556,39,5,2027-10-26,Martes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9557,39,5,2027-10-27,Miércoles,Normal,Falta,,,,,0,8.00,0.00,0.00,8.00,0,0,,,Falta injustificada,2027-10-27
+9558,39,5,2027-10-28,Jueves,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9559,39,5,2027-10-29,Viernes,Normal,Presente,08:00,17:00,13:00,14:00,60,8.00,8.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29
+9560,40,5,2027-10-01,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-01
+9561,40,5,2027-10-04,Lunes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-04
+9562,40,5,2027-10-05,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-05
+9563,40,5,2027-10-06,Miércoles,Normal,Tardanza,08:30,12:30,,,0,4.00,4.00,0.00,0.00,30,0,,,Recuperó 30 min al final,2027-10-06
+9564,40,5,2027-10-07,Jueves,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-07
+9565,40,5,2027-10-08,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-08
+9566,40,5,2027-10-11,Lunes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-11
+9567,40,5,2027-10-12,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-12
+9568,40,5,2027-10-13,Miércoles,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-13
+9569,40,5,2027-10-14,Jueves,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-14
+9570,40,5,2027-10-15,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-15
+9571,40,5,2027-10-18,Lunes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-18
+9572,40,5,2027-10-19,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-19
+9573,40,5,2027-10-20,Miércoles,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-20
+9574,40,5,2027-10-21,Jueves,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-21
+9575,40,5,2027-10-22,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-22
+9576,40,5,2027-10-25,Lunes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-25
+9577,40,5,2027-10-26,Martes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-26
+9578,40,5,2027-10-27,Miércoles,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-27
+9579,40,5,2027-10-28,Jueves,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-28
+9580,40,5,2027-10-29,Viernes,Normal,Presente,08:00,12:00,,,0,4.00,4.00,0.00,0.00,0,0,,,Jornada completa,2027-10-29

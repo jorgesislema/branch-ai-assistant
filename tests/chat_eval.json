@@ -1,0 +1,307 @@
+[
+ {
+  "id": 1,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cómo se factura un servicio?",
+  "fuente": "Facturación"
+ },
+ {
+  "id": 2,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cuál es la tarifa del IVA en Ecuador?",
+  "fuente": "Facturación"
+ },
+ {
+  "id": 3,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Qué hago ante una fuga de tubería?",
+  "fuente": "Mantenimiento"
+ },
+ {
+  "id": 4,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Qué proveedores están autorizados para plomería?",
+  "fuente": "Mantenimiento"
+ },
+ {
+  "id": 5,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cuál es el plazo de resolución de un reclamo de gravedad alta?",
+  "fuente": "Atención"
+ },
+ {
+  "id": 6,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cuál es la compensación máxima por pérdida de datos?",
+  "fuente": "Atención"
+ },
+ {
+  "id": 7,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cuál es el límite de horas extra por día?",
+  "fuente": "Recursos Humanos"
+ },
+ {
+  "id": 8,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cuál es la tolerancia de tardanza en minutos?",
+  "fuente": "Recursos Humanos"
+ },
+ {
+  "id": 9,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cuál es el horario de atención por WhatsApp?",
+  "fuente": "Atención"
+ },
+ {
+  "id": 10,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cómo se registra un evento de mantenimiento?",
+  "fuente": "Mantenimiento"
+ },
+ {
+  "id": 11,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cuál es la política de vacaciones?",
+  "fuente": "Recursos Humanos"
+ },
+ {
+  "id": 12,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Qué hacer ante un ransomware y cómo restaurar el backup?",
+  "fuente": "Seguridad"
+ },
+ {
+  "id": 13,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cada cuánto se hace backup?",
+  "fuente": "Seguridad"
+ },
+ {
+  "id": 14,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "días de licencia por maternidad que corresponden",
+  "fuente": "Recursos Humanos"
+ },
+ {
+  "id": 15,
+  "tema": "manuales",
+  "ruta": "manual",
+  "pregunta": "¿Cuál es el procedimiento ante una falla eléctrica?",
+  "fuente": "Mantenimiento"
+ },
+ {
+  "id": 16,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "lista las facturas vencidas con su total",
+  "sql": "SELECT numero_factura, cliente_nombre, total FROM facturacion_clientes WHERE estado = 'Vencida'"
+ },
+ {
+  "id": 17,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "cuántas compras hizo cada proveedor",
+  "sql": "SELECT proveedor, COUNT(*) FROM compras_insumos GROUP BY proveedor"
+ },
+ {
+  "id": 18,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "total de insumos comprados en 2027",
+  "sql": "SELECT SUM(monto_total) FROM compras_insumos WHERE fecha_compra BETWEEN '2027-01-01' AND '2027-12-31'"
+ },
+ {
+  "id": 19,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "nombres de los servicios activos",
+  "sql": "SELECT nombre, categoria FROM servicios WHERE activo = 1"
+ },
+ {
+  "id": 20,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "cuántos empleados hay por departamento",
+  "sql": "SELECT departamento, COUNT(*) FROM empleados GROUP BY departamento"
+ },
+ {
+  "id": 21,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "reclamos resueltos en 2027",
+  "sql": "SELECT id_reclamo, tipo_reclamo FROM quejas_reclamos WHERE estado = 'Resuelto' AND fecha_reclamo BETWEEN '2027-01-01' AND '2027-12-31'"
+ },
+ {
+  "id": 22,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "eventos de mantenimiento con costo mayor a 500",
+  "sql": "SELECT id_evento, tipo_evento, costo_total FROM eventos_mantenimiento WHERE costo_total > 500"
+ },
+ {
+  "id": 23,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "satisfacción promedio de reclamos cerrados",
+  "sql": "SELECT AVG(satisfaccion_cliente) FROM quejas_reclamos WHERE estado = 'Cerrado'"
+ },
+ {
+  "id": 24,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "equipos operativos por sucursal",
+  "sql": "SELECT id_sucursal, COUNT(*) FROM inventario_equipos WHERE estado = 'Operativo' GROUP BY id_sucursal"
+ },
+ {
+  "id": 25,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "proveedores distintos de compras",
+  "sql": "SELECT DISTINCT proveedor FROM compras_insumos"
+ },
+ {
+  "id": 26,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "facturas pagadas en marzo de 2027",
+  "sql": "SELECT numero_factura, total FROM facturacion_clientes WHERE estado = 'Pagada' AND fecha_pago BETWEEN '2027-03-01' AND '2027-03-31'"
+ },
+ {
+  "id": 27,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "reclamos de gravedad alta sin resolver",
+  "sql": "SELECT id_reclamo, fecha_reclamo FROM quejas_reclamos WHERE gravedad = 'Alta' AND estado IN ('Recibido', 'En proceso')"
+ },
+ {
+  "id": 28,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "asistencias con tardanza en enero de 2027",
+  "sql": "SELECT id_asistencia, id_empleado, minutos_tardanza FROM asistencia_personal WHERE estado = 'Tardanza' AND fecha BETWEEN '2027-01-01' AND '2027-01-31'"
+ },
+ {
+  "id": 29,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "monto total de servicios básicos en 2027-01",
+  "sql": "SELECT SUM(monto_total) FROM servicios_basicos WHERE periodo = '2027-01'"
+ },
+ {
+  "id": 30,
+  "tema": "basedatos",
+  "ruta": "basedatos",
+  "pregunta": "próximos mantenimientos de equipos",
+  "sql": "SELECT id_equipo, tipo_equipo, proximo_mantenimiento FROM inventario_equipos WHERE proximo_mantenimiento IS NOT NULL"
+ },
+ {
+  "id": 31,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "explícame este gráfico",
+  "kpis": {
+   "ingresos": 100.0,
+   "gastos": 50.0
+  }
+ },
+ {
+  "id": 32,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "¿por qué bajó el margen según lo que veo?",
+  "kpis": {
+   "margen": -5.0,
+   "mes": "2027-03"
+  }
+ },
+ {
+  "id": 33,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "explica esta pantalla",
+  "kpis": {
+   "satisfaccion": 4.1
+  }
+ },
+ {
+  "id": 34,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "qué significan estos datos",
+  "kpis": {
+   "eventos": 4,
+   "horas": 12.5
+  }
+ },
+ {
+  "id": 35,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "resume lo que veo en este panel",
+  "kpis": {
+   "reclamos": 6
+  }
+ },
+ {
+  "id": 36,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "explain this chart",
+  "kpis": {
+   "revenue": 200.0
+  }
+ },
+ {
+  "id": 37,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "ayúdame a entender esta tabla",
+  "kpis": {
+   "filas": 20
+  }
+ },
+ {
+  "id": 38,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "¿qué cambió en lo que veo?",
+  "kpis": {
+   "antes": 10.0,
+   "ahora": 12.0
+  }
+ },
+ {
+  "id": 39,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "dime lo importante de esta vista",
+  "kpis": {
+   "kpi": 1
+  }
+ },
+ {
+  "id": 40,
+  "tema": "pantalla",
+  "ruta": "pantalla",
+  "pregunta": "interpreta estos valores",
+  "kpis": {
+   "a": 1,
+   "b": 2
+  }
+ }
+]

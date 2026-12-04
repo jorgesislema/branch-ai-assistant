@@ -1,0 +1,6 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+128,1,4,,2027-09-16,Cliente de prueba 16,+593995913234,Email,Atención,Cliente sintió maltrato del personal de recepción,Media,Resuelto,2027-09-19,3,Capacitación al personal y disculpa formal,5,40.00,6,2027-09-16
+129,2,7,,2027-09-01,Cliente de prueba 29,+593998446216,Email,Demora,Sin respuesta dentro de las 24 horas prometidas,Alta,Resuelto,2027-09-05,4,Se atendió con prioridad y se ofreció descuento,4,40.00,13,2027-09-01
+130,3,1,,2027-09-10,Cliente de prueba 62,+593996789219,WhatsApp,Demora,Soporte remoto fuera de SLA,Media,Resuelto,2027-09-11,1,Se ajustó cola de atención,5,25.00,20,2027-09-10
+131,5,1,,2027-09-08,Cliente de prueba 64,+593984973879,Email,Demora,Reprogramación constante de citas,Alta,Resuelto,2027-09-11,3,Se asignó horario fijo semanal,4,25.00,36,2027-09-08
+132,5,2,,2027-09-14,Cliente de prueba 52,+593984779485,Email,Calidad,Auditoría de seguridad incompleta según contrato,Media,Resuelto,2027-09-16,2,Se completó auditoría y se entregó informe adicional,4,0.00,40,2027-09-14

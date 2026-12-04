@@ -1,0 +1,5 @@
+id_reclamo,id_sucursal,id_servicio,id_evento,fecha_reclamo,cliente_nombre,cliente_contacto,canal_recepcion,tipo_reclamo,descripcion,gravedad,estado,fecha_resolucion,dias_resolucion,solucion_aplicada,satisfaccion_cliente,costo_compensacion,empleado_responsable,creado_en
+113,2,3,,2027-06-21,Cliente de prueba 54,+593981106264,Email,Calidad,No se realizó limpieza interna como prometía el servicio,Media,Resuelto,2027-06-24,3,Se realizó limpieza interna sin costo,5,40.00,16,2027-06-21
+114,2,11,,2027-06-09,Cliente de prueba 56,+593984231965,Email,Capacitación,Grupos muy grandes para capacitación personalizada,Media,Resuelto,2027-06-12,3,Se dividió en dos grupos más pequeños,4,40.00,15,2027-06-09
+115,3,4,,2027-06-14,Cliente de prueba 05,+593994021485,Email,Seguridad,Vulnerabilidad crítica no detectada,Media,Resuelto,2027-06-16,2,Se aplicó parche de seguridad sin costo,3,55.00,25,2027-06-14
+116,4,4,,2027-06-18,Cliente de prueba 02,+593996607918,Teléfono,Facturación,Cobro duplicado en instalación de software,Baja,Resuelto,2027-06-21,3,Se realizó nota de crédito por el valor duplicado,4,55.00,28,2027-06-18

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobierno - Branch AI Assistant</title>
+<link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/theme.css">
+</head>
+<body>
+<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
+<header><nav><a href="/">Inicio</a> · <a href="/cargar">Cargar datos</a> · <a href="/calidad">Calidad</a> · <a href="/gobierno">Gobierno</a></nav></header>
+<main>
+<h1>Gobierno de datos</h1>
+<p><input id="busca" type="search" placeholder="Buscar columna…"></p>
+<div>
+<button data-p="catalogo">Catálogo</button>
+<button data-p="linaje">Linaje</button>
+<button data-p="accesos">Accesos</button>
+<button data-p="retencion">Retención</button>
+</div>
+<section id="catalogo"></section>
+<section id="linaje" hidden><p><select id="tabla"></select> <button id="ver-linaje">Ver</button></p><div id="linaje-cuerpo"></div></section>
+<section id="accesos" hidden><div id="accesos-cuerpo"></div></section>
+<section id="retencion" hidden><div id="retencion-cuerpo"></div></section>
+</main>
+<script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/gobierno.js" defer></script>
+<script src="/static/js/chat.js" defer></script>
+<script src="/static/js/campana.js" defer></script>
+</body>
+</html>
