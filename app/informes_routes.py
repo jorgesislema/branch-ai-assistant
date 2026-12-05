@@ -190,12 +190,13 @@ def confirma_envio(rid: int, datos: Destinos, user: dict = Depends(require_csrf)
 
 
 @router.get("/api/export/tabla/{tabla}")
-def exporta_tabla(tabla: str, user: dict = Depends(require_login), conn=Depends(get_db)):
+def exporta_tabla(tabla: str, motivo: str = "", user: dict = Depends(require_login), conn=Depends(get_db)):
     """Descarga una tabla con las columnas y tipos del contrato (roundtrip ETL)."""
     from app.auth_routes import branch_scope as _bs
     from app.contracts import load_contracts
     from app.exporta import tabla_excel
     from app.kpis import _scope as _sc
+    from app.salida import filas_seguras
     from openpyxl import Workbook
     contratos = load_contracts()
     if tabla not in contratos:
@@ -212,6 +213,7 @@ def exporta_tabla(tabla: str, user: dict = Depends(require_login), conn=Depends(
         filas = conn.execute(f'SELECT {cols_sql} FROM "{tabla}" WHERE id_sucursal IN ({ph}) LIMIT 5000', scope).fetchall()
     else:
         filas = conn.execute(f'SELECT {cols_sql} FROM "{tabla}" LIMIT 5000').fetchall()
+    filas = filas_seguras(conn, user, tabla, [dict(r) for r in filas], motivo or None)
     libro = Workbook()
     hoja = libro.active
     hoja.title = tabla[:31]
