@@ -95,7 +95,7 @@
    "familia": "A",
    "familia_nombre": "Financieros",
    "nombre": "Cartera por cobrar",
-   "formula": "SUM(total) WHERE estado IN ('Pendiente','Vencida')",
+   "formula": "SUM(total) WHERE fecha_emision<=cierre AND (fecha_pago IS NULL OR fecha_pago>cierre) (Pendiente + Vencida por fechas)",
    "tablas": "facturacion_clientes",
    "estado": "listo"
   },
@@ -104,7 +104,7 @@
    "familia": "A",
    "familia_nombre": "Financieros",
    "nombre": "Cartera vencida",
-   "formula": "SUM(total) WHERE estado='Vencida'",
+   "formula": "SUM(total) por cobrar al cierre con fecha_vencimiento<cierre (misma regla que cartera y mora)",
    "tablas": "facturacion_clientes",
    "estado": "listo"
   },
@@ -113,7 +113,7 @@
    "familia": "A",
    "familia_nombre": "Financieros",
    "nombre": "% cartera vencida",
-   "formula": "Cartera_vencida / Cartera_total × 100",
+   "formula": "Cartera_vencida / Cartera_total x 100, ambas al cierre con la misma regla de vencida",
    "tablas": "facturacion_clientes",
    "estado": "listo"
   },
@@ -140,7 +140,7 @@
    "familia": "A",
    "familia_nombre": "Financieros",
    "nombre": "Aging de cartera",
-   "formula": "Buckets 0-30 / 31-60 / 61-90 / +90 días",
+   "formula": "Buckets 0-30 / 31-60 / 61-90 / +90 dias de mora al cierre sobre lo por cobrar",
    "tablas": "facturacion_clientes",
    "estado": "listo"
   },
@@ -419,7 +419,7 @@
    "familia": "C",
    "familia_nombre": "Clientes y calidad",
    "nombre": "% cumplimiento de SLA",
-   "formula": "Reclamos dentro plazo / Total × 100",
+   "formula": "Reclamos dentro del plazo del manual (Alta 1, Media 2, Baja 3 dias habiles) / resueltos x 100",
    "tablas": "quejas + manual (RAG)",
    "estado": "etl"
   },
