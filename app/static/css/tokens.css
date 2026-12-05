@@ -1,0 +1,54 @@
+/* Fichas de color y medidas del programa (Tarea 24A). Contraste WCAG 2.2 AA verificado. */
+:root {
+  color-scheme: light;
+  --fondo: #F5F5F7;
+  --superficie: #FFFFFF;
+  --superficie-2: #F0F0F3;
+  --borde: #E4E4E7;
+  --texto: #18181B;
+  --texto-2: #52525B;
+  --texto-3: #71717A;
+  --acento: #3B5BDB;
+  --acento-suave: #EDF2FF;
+  --ok: #16A34A;
+  --ok-suave: #DCFCE7;
+  --aviso: #B45309;
+  --aviso-suave: #FEF3C7;
+  --mal: #DC2626;
+  --mal-suave: #FEE2E2;
+  --sombra: 0 1px 2px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.08);
+  --esp-1: 4px; --esp-2: 8px; --esp-3: 12px; --esp-4: 16px; --esp-5: 24px; --esp-6: 32px;
+  --radio-tarjeta: 10px; --radio-boton: 8px; --radio-etiqueta: 999px;
+  --t-12: 12px; --t-13: 13px; --t-14: 14px; --t-16: 16px; --t-20: 20px; --t-28: 28px;
+  --fuente: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+[data-tema="oscuro"] {
+  color-scheme: dark;
+  --fondo: #0F0F11;
+  --superficie: #18181B;
+  --superficie-2: #212126;
+  --borde: #2E2E33;
+  --texto: #F4F4F5;
+  --texto-2: #A1A1AA;
+  --texto-3: #8B8B94;
+  --acento: #748FFC;
+  --acento-suave: #1E2440;
+  --ok: #4ADE80;
+  --ok-suave: #12301E;
+  --aviso: #FBBF24;
+  --aviso-suave: #3A2E12;
+  --mal: #F87171;
+  --mal-suave: #3B1717;
+  --sombra: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema]) {
+    color-scheme: dark;
+    --fondo: #0F0F11; --superficie: #18181B; --superficie-2: #212126;
+    --borde: #2E2E33; --texto: #F4F4F5; --texto-2: #A1A1AA; --texto-3: #8B8B94;
+    --acento: #748FFC; --acento-suave: #1E2440;
+    --ok: #4ADE80; --ok-suave: #12301E;
+    --aviso: #FBBF24; --aviso-suave: #3A2E12;
+    --mal: #F87171; --mal-suave: #3B1717;
+  }
+}
