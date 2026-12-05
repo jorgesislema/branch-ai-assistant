@@ -17,8 +17,9 @@
    },
    {
     "name": "identificacion_fiscal",
-    "type": "integer",
+    "type": "id_text",
     "required": true,
+    "largo": 13,
     "classification": "internal"
    },
    {
@@ -357,8 +358,9 @@
    },
    {
     "name": "cedula",
-    "type": "integer",
+    "type": "id_text",
     "required": true,
+    "largo": 10,
     "classification": "restricted",
     "pii": true
    },
@@ -487,8 +489,9 @@
    },
    {
     "name": "cliente_ruc",
-    "type": "integer",
+    "type": "id_text",
     "required": true,
+    "largo": 13,
     "classification": "restricted",
     "pii": true
    },
