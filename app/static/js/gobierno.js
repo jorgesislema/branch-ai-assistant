@@ -32,9 +32,9 @@
       const cols = t.columnas.filter((x) => !filtro || x.nombre.includes(filtro));
       if (filtro && !cols.length) return;
       const d = document.createElement("div");
-      d.innerHTML = `<h3>${t.tabla} (dueño: ${t.dueno}, máx: ${t.max_clasificacion}, ret ${t.retencion_dias}d)</h3>` +
-        `<p>${t.proposito} · última carga ${t.ultima_carga || "—"} por ${t.quien_subio || "—"}</p>` +
-        cols.map((x) => `<div>${x.nombre} · ${x.tipo} · ${x.clasificacion}${x.pii ? " · pii" : ""}</div>`).join("");
+      d.innerHTML = `<h3>${t.tabla} (${window.__t("gobierno.dueno")}: ${t.dueno}, ${window.__t("gobierno.max")}: ${t.max_clasificacion}, ${window.__t("gobierno.ret")} ${t.retencion_dias}d)</h3>` +
+        `<p>${t.proposito} · ${window.__t("gobierno.ultima_carga")} ${t.ultima_carga || "—"} ${window.__t("gobierno.por")} ${t.quien_subio || "—"}</p>` +
+        cols.map((x) => `<div>${x.nombre} · ${window.__t("gobierno.t_" + x.tipo) || x.tipo} · ${x.clasificacion}${x.pii ? " · pii" : ""}</div>`).join("");
       c.appendChild(d);
     });
   }
@@ -44,22 +44,22 @@
     if (!r.ok) return;
     const j = await r.json();
     document.getElementById("linaje-cuerpo").innerHTML =
-      "<h3>Cargas</h3>" + j.cargas.map((x) => `<div>${x.fecha} · ${x.archivo} · ${x.usuario} · ${x.filas} filas · ${x.modo}</div>`).join("") +
-      "<h3>Reparaciones</h3>" + (j.reparaciones.map((x) => `<div>${x.fecha}: ${x.reparadas}</div>`).join("") || "—");
+      "<h3>" + window.__t("gobierno.cargas") + "</h3>" + j.cargas.map((x) => `<div>${x.fecha} · ${x.archivo} · ${x.usuario} · ${x.filas} ${window.__t("gobierno.filas")} · ${x.modo}</div>`).join("") +
+      "<h3>" + window.__t("gobierno.reparaciones") + "</h3>" + (j.reparaciones.map((x) => `<div>${x.fecha}: ${x.reparadas}</div>`).join("") || "—");
   }
   async function accesos() {
     const r = await fetch("/api/governance/access-review");
-    if (!r.ok) { document.getElementById("accesos-cuerpo").textContent = "Sin permiso"; return; }
+    if (!r.ok) { document.getElementById("accesos-cuerpo").textContent = window.__t("gobierno.sin_permiso"); return; }
     const j = await r.json();
     document.getElementById("accesos-cuerpo").innerHTML = j.usuarios.map((u) =>
-      `<div>${u.usuario} · ${u.rol} · suc ${u.sucursal_id} · último ${u.ultimo_ingreso || "nunca"}${u.inactivo_90d ? " · INACTIVO 90d" : ""}</div>`).join("");
+      `<div>${u.usuario} · ${u.rol} · ${window.__t("gobierno.suc")} ${u.sucursal_id} · ${window.__t("gobierno.ultimo")} ${u.ultimo_ingreso || window.__t("gobierno.nunca")}${u.inactivo_90d ? " · " + window.__t("gobierno.inactivo") + " 90d" : ""}</div>`).join("");
   }
   async function retencion() {
     const r = await fetch("/api/governance/retention");
-    if (!r.ok) { document.getElementById("retencion-cuerpo").textContent = "Sin permiso"; return; }
+    if (!r.ok) { document.getElementById("retencion-cuerpo").textContent = window.__t("gobierno.sin_permiso"); return; }
     const j = await r.json();
     document.getElementById("retencion-cuerpo").innerHTML =
-      (j.pendientes.map((p) => `<div>${p.tipo} · ${p.tabla} · ${p.archivo} · ${p.fecha}</div>`).join("") || "Nada vencido");
+      (j.pendientes.map((p) => `<div>${p.tipo} · ${p.tabla} · ${p.archivo} · ${p.fecha}</div>`).join("") || window.__t("gobierno.nada_vencido"));
   }
   document.addEventListener("DOMContentLoaded", () => {
     inicio();
