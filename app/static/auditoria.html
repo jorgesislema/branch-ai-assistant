@@ -5,31 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Auditoría - Branch AI Assistant</title>
 <link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/tokens.css">
 <link rel="stylesheet" href="/static/css/theme.css">
 </head>
 <body>
-<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
-<header class="barra">
-<button id="menu" aria-label="menu">☰</button>
-<nav><a href="/" data-i18n="app.inicio">Inicio</a> · <a href="/auditoria">Auditoría</a></nav>
-<span id="contadores"></span>
-<select id="f-estado" aria-label="estado"><option value="">Todos</option><option>Abierto</option><option>Plan de acción</option><option>En curso</option><option>Cerrado</option><option>Verificado</option></select>
-<span class="franja-vivo"><span id="punto" aria-hidden="true">●</span><span id="estado-vivo" data-i18n="vivo.conectando">Conectando…</span> <span id="hace"></span></span>
-<button id="tema" type="button">Claro/Oscuro</button>
-<button id="idioma" type="button">ES/EN</button>
-</header>
-<div style="display:flex">
-<aside class="lateral" id="lateral"><nav><a href="/resumen">Resumen</a><br><a href="/auditoria">Auditoría</a></nav></aside>
-<main class="rejilla">
-<div class="c12"><p>Bitácora: <span id="bitacora"></span></p></div>
+<div id="app" data-menu="auditoria" data-titulo="auditoria.titulo" data-ruta="app.inicio,auditoria.titulo" data-filtros="0"><div data-pagina>
+<div class="c12"><span id="contadores"></span>
+<select id="f-estado" aria-label="estado"></select></div>
+<div class="c12"><p><span data-i18n="auditoria.bitacora">Bitácora</span>: <span id="bitacora"></span></p></div>
 <div class="c12" id="tabla"></div>
 <div class="c6" id="p-muestra"></div>
 <div class="c6" id="p-periodos"></div>
-</main>
-</div>
+</div></div>
 <script src="/static/vendor/echarts.min.js"></script>
 <script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/formato.js" defer></script>
 <script src="/static/js/ui.js" defer></script>
+<script src="/static/js/shell.js" defer></script>
 <script src="/static/js/auditoria.js" defer></script>
 <script src="/static/js/chat.js" defer></script>
 <script src="/static/js/campana.js" defer></script>
