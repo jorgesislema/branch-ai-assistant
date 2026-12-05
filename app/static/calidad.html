@@ -5,17 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calidad de datos - Branch AI Assistant</title>
 <link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/tokens.css">
 <link rel="stylesheet" href="/static/css/theme.css">
 </head>
 <body>
-<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
-<header><nav><a href="/">Inicio</a> · <a href="/cargar">Cargar datos</a> · <a href="/calidad">Calidad</a></nav></header>
-<main>
-<h1>Calidad de datos</h1>
-<div id="tarjetas"></div>
-<div id="perfil" hidden><h2 id="perfil-titulo"></h2><div id="perfil-cuerpo"></div></div>
-</main>
+<div id="app" data-menu="calidad" data-titulo="calidad.titulo" data-ruta="app.inicio,calidad.titulo" data-filtros="0"><div data-pagina>
+<div class="c12" id="tarjetas"></div>
+<div class="c12" id="perfil" hidden><h2 id="perfil-titulo"></h2><div id="perfil-cuerpo"></div></div>
+</div></div>
 <script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/formato.js" defer></script>
+<script src="/static/js/ui.js" defer></script>
+<script src="/static/js/shell.js" defer></script>
 <script src="/static/js/calidad.js" defer></script>
 <script src="/static/js/chat.js" defer></script>
 <script src="/static/js/campana.js" defer></script>
