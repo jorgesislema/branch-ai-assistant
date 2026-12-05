@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .contracts import load_contracts
 
-SQL_TYPE = {"integer": "INTEGER", "number": "REAL"}  # el resto se guarda como TEXT
+SQL_TYPE = {"integer": "INTEGER", "number": "REAL", "id_text": "TEXT"}  # el resto se guarda como TEXT
 
 
 def connect(path: Path | str) -> sqlite3.Connection:
