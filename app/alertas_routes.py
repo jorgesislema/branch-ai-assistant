@@ -12,10 +12,23 @@ router = APIRouter()
 
 @router.get("/api/alertas")
 def campana(user: dict = Depends(require_login), conn=Depends(get_db)):
+    from app.auth_routes import branch_scope as _bs
     _asegura(conn)
     filas = conn.execute("SELECT id, ts, regla, kpi, sucursal, valor, umbral, periodo, vista FROM alertas_disparadas ORDER BY ts DESC LIMIT 50").fetchall()
-    n = conn.execute("SELECT COUNT(*) FROM alertas_disparadas WHERE vista=0").fetchone()[0]
-    return {"pendientes": n, "alertas": [dict(r) for r in filas]}
+    scope = _bs(user)
+    sal = []
+    for r in filas:
+        d = dict(r)
+        if scope is not None and d.get("sucursal"):
+            try:
+                toca = {int(x) for x in str(d["sucursal"]).split(",") if x.strip()}
+            except ValueError:
+                toca = set()
+            if toca and toca.isdisjoint(scope):
+                continue
+        sal.append(d)
+    n = sum(1 for d in sal if not d["vista"])
+    return {"pendientes": n, "alertas": sal}
 
 
 @router.post("/api/alertas/vista")
