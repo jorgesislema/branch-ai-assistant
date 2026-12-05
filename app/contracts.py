@@ -18,6 +18,7 @@ CONTRACTS_PATH = Path(__file__).with_name("contracts.json")
 
 INT_RE = re.compile(r"^-?\d+(\.0+)?$")
 NUM_RE = re.compile(r"^-?\d+(\.\d+)?$")
+ID_DIGITOS_RE = re.compile(r"^\d+$")
 FORMULA_START = ("=", "+", "-", "@")
 PHONE_RE = re.compile(r"^\+\d[\d\s-]{6,}$")  # un telefono como +593998765432 no es una formula
 
@@ -52,6 +53,13 @@ def cast_value(raw: str, ctype: str) -> tuple[Any, str | None]:
     if raw == "":
         return None, None
     try:
+        if ctype == "id_text":
+            # Texto de solo digitos con largo fijo (cedula, RUC). Nunca se
+            # convierte a numero: asi no se pierde el cero inicial. El largo
+            # se revisa en validate_rows, que conoce el contrato.
+            if not ID_DIGITOS_RE.match(raw):
+                return None, "debe tener solo digitos"
+            return raw, None
         if ctype == "integer":
             if not INT_RE.match(raw):
                 return None, "no es un numero entero"
@@ -190,6 +198,49 @@ def iva_rate_for(fecha: str | None) -> int | None:
     return None
 
 
+def _cedula_valida_ec(v: str) -> bool:
+    """Digito verificador de cedula ecuatoriana (modulo 10). Solo orienta."""
+    if len(v) != 10 or not v.isdigit():
+        return False
+    if not 1 <= int(v[:2]) <= 24 or int(v[2]) >= 6:
+        return False
+    total = 0
+    for i in range(9):
+        p = int(v[i]) * (2 if i % 2 == 0 else 1)
+        total += p - 9 if p >= 10 else p
+    return (10 - total % 10) % 10 == int(v[9])
+
+
+def _ruc_valido_ec(v: str) -> bool:
+    """Digito verificador de RUC ecuatoriano. Solo orienta."""
+    if len(v) != 13 or not v.isdigit() or not v.endswith("001"):
+        return False
+    tercero = int(v[2])
+    if tercero <= 5:
+        return _cedula_valida_ec(v[:10])
+    if tercero == 6:  # sector publico, modulo 11 sobre 8 digitos
+        coef = (3, 2, 7, 6, 5, 4, 3, 2)
+        total = sum(int(v[i]) * coef[i] for i in range(8))
+        return (11 - total % 11) % 11 == int(v[8])
+    if tercero == 9:  # privado, modulo 11 sobre 9 digitos
+        coef = (4, 3, 2, 7, 6, 5, 4, 3, 2)
+        total = sum(int(v[i]) * coef[i] for i in range(9))
+        return (11 - total % 11) % 11 == int(v[9])
+    return False
+
+
+def aviso_id(columna: str, valor: str) -> tuple[str, str] | None:
+    """Aviso si el digito verificador no cuadra. Nunca es error: los datos
+    de prueba son ficticios y el validador oficial los rechaza."""
+    if columna == "cedula":
+        if not _cedula_valida_ec(valor):
+            return ("CEDULA_INVALIDA", "la cedula no pasa el digito verificador (dato ficticio: solo aviso)")
+    elif columna in ("cliente_ruc", "identificacion_fiscal"):
+        if not _ruc_valido_ec(valor):
+            return ("RUC_INVALIDO", "el RUC no pasa el digito verificador (dato ficticio: solo aviso)")
+    return None
+
+
 def validate_rows(
     table: str,
     rows: list[tuple[int, dict[str, str]]],
@@ -226,6 +277,17 @@ def validate_rows(
                 row_ok = False
                 out[name] = None
                 continue
+            if col["type"] == "id_text":
+                largo = col.get("largo", 0)
+                if largo and len(value) != largo:
+                    errors.append(issue(rownum, name, text, "BAD_TYPE",
+                                        f"debe tener {largo} digitos"))
+                    row_ok = False
+                    out[name] = None
+                    continue
+                av = aviso_id(name, value)
+                if av:
+                    warnings.append(issue(rownum, name, text, av[0], av[1], "warning"))
             if col["type"] == "text" and text.startswith(FORMULA_START) and not NUM_RE.match(text) and not PHONE_RE.match(text):
                 warnings.append(issue(rownum, name, text, "FORMULA_LIKE",
                                       "el texto empieza como una formula de Excel; se exporta con proteccion", "warning"))
