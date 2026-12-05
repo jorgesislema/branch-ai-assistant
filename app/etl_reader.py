@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 import io
+import re
 import zipfile
 from datetime import datetime
 from pathlib import Path
@@ -44,6 +45,28 @@ def _map_headers(headers: list[str], table: str) -> dict[int, str]:
     """Posicion del archivo -> nombre de columna del contrato."""
     por_nombre = {norm_header(c["name"]): c["name"] for c in load_contracts()[table]["columns"]}
     return {i: por_nombre[norm_header(h)] for i, h in enumerate(headers) if norm_header(h) in por_nombre}
+
+
+def _largos_id(table: str) -> dict[str, int]:
+    """Columna id_text -> largo fijo del documento."""
+    return {c["name"]: int(c.get("largo", 0)) for c in load_contracts()[table]["columns"]
+            if c["type"] == "id_text" and c.get("largo")}
+
+
+def _completa_ceros(fila: dict[str, str], largos: dict[str, int], num: int) -> list[dict]:
+    """Si una celda de documento llega como numero (Excel quito el cero),
+    la completa con ceros a la izquierda. Devuelve avisos REPAIRED."""
+    avisos = []
+    for col, largo in largos.items():
+        v = (fila.get(col) or "").strip()
+        if not v:
+            continue
+        m = re.fullmatch(r"(\d+)(?:\.0+)?", v)
+        if m and len(m.group(1)) < largo:
+            fila[col] = m.group(1).zfill(largo)
+            avisos.append(issue(num, col, v, "REPAIRED",
+                                f"se completo con ceros a la izquierda hasta {largo} digitos", "warning"))
+    return avisos
 
 
 def _excel_texto(valor: Any) -> str:
@@ -175,6 +198,7 @@ def read_upload(filename: str, content: bytes, table: str | None = None) -> tupl
     if faltan:
         return detectada, [], errores, avisos
     mapa = _map_headers(headers, detectada)
+    largos = _largos_id(detectada)
     filas: list[tuple[int, dict[str, str]]] = []
     for num, cruda in enumerate(filas_crudas[1:], start=2):
         if not any((c or "").strip() != "" for c in cruda):
@@ -190,5 +214,6 @@ def read_upload(filename: str, content: bytes, table: str | None = None) -> tupl
                 if aviso is not None:
                     avisos.append(aviso)
         fila = {mapa[i]: (cruda[i] if i < len(cruda) else "") for i in mapa}
+        avisos.extend(_completa_ceros(fila, largos, num))
         filas.append((num, fila))
     return detectada, filas, errores, avisos
