@@ -54,6 +54,9 @@ def tabla_excel(hoja, titulo: str | None, columnas: list, filas: list, tipos: di
                 continue
             if tipo == "integer":
                 c.number_format = "#,##0"
+            elif tipo == "id_text":
+                # documento (cedula, RUC): texto para que Excel no quite el cero
+                c.number_format = "@"
             elif tipo == "number":
                 c.number_format = "#,##0.00"
             elif tipo in ("date",):
