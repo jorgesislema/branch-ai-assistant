@@ -43,7 +43,7 @@
   }
   function radar(sels, vals, dal) {
     const el = document.getElementById("p-radar");
-    const cuerpo = UI.panel(el, "Radar normalizado");
+    const cuerpo = UI.panel(el, window.__t("comparador.radar"));
     const g = document.createElement("div");
     g.className = "grafico";
     cuerpo.appendChild(g);
@@ -54,7 +54,7 @@
       const hi = Math.max(...(vs.length ? vs : [1]));
       return { id, lo, hi };
     });
-    const corto = { ingresos_subtotal: "Ing", margen_operativo_pct: "Margen", disponibilidad_pct: "Disp", ausentismo_pct: "Aus", satisfaccion_promedio: "Sat" };
+    const corto = { ingresos_subtotal: window.__t("resumen.corto.ingresos_subtotal"), margen_operativo_pct: window.__t("resumen.corto.margen_operativo_pct"), disponibilidad_pct: window.__t("resumen.corto.disponibilidad_pct"), ausentismo_pct: window.__t("resumen.corto.ausentismo_pct"), satisfaccion_promedio: window.__t("resumen.corto.satisfaccion_promedio") };
     UI.grafico(g, {
       radar: { indicator: IDS.map((id) => ({ name: corto[id] || id, max: 100 })) },
       series: [{ type: "radar", data: sels.map((s) => ({ name: "S" + s, value: ejes.map((e) => Math.round(norm(vals[s][e.id].value, e.lo, e.hi, !!inv[e.id]) * 10) / 10) })) }],
@@ -63,19 +63,19 @@
   }
   function tabla(sels, vals, dal) {
     const el = document.getElementById("p-tabla");
-    const cuerpo = UI.panel(el, "Lado a lado");
+    const cuerpo = UI.panel(el, window.__t("comparador.lado"));
     const t = document.createElement("div");
     cuerpo.appendChild(t);
     const filas = IDS.map((id) => {
-      const r = { kpi: id };
+      const r = { kpi: window.__t("resumen.corto." + id) || id };
       sels.forEach((s) => { r["S" + s] = vals[s][id].value; });
       return r;
     });
-    UI.tabla(t, ["kpi", ...sels.map((s) => "S" + s)], filas);
+    UI.tabla(t, ["kpi", ...sels.map((s) => "S" + s)], filas, [window.__t("comparador.h_kpi"), ...sels.map((s) => "S" + s)]);
     el.appendChild(da(dal));
     const li = document.getElementById("p-lista");
-    const cl = UI.panel(li, "Sucursales");
-    cl.innerHTML = sels.map((s) => `<div>S${s}${[6, 7, 8].includes(s) ? " (Inactiva)" : ""}</div>`).join("");
+    const cl = UI.panel(li, window.__t("comparador.sucursales"));
+    cl.innerHTML = sels.map((s) => `<div>S${s}${[6, 7, 8].includes(s) ? " (" + window.__t("comparador.inactiva") + ")" : ""}</div>`).join("");
     li.appendChild(da(dal));
   }
   function da(dal) { const d = document.createElement("div"); d.className = "datos-al"; d.textContent = window.__t("resumen.datos_al") + " " + (dal || ""); return d; }
@@ -92,7 +92,7 @@
       }
       const lab = document.createElement("label");
       const inactiva = s >= 6;
-      lab.innerHTML = `<input type="checkbox" value="${s}"${s <= 2 && permitida ? " checked" : ""}${inactiva ? ' data-inactiva="1"' : ""}${permitida ? "" : " disabled"}> S${s}${inactiva ? " (Inactiva)" : ""}${permitida ? "" : " (sin permiso)"}`;
+      lab.innerHTML = `<input type="checkbox" value="${s}"${s <= 2 && permitida ? " checked" : ""}${inactiva ? ' data-inactiva="1"' : ""}${permitida ? "" : " disabled"}> S${s}${inactiva ? " (" + window.__t("comparador.inactiva") + ")" : ""}${permitida ? "" : " (" + window.__t("comparador.sin_permiso") + ")"}`;
       cont.appendChild(lab);
     }
     aplicaInactivas();
@@ -105,7 +105,7 @@
     });
   }
   document.addEventListener("DOMContentLoaded", async () => {
-    document.getElementById("menu").addEventListener("click", () => document.getElementById("lateral").classList.toggle("cerrada"));
+    await (window.__listo || Promise.resolve());
     UI.vivo(document.getElementById("punto"), document.getElementById("estado-vivo"), document.getElementById("hace"));
     UI.franja();
     await sucursales();
