@@ -50,7 +50,7 @@ def profile_table(conn: sqlite3.Connection, tabla: str, sucursales: list[int] | 
         info: dict = {"nombre": nombre, "tipo": tipo, "pii": pii, "nulos": total - n_no_nulo,
                       "nulos_pct": round(100 * (total - n_no_nulo) / total, 1) if total else 0.0,
                       "unicos": distintos, "clasificacion": c.get("classification", "internal")}
-        if tipo in ("integer", "number"):
+        if tipo in ("integer", "number") and not pii and c.get("classification") != "restricted":
             fila = conn.execute(f'SELECT MIN("{nombre}"), MAX("{nombre}"), AVG("{nombre}") FROM "{tabla}" WHERE {where} AND "{nombre}" IS NOT NULL', params).fetchone()
             vals = [float(r[0]) for r in conn.execute(f'SELECT "{nombre}" FROM "{tabla}" WHERE {where} AND "{nombre}" IS NOT NULL', params) if r[0] is not None]
             vals.sort()
