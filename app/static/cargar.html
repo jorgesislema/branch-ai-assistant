@@ -5,33 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cargar datos - Branch AI Assistant</title>
 <link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/tokens.css">
 <link rel="stylesheet" href="/static/css/theme.css">
 </head>
 <body>
-<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
-<header>
-<nav><a href="/" data-i18n="app.inicio">Inicio</a> · <a href="/cargar" data-i18n="carga.titulo">Cargar datos</a> · <a href="/about" data-i18n="app.acerca">Acerca de</a></nav>
-<div id="vivo"><span id="punto" aria-hidden="true">●</span> <span id="estado-vivo" data-i18n="vivo.conectando">Conectando…</span> <span id="hace"></span></div>
-</header>
-<main>
-<h1 data-i18n="carga.titulo">Cargar datos</h1>
-<div id="zona" tabindex="0" role="button" aria-label="Arrastra el archivo">
+<div id="app" data-menu="cargar" data-titulo="carga.titulo" data-ruta="app.inicio,carga.titulo" data-filtros="0"><div data-pagina>
+<div class="c12" id="zona" tabindex="0" role="button" aria-label="zona">
 <p data-i18n="carga.arrastra">Arrastra el archivo aquí o haz clic para elegirlo</p>
 <input type="file" id="archivo" accept=".csv,.xlsx" hidden>
 </div>
-<label><input type="checkbox" id="es-prueba"> <span data-i18n="carga.es_prueba">Son datos de prueba</span></label>
-<div id="tarjeta" hidden>
+<div class="c12"><label><input type="checkbox" id="es-prueba"> <span data-i18n="carga.es_prueba">Son datos de prueba</span></label></div>
+<div class="c12" id="tarjeta" hidden>
 <p><strong data-i18n="carga.tabla">Tabla detectada</strong>: <span id="tabla"></span></p>
 <p id="resumen"></p>
-<table id="errores"><thead><tr><th>Fila</th><th>Columna</th><th>Valor</th><th>Mensaje</th></tr></thead><tbody></tbody></table>
+<table id="errores"><thead><tr><th data-i18n="carga.fila">Fila</th><th data-i18n="carga.columna">Columna</th><th data-i18n="carga.valor">Valor</th><th data-i18n="carga.mensaje">Mensaje</th></tr></thead><tbody></tbody></table>
 <p>
-<button id="confirmar" data-i18n="carga.confirmar">Confirmar carga</button>
+<button id="confirmar" class="primario" data-i18n="carga.confirmar">Confirmar carga</button>
 <button id="cancelar" data-i18n="carga.cancelar">Cancelar</button>
 <a id="plantilla" href="#" data-i18n="carga.plantilla">Descargar plantilla</a>
 </p>
 </div>
-</main>
+</div></div>
 <script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/formato.js" defer></script>
+<script src="/static/js/ui.js" defer></script>
+<script src="/static/js/shell.js" defer></script>
 <script src="/static/js/cargar.js" defer></script>
 <script src="/static/js/chat.js" defer></script>
 <script src="/static/js/campana.js" defer></script>
