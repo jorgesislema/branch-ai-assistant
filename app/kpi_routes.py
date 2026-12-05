@@ -43,10 +43,15 @@ def _parse_lista(valor: str | None) -> list[int] | None:
 
 @router.get("/api/kpis/definitions")
 def definiciones(user: dict = Depends(require_login)):
+    from app.kpis import reglas as _reglas
     catalogo = json.loads(CATALOGO_PATH.read_text(encoding="utf-8"))
     hechos = {c for d in DEFINICIONES for c in d["cat"]}
     for k in catalogo["kpis"]:
         k["implementado"] = k["id"] in hechos
+    conv = {"alto": "sube", "bajo": "baja", "info": "estable"}
+    known = _reglas()
+    for d in DEFINICIONES:
+        d["mejor_si"] = conv.get(known.get(d["id"], {}).get("mejor"), "estable")
     return {"definiciones": DEFINICIONES, "catalogo": catalogo}
 
 
