@@ -20,6 +20,10 @@ class Settings(BaseSettings):
     db_path: Path = ROOT / "data" / "branch.db"
     upload_dir: Path = ROOT / "data" / "uploads"
     report_dir: Path = ROOT / "data" / "reports"
+    powerbi_export_dir: Path = ROOT / "data" / "powerbi"
+    powerbi_salt: str = ""  # (secreto) sal para el id estable de clientes en Power BI. Vacio = la exportacion pide configurarla.
+    powerbi_auto: bool = False  # true = regenera la exportacion Power BI tras cada carga confirmada
+    backup_key: str = ""  # (secreto) clave para cifrar las copias de seguridad. Vacio = se pide en consola.
     max_upload_mb: int = 10
 
     # Sesiones y acceso
