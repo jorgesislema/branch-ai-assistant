@@ -12,6 +12,7 @@ from app.audit import registra
 from app.auditor import evaluar, muestra
 from app.auth_routes import get_db, require_csrf, require_login, require_role
 from app.config import settings
+from app.salida import filas_seguras, hallazgos_para
 
 router = APIRouter()
 ESTADOS = ("Abierto", "Plan de acción", "En curso", "Cerrado", "Verificado")
@@ -41,8 +42,9 @@ def sincronizar(conn, ref: str | None = None) -> list[dict]:
 
 
 @router.get("/api/auditoria/hallazgos")
-def hallazgos(ref: str | None = None, user: dict = Depends(require_login), conn=Depends(get_db)):
-    return {"hallazgos": sincronizar(conn, ref), "datos_al": _ref_datos(conn)}
+def hallazgos(ref: str | None = None, motivo: str = "", user: dict = Depends(require_login), conn=Depends(get_db)):
+    hs = hallazgos_para(conn, user, sincronizar(conn, ref), motivo or None)
+    return {"hallazgos": hs, "datos_al": _ref_datos(conn)}
 
 
 def _ref_datos(conn) -> str:
@@ -128,17 +130,20 @@ def sube_evidencia(hid: int, archivo: UploadFile = File(...), user: dict = Depen
 
 @router.get("/api/auditoria/muestra")
 def saca_muestra(tabla: str, n: int = Query(10, ge=1, le=200), semilla: int = 1, modo: str = "aleatoria",
-                 user: dict = Depends(require_login), conn=Depends(get_db)):
+                 motivo: str = "", user: dict = Depends(require_login), conn=Depends(get_db)):
+    if user["role"] not in ("admin", "auditor"):
+        raise HTTPException(403, "No tienes permiso")
     try:
         m = muestra(conn, tabla, n, semilla, modo if modo in ("aleatoria", "monto") else "aleatoria")
     except KeyError:
         raise HTTPException(404, "Tabla desconocida")
+    m["filas"] = filas_seguras(conn, user, tabla, m["filas"], motivo or None)
     return m
 
 
 @router.get("/api/auditoria/exportar")
 def exporta(user: dict = Depends(require_login), conn=Depends(get_db)):
-    hs = sincronizar(conn)
+    hs = hallazgos_para(conn, user, sincronizar(conn))
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(["clave", "regla", "manual", "gravedad", "estado", "responsable", "resumen", "n"])
