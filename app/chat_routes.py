@@ -194,6 +194,8 @@ def chatea(datos: Pregunta, user: dict = Depends(require_csrf), conn=Depends(get
     try:
         from app.config import settings as _s
         cols, filas = ejecuta_ro(_s.db_path, final, params)
+        from app.salida import filas_seguras as _fs
+        filas = _fs(conn, user, tabla, filas)
     except Exception:
         return {"ruta": "basedatos", "texto": NO_PERMITIDA[idioma], "sql": None, "fuente": None, "version": version}
     nums = []
