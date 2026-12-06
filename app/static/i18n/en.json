@@ -334,5 +334,26 @@
   "fuente": "Source",
   "ver": "View query",
   "error": "Error"
+ },
+ "sesion": {
+  "titulo": "Sign in",
+  "usuario": "Username",
+  "clave": "Password",
+  "ver": "Show",
+  "ocultar": "Hide",
+  "entrar": "Sign in",
+  "nueva_clave": "Choose a new password to continue",
+  "actual": "Current password",
+  "nueva": "New password",
+  "continuar": "Continue",
+  "totp_titulo": "Set up two-factor",
+  "totp_explica": "Enter this key in your authenticator app (or open the link) and then type the 6-digit code.",
+  "totp_codigo": "6-digit code",
+  "activar": "Enable",
+  "recovery_titulo": "Recovery codes",
+  "recovery_explica": "Save them somewhere safe: each works only once.",
+  "descargar": "Download",
+  "abrir": "Open the app",
+  "expiro": "Your session expired, sign in again"
  }
 }
