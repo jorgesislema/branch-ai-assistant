@@ -5,26 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gobierno - Branch AI Assistant</title>
 <link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/tokens.css">
 <link rel="stylesheet" href="/static/css/theme.css">
 </head>
 <body>
-<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
-<header><nav><a href="/">Inicio</a> · <a href="/cargar">Cargar datos</a> · <a href="/calidad">Calidad</a> · <a href="/gobierno">Gobierno</a></nav></header>
-<main>
-<h1>Gobierno de datos</h1>
-<p><input id="busca" type="search" placeholder="Buscar columna…"></p>
-<div>
-<button data-p="catalogo">Catálogo</button>
-<button data-p="linaje">Linaje</button>
-<button data-p="accesos">Accesos</button>
-<button data-p="retencion">Retención</button>
+<div id="app" data-menu="gobierno" data-titulo="gobierno.titulo" data-ruta="app.inicio,gobierno.titulo" data-filtros="0"><div data-pagina>
+<div class="c12"><p><input id="busca" type="search" data-i18n-ph="ui.buscar" placeholder="Buscar columna…"></p></div>
+<div class="c12">
+<button data-p="catalogo" data-i18n="gobierno.catalogo">Catálogo</button>
+<button data-p="linaje" data-i18n="gobierno.linaje">Linaje</button>
+<button data-p="accesos" data-i18n="gobierno.accesos">Accesos</button>
+<button data-p="retencion" data-i18n="gobierno.retencion">Retención</button>
 </div>
-<section id="catalogo"></section>
-<section id="linaje" hidden><p><select id="tabla"></select> <button id="ver-linaje">Ver</button></p><div id="linaje-cuerpo"></div></section>
-<section id="accesos" hidden><div id="accesos-cuerpo"></div></section>
-<section id="retencion" hidden><div id="retencion-cuerpo"></div></section>
-</main>
+<section class="c12" id="catalogo"></section>
+<section class="c12" id="linaje" hidden><p><select id="tabla"></select> <button id="ver-linaje" data-i18n="gobierno.ver">Ver</button></p><div id="linaje-cuerpo"></div></section>
+<section class="c12" id="accesos" hidden><div id="accesos-cuerpo"></div></section>
+<section class="c12" id="retencion" hidden><div id="retencion-cuerpo"></div></section>
+</div></div>
 <script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/formato.js" defer></script>
+<script src="/static/js/ui.js" defer></script>
+<script src="/static/js/shell.js" defer></script>
 <script src="/static/js/gobierno.js" defer></script>
 <script src="/static/js/chat.js" defer></script>
 <script src="/static/js/campana.js" defer></script>
