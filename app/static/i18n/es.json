@@ -334,5 +334,26 @@
   "fuente": "Fuente",
   "ver": "Ver consulta",
   "error": "Error"
+ },
+ "sesion": {
+  "titulo": "Iniciar sesión",
+  "usuario": "Usuario",
+  "clave": "Clave",
+  "ver": "Mostrar",
+  "ocultar": "Ocultar",
+  "entrar": "Entrar",
+  "nueva_clave": "Elige una clave nueva para seguir",
+  "actual": "Clave actual",
+  "nueva": "Clave nueva",
+  "continuar": "Continuar",
+  "totp_titulo": "Activa el segundo factor",
+  "totp_explica": "Escribe esta clave en tu app de autenticación (o abre el enlace) y luego escribe el código de 6 dígitos.",
+  "totp_codigo": "Código de 6 dígitos",
+  "activar": "Activar",
+  "recovery_titulo": "Códigos de recuperación",
+  "recovery_explica": "Guárdalos en un lugar seguro: cada uno sirve una sola vez.",
+  "descargar": "Descargar",
+  "abrir": "Abrir el programa",
+  "expiro": "Tu sesión expiró, entra de nuevo"
  }
 }
