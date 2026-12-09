@@ -16,8 +16,11 @@
     };
   }
   function finMes(mm) {
+    if (!/^\d{4}-\d{2}$/.test(mm || "")) return "";
     const [y, m] = mm.split("-").map(Number);
-    return new Date(y, m, 0).toISOString().slice(0, 10);
+    try {
+      return new Date(y, m, 0).toISOString().slice(0, 10);
+    } catch (e) { return ""; }
   }
   function qs(o) {
     return Object.entries(o).map(([k, v]) => encodeURIComponent(k) + "=" + encodeURIComponent(Array.isArray(v) ? v.join(",") : v)).join("&");
@@ -34,9 +37,14 @@
   function pieDatos() { return (document.getElementById("f-comp").checked); }
 
   async function carga() {
+    const _fd = document.getElementById("f-desde"), _fh = document.getElementById("f-hasta");
+    if (!_fd || !_fd.value || !_fh || !_fh.value) return;
     const f = filtros();
     const sel0 = document.getElementById("f-suc");
-    if (sel0.options.length) sel0.options[0].textContent = window.__t("ui.todas");
+    if (sel0.options.length) {
+      const t0 = [...sel0.options].find((o) => o.value === "");
+      if (t0) t0.textContent = window.__t("ui.todas");
+    }
     const r = await pide(SEIS.concat(GASTOS));
     const ks = r.kpis;
     window.__resumenStamp++;
@@ -45,16 +53,14 @@
       const k = ks[id];
       const d = (defs[id] || {});
       const el = document.getElementById("kpi-" + id);
-      UI.tarjetaKPI(el, { titulo: nom(id), valor: k.value, unidad: k.unit, delta: pieDatos() ? k.delta_pct : null, estado: k.status, serie: k.trend });
+      UI.tarjetaKPI(el, { titulo: nom(id), valor: k.value, unidad: k.unit, delta: pieDatos() ? k.delta_pct : null, mejorSi: (defs[id] || {}).mejor_si, estado: k.status, serie: k.trend, avisos: (k.alertas || []).map((a) => a[document.documentElement.lang === "en" ? "en" : "es"]), pie: window.__t("resumen.datos_al") + " " + (r.datos_al || "") });
       el.dataset.kpi = id;
       el.dataset.valor = k.value === null ? "" : String(k.value);
-      const da = document.createElement("div");
-      da.className = "datos-al";
-      da.textContent = window.__t("resumen.datos_al") + " " + (r.datos_al || "");
-      el.appendChild(da);
       sello[id] = k.value;
     });
     ultimos = sello;
+    window.__kpisVisibles = sello;
+    UI.contexto("resumen");
     document.getElementById("sin-datos").hidden = !SEIS.every((id) => ks[id].value === null);
     barras(ks, r.datos_al);
     mapa(f);
@@ -71,18 +77,20 @@
   }
   function barras(ks, dal) {
     const el = document.getElementById("p-inge");
-    const cuerpo = UI.panel(el, "Ingresos vs gastos");
+    const cuerpo = UI.panel(el, window.__t("resumen.ing_vs_gas"));
     const g = document.createElement("div");
     g.className = "grafico";
     cuerpo.appendChild(g);
     const t = ks.ingresos_subtotal.trend;
     UI.grafico(g, {
-      xAxis: { type: "category", data: t.map((p) => p.mes) },
+      xAxis: { type: "category", data: t.map((p) => p.mes), axisLabel: { formatter: (v) => window.Formato ? window.Formato.mesCorto(v) : v } },
       yAxis: {},
+      tooltip: { valueFormatter: (v) => window.Formato ? window.Formato.moneda(v) : v },
       series: [
-        { type: "bar", name: "Ing", data: t.map((p) => p.valor) },
-        { type: "bar", name: "Gas", data: ks.gastos_totales.trend.map((p) => p.valor) },
-        { type: "line", name: "Util", data: ks.utilidad_operativa.trend.map((p) => p.valor) },
+        { type: "bar", name: window.__t("resumen.ing"), data: t.map((p) => p.valor) },
+        { type: "bar", name: window.__t("resumen.gas"), data: ks.gastos_totales.trend.map((p) => p.valor) },
+        // Los meses sin dato quedan como null y se ven como hueco, nunca como 0.
+        { type: "line", name: window.__t("resumen.util"), data: ks.utilidad_operativa.trend.map((p) => p.valor), connectNulls: false },
       ],
     });
     el.appendChild(da(dal));
@@ -95,7 +103,7 @@
   }
   async function mapa(f) {
     const el = document.getElementById("p-mapa");
-    const cuerpo = UI.panel(el, "Margen por sucursal y mes");
+    const cuerpo = UI.panel(el, window.__t("resumen.margen_suc_mes"));
     const sels = f.suc.length ? f.suc : [1, 2, 3, 4, 5];
     const filas = [];
     const meses = [];
@@ -132,8 +140,8 @@
   }
   async function ranking(f) {
     const el = document.getElementById("p-rank");
-    const cuerpo = UI.panel(el, "Ranking");
-    const p = { ids: "ingresos_subtotal,margen_operativo_pct", desde: f.desde, hasta: f.hasta, por: "sucursal" };
+    const cuerpo = UI.panel(el, window.__t("resumen.ranking"));
+    const p = { ids: "ingresos_subtotal", desde: f.desde, hasta: f.hasta, por: "sucursal" };
     if (f.suc.length) p.sucursales = f.suc.join(",");
     const r = await (await fetch("/api/kpis?" + qs(p))).json();
     const por = {};
@@ -151,7 +159,7 @@
   }
   function dona(ks, dal) {
     const el = document.getElementById("p-gastos");
-    const cuerpo = UI.panel(el, "Gastos por tipo");
+    const cuerpo = UI.panel(el, window.__t("resumen.gastos_tipo"));
     const g = document.createElement("div");
     g.className = "grafico";
     cuerpo.appendChild(g);
@@ -201,7 +209,6 @@
     } catch (e) { /* sin sesion */ }
   }
   document.addEventListener("DOMContentLoaded", async () => {
-    document.getElementById("menu").addEventListener("click", () => document.getElementById("lateral").classList.toggle("cerrada"));
     UI.vivo(document.getElementById("punto"), document.getElementById("estado-vivo"), document.getElementById("hace"));
     UI.franja();
     UI.paleta([{ t: "Resumen", url: "/resumen" }, { t: "Cargar", url: "/cargar" }, { t: "Calidad", url: "/calidad" }, { t: "Gobierno", url: "/gobierno" }]);
@@ -217,16 +224,23 @@
     document.addEventListener("idioma", carga);
     await defsCarga();
     const sel = document.getElementById("f-suc");
-    const todas = document.createElement("option");
-    todas.value = "";
-    todas.textContent = window.__t("ui.todas");
-    sel.appendChild(todas);
-    [1, 2, 3, 4, 5].forEach((s) => {
-      const o = document.createElement("option");
-      o.value = String(s);
-      o.textContent = "S" + s;
-      sel.appendChild(o);
-    });
+    if (!sel.options.length) {
+      const todas = document.createElement("option");
+      todas.value = "";
+      todas.textContent = window.__t("ui.todas");
+      sel.appendChild(todas);
+      [1, 2, 3, 4, 5].forEach((s) => {
+        const o = document.createElement("option");
+        o.value = String(s);
+        o.textContent = "S" + s;
+        sel.appendChild(o);
+      });
+    } else {
+      const t0 = [...sel.options].find((o) => o.value === "");
+      if (t0) t0.textContent = window.__t("ui.todas");
+    }
+    try { await window.__estadoListo; } catch (e) { /* sin estado */ }
+    if (window.__estado) window.__estado.reaplica();
     carga();
   });
 })();
