@@ -1,0 +1,39 @@
+{
+  "plantillas": [
+    {
+      "id": "facturas_por_sucursal",
+      "ejemplo": "¿Cuántas facturas hay en la sucursal 1?",
+      "patron": "cu[aá]ntas facturas hay en la sucursal (\\d+)",
+      "sql": "SELECT COUNT(*) AS total FROM facturacion_clientes WHERE id_sucursal = {n}",
+      "texto": "Hay {total} facturas en la sucursal {n}."
+    },
+    {
+      "id": "facturas_vencidas",
+      "ejemplo": "¿Cuántas facturas están vencidas?",
+      "patron": "cu[aá]ntas facturas.*vencidas",
+      "sql": "SELECT COUNT(*) AS total FROM facturacion_clientes WHERE estado = 'Vencida'",
+      "texto": "Hay {total} facturas vencidas."
+    },
+    {
+      "id": "total_facturado_2025",
+      "ejemplo": "¿Cuál es el total facturado en 2025?",
+      "patron": "total facturado en (20\\d\\d)",
+      "sql": "SELECT ROUND(SUM(total), 2) AS total FROM facturacion_clientes WHERE fecha_emision BETWEEN '{anio}-01-01' AND '{anio}-12-31'",
+      "texto": "El total facturado en {anio} es ${total}."
+    },
+    {
+      "id": "empleados_activos",
+      "ejemplo": "¿Cuántos empleados activos hay?",
+      "patron": "cu[aá]ntos empleados( activos)?",
+      "sql": "SELECT COUNT(*) AS total FROM empleados WHERE estado = 'Activo'",
+      "texto": "Hay {total} empleados activos."
+    },
+    {
+      "id": "reclamos_por_sucursal",
+      "ejemplo": "¿Cuántos reclamos hay en la sucursal 1?",
+      "patron": "cu[aá]ntos reclamos hay en la sucursal (\\d+)",
+      "sql": "SELECT COUNT(*) AS total FROM quejas_reclamos WHERE id_sucursal = {n}",
+      "texto": "Hay {total} reclamos en la sucursal {n}."
+    }
+  ]
+}
