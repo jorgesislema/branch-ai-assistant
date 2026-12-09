@@ -23,7 +23,7 @@
  "tolerancia_tardanza_min": 5,
  "_fuente_limites": "Manual de Recursos Humanos de la empresa (data/raw/documentos)",
  "feriados_nacionales": {
-  "_nota": "Dias no laborables para contar dias habiles. Verificar con el calendario oficial antes de un informe para un cliente.",
+  "_nota": "Dias no laborables para contar dias habiles. Fuente: calendario de feriados nacionales del Viceministerio de Turismo (publicado 2025, vigente hasta 2030). 2026 y 2027 verificados el 2026-12-04 contra ese calendario (2027: 11 dias de descanso: 01-01, Carnaval 02-08/09, Viernes Santo 03-26, Trabajo trasladado al 04-30, Pichincha 05-24, 08-10, Guayaquil trasladado al 10-08, descanso 11-01/02 por Difuntos y Cuenca, Navidad 12-25 sin traslado). 2022 a 2025 tomados del calendario estandar sin verificacion independiente. El Gobierno puede agregar dias por decreto: verificar con el calendario oficial antes de un informe para un cliente.",
   "dias": [
    "2022-01-01",
    "2022-02-28",
@@ -80,7 +80,25 @@
    "2026-11-02",
    "2026-11-03",
    "2026-12-25",
-   "2027-01-01"
-  ]
+   "2027-01-01",
+   "2027-02-08",
+   "2027-02-09",
+   "2027-03-26",
+   "2027-04-30",
+   "2027-05-24",
+   "2027-08-10",
+   "2027-10-08",
+   "2027-11-01",
+   "2027-11-02",
+   "2027-12-25"
+  ],
+  "_verificado": {
+   "2026": true,
+   "2027": true,
+   "2022": false,
+   "2023": false,
+   "2024": false,
+   "2025": false
+  }
  }
 }
