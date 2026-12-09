@@ -5,7 +5,7 @@
   async function lista() {
     const r = await (await fetch("/api/informes")).json().catch(() => ({ informes: [] }));
     const el = document.getElementById("lista");
-    const cuerpo = UI.panel(el, "Informes");
+    const cuerpo = UI.panel(el, window.__t("informes.titulo"));
     cuerpo.innerHTML = (r.informes || []).map((x) =>
       `<div><button data-id="${x.id}">${x.title} (${x.status})</button></div>`).join("") ||
       `<p class="vacio">${window.__t("ui.sin_datos")}</p>`;
@@ -42,8 +42,12 @@
       const r = await fetch(`/api/informes/${actual.id}/aprobar`, { method: "POST", headers: { "X-CSRF-Token": csrf } });
       if (r.ok) { lista(); ver(actual.id); } else UI.toast("No tienes permiso");
     });
-    document.getElementById("b-enviar").addEventListener("click", async () => {
-      if (!actual) return;
+    document.getElementById("b-powerbi").addEventListener("click", async () => {
+      const r = await fetch("/api/export/powerbi", { method: "POST", headers: { "Content-Type": "application/json", "X-CSRF-Token": csrf }, body: JSON.stringify({ formato: "csv" }) });
+      const j = await r.json().catch(() => ({}));
+      UI.toast(r.ok ? window.__t("informes.powerbi_ok") : (j.detail || "Error"));
+    });
+    document.getElementById("b-enviar").addEventListener("click", async () => {      if (!actual) return;
       const dest = prompt("Destinatarios separados por coma:");
       if (!dest) return;
       const lista = dest.split(",").map((x) => x.trim()).filter(Boolean);
@@ -67,5 +71,6 @@
       });
     });
     lista();
+    UI.contexto("informes");
   });
 })();
