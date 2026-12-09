@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=ROOT / ".env", env_file_encoding="utf-8", extra="ignore")
+    model_config = SettingsConfigDict(env_file=ROOT / ".env", env_file_encoding="utf-8", extra="ignore", env_ignore_empty=True)
 
     # Red: por defecto solo esta maquina. Para abrir a la red hay que cambiarlo a proposito.
     app_host: str = "127.0.0.1"
@@ -43,6 +43,10 @@ class Settings(BaseSettings):
     ai_api_key: str = ""
     ai_model: str = ""
     ai_timeout_s: int = 60
+    # Los modelos que razonan gastan tokens antes de responder: 800 se queda corto y deja content vacio.
+    ai_max_tokens: int = 3000
+    # Tope de llamadas a la IA por usuario y hora (las plantillas y la cache no cuentan).
+    ai_max_calls_per_hour: int = 120
 
     # Correo (SMTP). Los informes se envian solo tras aprobacion humana.
     smtp_host: str = ""
