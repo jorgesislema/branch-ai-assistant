@@ -25,9 +25,12 @@ AI_REGISTER_PATH = Path(__file__).resolve().parent.parent / "docs" / "ai_registe
 
 MAX_INPUT_CHARS = 12000
 MAX_OUTPUT_CHARS = 2000
-MAX_CALLS_PER_HOUR = 30
+# Compatibilidad: antes eran constantes; ahora leen settings con el mismo valor por defecto.
+MAX_CALLS_PER_HOUR = 120
 
 MSG_APAGADA = "La IA está desactivada"
+MSG_NO_TERMINO = {"es": "La IA no terminó de responder. Intenta con una pregunta más corta",
+                  "en": "The AI did not finish. Try a shorter question"}
 
 SYSTEM = (
     "Eres un redactor del programa Branch AI Assistant. Solo escribes texto claro.\n"
@@ -98,9 +101,13 @@ def modelos_registrados(ruta: Path | None = None) -> list[str]:
 
 
 def _limite_hora(conn, usuario: str) -> bool:
+    try:
+        tope = int(settings.ai_max_calls_per_hour)
+    except (ValueError, TypeError):
+        tope = MAX_CALLS_PER_HOUR
     hace_1h = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
     n = conn.execute("SELECT COUNT(*) FROM ai_usage_log WHERE username=? AND ts>? AND status IN ('ok','error')", (usuario, hace_1h)).fetchone()[0]
-    return n >= MAX_CALLS_PER_HOUR
+    return n >= tope
 
 
 def _asegura_version(conn) -> None:
@@ -108,13 +115,48 @@ def _asegura_version(conn) -> None:
         cols = {r[1] for r in conn.execute("PRAGMA table_info(ai_usage_log)").fetchall()}
         if "prompt_version" not in cols:
             conn.execute("ALTER TABLE ai_usage_log ADD COLUMN prompt_version TEXT NOT NULL DEFAULT 'v1'")
-            conn.commit()
+        cols = {r[1] for r in conn.execute("PRAGMA table_info(ai_usage_log)").fetchall()}
+        if "reasoning_tokens" not in cols:
+            conn.execute("ALTER TABLE ai_usage_log ADD COLUMN reasoning_tokens INTEGER NOT NULL DEFAULT 0")
+        conn.commit()
     except Exception:
         pass
 
 
+def _extrae_respuesta(payload: dict) -> tuple[str, str, int]:
+    """Saca (content, finish_reason, reasoning_tokens) sin tocar nunca el borrador reasoning."""
+    try:
+        ch = (payload.get("choices") or [{}])[0]
+    except (AttributeError, TypeError):
+        return "", "", 0
+    msg = ch.get("message") or {}
+    # Solo content es respuesta; el campo reasoning (o reasoning_content) es borrador interno.
+    contenido = msg.get("content") or ""
+    if not isinstance(contenido, str):
+        contenido = ""
+    motivo = str(ch.get("finish_reason") or "")
+    uso = payload.get("usage") or {}
+    rt = 0
+    try:
+        rt = int(uso.get("reasoning_tokens") or 0)
+        if not rt:
+            det = uso.get("completion_tokens_details") or {}
+            rt = int(det.get("reasoning_tokens") or 0)
+    except (ValueError, TypeError):
+        rt = 0
+    return contenido, motivo, rt
+
+
+def _post_chat(mensajes: list, max_tokens: int, temperature: float):
+    cli = _cliente()
+    return cli.post(settings.ai_base_url.rstrip("/") + "/chat/completions",
+                    json={"model": settings.ai_model, "messages": mensajes,
+                          "max_tokens": max_tokens, "temperature": temperature},
+                    headers={"Authorization": f"Bearer {settings.ai_api_key}"})
+
+
 def ask(conn, user: str, purpose: str, pregunta: str, datos: str = "", cifras: list | None = None,
-        sistema: str | None = None, version: str = "v1") -> dict:
+        sistema: str | None = None, version: str = "v1", temperature: float | None = None) -> dict:
     """Pregunta a la IA por la puerta unica. Nunca ejecuta acciones, solo devuelve texto verificado."""
     cifras = cifras or []
     if not settings.ai_enabled:
@@ -125,8 +167,9 @@ def ask(conn, user: str, purpose: str, pregunta: str, datos: str = "", cifras: l
         raise ValueError(f"Entrada muy larga (máximo {MAX_INPUT_CHARS} caracteres)")
     if _limite_hora(conn, user):
         try:
-            conn.execute("INSERT INTO ai_usage_log (ts, username, purpose, model, prompt_sha256, input_chars, output_chars, masked_items, status, prompt_version) VALUES (?,?,?,?,?,?,?,?,?,?)",
-                         (datetime.now(timezone.utc).isoformat(), user, purpose, settings.ai_model, "", 0, 0, 0, "limite", version))
+            _asegura_version(conn)
+            conn.execute("INSERT INTO ai_usage_log (ts, username, purpose, model, prompt_sha256, input_chars, output_chars, masked_items, status, prompt_version, reasoning_tokens) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                         (datetime.now(timezone.utc).isoformat(), user, purpose, settings.ai_model, "", 0, 0, 0, "limite", version, 0))
             conn.commit()
         except Exception:
             pass
@@ -138,25 +181,50 @@ def ask(conn, user: str, purpose: str, pregunta: str, datos: str = "", cifras: l
     texto_peticion = json.dumps(mensajes, ensure_ascii=False)
     digesto = hashlib.sha256(texto_peticion.encode("utf-8")).hexdigest()
     _asegura_version(conn)
+    # Las llamadas de SQL usan temperature 0 para que el SQL salga determinista.
+    if temperature is None:
+        temperature = 0 if purpose == "chat-sql" else 0.7
     try:
-        cli = _cliente()
-        # La clave viaja solo en la cabecera HTTPS; nunca se guarda ni se registra.
-        r = cli.post(settings.ai_base_url.rstrip("/") + "/chat/completions",
-                     json={"model": settings.ai_model, "messages": mensajes, "max_tokens": 800},
-                     headers={"Authorization": f"Bearer {settings.ai_api_key}"})
+        max_t = int(getattr(settings, "ai_max_tokens", 3000) or 3000)
+    except (ValueError, TypeError):
+        max_t = 3000
+    # La clave viaja solo en la cabecera HTTPS; nunca se guarda ni se registra.
+    try:
+        r = _post_chat(mensajes, max_t, temperature)
+        carga = r.json()
     except Exception:
-        conn.execute("INSERT INTO ai_usage_log (ts, username, purpose, model, prompt_sha256, input_chars, output_chars, masked_items, status, prompt_version) VALUES (?,?,?,?,?,?,?,?,?,?)",
-                     (datetime.now(timezone.utc).isoformat(), user, purpose, settings.ai_model, digesto, len(texto_peticion), 0, n1 + n2, "error", version))
+        conn.execute("INSERT INTO ai_usage_log (ts, username, purpose, model, prompt_sha256, input_chars, output_chars, masked_items, status, prompt_version, reasoning_tokens) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                     (datetime.now(timezone.utc).isoformat(), user, purpose, settings.ai_model, digesto, len(texto_peticion), 0, n1 + n2, "error", version, 0))
         conn.commit()
         raise ValueError("La IA no respondió")
-    try:
-        salida = r.json()["choices"][0]["message"]["content"] or ""
-    except (ValueError, KeyError, IndexError, TypeError):
-        salida = ""
+    contenido, motivo, rt = _extrae_respuesta(carga)
+    # Si el modelo gasto los tokens en razonar (finish length y content vacio), reintenta 1 vez al doble (tope 6000).
+    if not contenido.strip() and motivo == "length":
+        try:
+            r2 = _post_chat(mensajes, min(max_t * 2, 6000), temperature)
+            c2 = _extrae_respuesta(r2.json())
+            contenido, motivo, rt = c2
+        except Exception:
+            pass
+    if not contenido.strip() and motivo == "length":
+        conn.execute("INSERT INTO ai_usage_log (ts, username, purpose, model, prompt_sha256, input_chars, output_chars, masked_items, status, prompt_version, reasoning_tokens) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                     (datetime.now(timezone.utc).isoformat(), user, purpose, settings.ai_model, digesto, len(texto_peticion), 0, n1 + n2, "error", version, rt))
+        conn.commit()
+        raise ValueError(MSG_NO_TERMINO["es"])
+    salida = contenido or ""
     salida = salida[:MAX_OUTPUT_CHARS]
     salida, n3 = enmascara(salida)
     permitidos = {str(round(float(x), 2)) for x in cifras}
     permitidos |= {str(int(float(x))) for x in cifras if float(x).is_integer()}
+    # Los numeros que ya venian en la pregunta o en los datos entregados no
+    # son invento de la IA: no se marcan como no verificados.
+    for m in set(re.findall(r"\d+(?:\.\d+)?", f"{preg} {cuerpo}")):
+        try:
+            permitidos.add(str(round(float(m), 2)))
+            if float(m).is_integer():
+                permitidos.add(str(int(float(m))))
+        except ValueError:
+            pass
     raras = []
     for m in set(re.findall(r"\d+(?:\.\d+)?", salida)):
         try:
@@ -165,7 +233,7 @@ def ask(conn, user: str, purpose: str, pregunta: str, datos: str = "", cifras: l
         except ValueError:
             pass
     texto = salida + ("\n\n[cifra no verificada: " + ", ".join(sorted(raras)[:10]) + "]" if raras else "")
-    conn.execute("INSERT INTO ai_usage_log (ts, username, purpose, model, prompt_sha256, input_chars, output_chars, masked_items, status, prompt_version) VALUES (?,?,?,?,?,?,?,?,?,?)",
-                 (datetime.now(timezone.utc).isoformat(), user, purpose, settings.ai_model, digesto, len(texto_peticion), len(texto), n1 + n2 + n3, "ok", version))
+    conn.execute("INSERT INTO ai_usage_log (ts, username, purpose, model, prompt_sha256, input_chars, output_chars, masked_items, status, prompt_version, reasoning_tokens) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                 (datetime.now(timezone.utc).isoformat(), user, purpose, settings.ai_model, digesto, len(texto_peticion), len(texto), n1 + n2 + n3, "ok", version, rt))
     conn.commit()
     return {"texto": texto, "modelo": settings.ai_model, "masked_items": n1 + n2 + n3, "cifras_no_verificadas": sorted(raras)[:10]}
