@@ -49,4 +49,5 @@
     });
   }
   document.addEventListener("DOMContentLoaded", carga);
+  document.addEventListener("DOMContentLoaded", () => UI.contexto("calidad"));
 })();
