@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar - Branch AI Assistant</title>
+<link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/tokens.css">
+<link rel="stylesheet" href="/static/css/theme.css">
+</head>
+<body>
+<main class="acceso">
+<div class="panel acceso-tarjeta">
+<div class="acceso-logo"><span data-icono="logo"></span><span data-i18n="app.titulo">Branch AI Assistant</span></div>
+<h1 data-i18n="sesion.titulo">Iniciar sesión</h1>
+<p id="acceso-error" class="alerta roja" hidden></p>
+<form id="f-login">
+<label><span data-i18n="sesion.usuario">Usuario</span> <input id="l-usuario" name="username" type="text" autocomplete="username" required></label>
+<label><span data-i18n="sesion.clave">Clave</span> <input id="l-clave" name="password" type="password" autocomplete="current-password" required>
+<button type="button" id="l-ver" data-i18n="sesion.ver">Mostrar</button></label>
+<label><span data-i18n="sesion.totp_codigo">Código de 6 dígitos</span> <input id="l-totp" name="totp" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="······"></label>
+<p><button type="submit" class="primario" data-i18n="sesion.entrar">Entrar</button></p>
+</form>
+<form id="f-clave" hidden>
+<p data-i18n="sesion.nueva_clave">Elige una clave nueva para seguir</p>
+<label><span data-i18n="sesion.actual">Clave actual</span> <input id="c-actual" type="password" autocomplete="current-password" required></label>
+<label><span data-i18n="sesion.nueva">Clave nueva</span> <input id="c-nueva" type="password" autocomplete="new-password" required></label>
+<p><button type="submit" class="primario" data-i18n="sesion.continuar">Continuar</button></p>
+</form>
+<div id="f-totp" hidden>
+<h2 data-i18n="sesion.totp_titulo">Activa el segundo factor</h2>
+<p data-i18n="sesion.totp_explica">Escribe esta clave en tu app de autenticación y luego escribe el código.</p>
+<p><code id="t-secreto"></code></p>
+<p><a id="t-enlace" href="#">otpauth</a></p>
+<label><span data-i18n="sesion.totp_codigo">Código de 6 dígitos</span> <input id="t-codigo" type="text" inputmode="numeric"></label>
+<p><button id="t-ok" class="primario" data-i18n="sesion.activar">Activar</button></p>
+</div>
+<div id="f-recupero" hidden>
+<h2 data-i18n="sesion.recovery_titulo">Códigos de recuperación</h2>
+<p data-i18n="sesion.recovery_explica">Guárdalos: cada uno sirve una sola vez.</p>
+<pre id="r-lista"></pre>
+<p><button id="r-descarga" data-i18n="sesion.descargar">Descargar</button>
+<button id="r-abrir" class="primario" data-i18n="sesion.abrir">Abrir el programa</button></p>
+</div>
+<div class="acceso-opciones"><span class="idioma"><button id="idioma-es">ES</button><button id="idioma-en">EN</button></span>
+<button id="tema" class="btn-icono" aria-label="tema"></button>
+<a href="/about" data-i18n="app.acerca">Acerca de</a></div>
+</div>
+</main>
+<script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/ui.js" defer></script>
+<script src="/static/js/login.js" defer></script>
+</body>
+</html>
