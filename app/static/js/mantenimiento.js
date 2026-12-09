@@ -5,7 +5,7 @@
     const s = document.getElementById("f-suc").value;
     return { suc: s ? [Number(s)] : [], desde: document.getElementById("f-desde").value + "-01", hasta: finMes(document.getElementById("f-hasta").value) };
   }
-  function finMes(mm) { const [y, m] = mm.split("-").map(Number); return new Date(y, m, 0).toISOString().slice(0, 10); }
+  function finMes(mm) { if (!/^\d{4}-\d{2}$/.test(mm || "")) return ""; const [y, m] = mm.split("-").map(Number); try { return new Date(y, m, 0).toISOString().slice(0, 10); } catch (e) { return ""; } }
   function qs(o) { return Object.entries(o).map(([k, v]) => encodeURIComponent(k) + "=" + encodeURIComponent(Array.isArray(v) ? v.join(",") : v)).join("&"); }
   function corto(id) { const c = (window.I18N_DICT && window.I18N_DICT.resumen && window.I18N_DICT.resumen.corto) || {}; return c[id] || id; }
   async function pide(ids, extra) {
@@ -20,17 +20,21 @@
   function da(dal) { const d = document.createElement("div"); d.className = "datos-al"; d.textContent = window.__t("resumen.datos_al") + " " + (dal || ""); return d; }
   function tarjeta(id, k, dal) {
     const el = document.getElementById("kpi-" + id);
-    UI.tarjetaKPI(el, { titulo: corto(id), valor: k.value, unidad: k.unit, delta: k.delta_pct, estado: k.status, serie: k.trend });
+    UI.tarjetaKPI(el, { titulo: corto(id), valor: k.value, unidad: k.unit, delta: k.delta_pct, mejorSi: (window.__MEJORSI || {})[id], estado: k.status, serie: k.trend, avisos: (k.alertas || []).map((a) => a[document.documentElement.lang === "en" ? "en" : "es"]), pie: window.__t("resumen.datos_al") + " " + (dal || "") });
     el.dataset.kpi = id;
     el.dataset.valor = k.value === null || k.value === undefined ? "" : String(k.value);
-    el.appendChild(da(dal));
   }
   async function carga() {
+    const _fd = document.getElementById("f-desde"), _fh = document.getElementById("f-hasta");
+    if (!_fd || !_fd.value || !_fh || !_fh.value) return;
     const f = filtros();
     const r = await pide(["eventos_mantenimiento", "horas_parado", "mttr_horas", "mtbf_horas", "costo_mant_por_hora", "valor_libros", "equipos_fuera_vida_pct"]);
     const ks = r.kpis;
     window.__mantStamp++;
     ["eventos_mantenimiento", "horas_parado", "mttr_horas"].forEach((id) => tarjeta(id, ks[id], r.datos_al));
+    window.__kpisVisibles = {};
+    ["eventos_mantenimiento", "horas_parado", "mttr_horas", "mtbf_horas", "costo_mant_por_hora", "valor_libros", "equipos_fuera_vida_pct"].forEach((id) => { if (ks[id]) window.__kpisVisibles[id] = ks[id].value; });
+    UI.contexto("mantenimiento");
     document.getElementById("sin-datos").hidden = !["eventos_mantenimiento", "horas_parado"].every((id) => ks[id].value === null);
     evMes(f, r.datos_al);
     calendario(r.datos_al);
@@ -41,7 +45,7 @@
   }
   async function evMes(f, dal) {
     const el = document.getElementById("p-evmes");
-    const cuerpo = UI.panel(el, "Eventos por mes y gravedad");
+    const cuerpo = UI.panel(el, window.__t("mantenimiento.ev_mes"));
     const p = { ids: "eventos_mantenimiento", desde: f.desde, hasta: f.hasta, por: "gravedad" };
     if (f.suc.length) p.sucursales = f.suc.join(",");
     const r = await (await fetch("/api/kpis?" + qs(p))).json();
@@ -65,17 +69,17 @@
   }
   async function calendario(dal) {
     const el = document.getElementById("p-cal");
-    const cuerpo = UI.panel(el, "Próximos mantenimientos");
+    const cuerpo = UI.panel(el, window.__t("mantenimiento.proximos"));
     const r = await (await fetch("/api/mantenimiento/proximos?dias=90")).json();
     const t = document.createElement("div");
     cuerpo.appendChild(t);
     if (!r.proximos.length) t.innerHTML = `<p class="vacio">${window.__t("ui.sin_datos")}</p>`;
-    else UI.tabla(t, ["fecha", "tipo", "sucursal", "en_dias", "banda"], r.proximos.slice(0, 50));
+    else UI.tabla(t, ["fecha", "tipo", "sucursal", "en_dias", "banda"], r.proximos.slice(0, 50), ["fecha", "tipo", "sucursal", "en_dias", "banda"].map((k) => window.__t("mantenimiento.h_" + k)));
     el.appendChild(da(r.datos_al || dal));
   }
   async function horasSuc(f, dal) {
     const el = document.getElementById("p-horas");
-    const cuerpo = UI.panel(el, "Horas paradas por sucursal");
+    const cuerpo = UI.panel(el, window.__t("mantenimiento.horas_suc"));
     const sels = f.suc.length ? f.suc : [1, 2, 3, 4, 5];
     const vals = [];
     for (const s of sels) {
@@ -90,7 +94,7 @@
   }
   async function costoTipo(f, dal) {
     const el = document.getElementById("p-costo");
-    const cuerpo = UI.panel(el, "Costo por tipo de evento");
+    const cuerpo = UI.panel(el, window.__t("mantenimiento.costo_tipo"));
     const p = { ids: "gastos_mantenimiento", desde: f.desde, hasta: f.hasta, por: "tipo" };
     if (f.suc.length) p.sucursales = f.suc.join(",");
     const r = await (await fetch("/api/kpis?" + qs(p))).json();
@@ -109,7 +113,7 @@
   }
   async function vidaUtil(dal) {
     const el = document.getElementById("p-vida");
-    const cuerpo = UI.panel(el, "Vida restante por equipo");
+    const cuerpo = UI.panel(el, window.__t("mantenimiento.vida"));
     const r = await (await fetch("/api/equipos/vida")).json();
     const t = document.createElement("div");
     cuerpo.appendChild(t);
@@ -129,7 +133,7 @@
   }
   function libros(ks, dal) {
     const el = document.getElementById("p-libros");
-    const cuerpo = UI.panel(el, "Valor en libros (lineal)");
+    const cuerpo = UI.panel(el, window.__t("mantenimiento.libros"));
     const g = document.createElement("div");
     g.className = "grafico";
     cuerpo.appendChild(g);
@@ -141,20 +145,27 @@
     });
     el.appendChild(da(dal));
   }
-  document.addEventListener("DOMContentLoaded", () => {
-    document.getElementById("menu").addEventListener("click", () => document.getElementById("lateral").classList.toggle("cerrada"));
+  document.addEventListener("DOMContentLoaded", async () => {
+    await (window.__listo || Promise.resolve());
     UI.vivo(document.getElementById("punto"), document.getElementById("estado-vivo"), document.getElementById("hace"));
     UI.franja();
     const sel = document.getElementById("f-suc");
-    const todas = document.createElement("option");
-    todas.value = "";
-    sel.appendChild(todas);
-    [1, 2, 3, 4, 5].forEach((s) => { const o = document.createElement("option"); o.value = String(s); o.textContent = "S" + s; sel.appendChild(o); });
+    if (!sel.options.length) {
+      const todas = document.createElement("option");
+      todas.value = "";
+      sel.appendChild(todas);
+      [1, 2, 3, 4, 5].forEach((s) => { const o = document.createElement("option"); o.value = String(s); o.textContent = "S" + s; sel.appendChild(o); });
+    }
+    try { await window.__estadoListo; } catch (e) { /* sin estado */ }
+    if (window.__estado) window.__estado.reaplica();
     ["f-suc", "f-desde", "f-hasta"].forEach((id) => document.getElementById(id).addEventListener("change", carga));
     document.addEventListener("datos", carga);
     document.addEventListener("idioma", carga);
     const t0 = document.getElementById("f-suc");
-    const obs = () => { if (t0.options.length) t0.options[0].textContent = window.__t("ui.todas"); };
+    const obs = () => {
+      const o = [...t0.options].find((x) => x.value === "");
+      if (o) o.textContent = window.__t("ui.todas");
+    };
     obs();
     document.addEventListener("idioma", obs);
     carga();
