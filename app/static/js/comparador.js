@@ -7,9 +7,11 @@
     const ver = document.getElementById("f-inactivas").checked;
     return { sels, ver, desde: document.getElementById("f-desde").value + "-01", hasta: finMes(document.getElementById("f-hasta").value) };
   }
-  function finMes(mm) { const [y, m] = mm.split("-").map(Number); return new Date(y, m, 0).toISOString().slice(0, 10); }
+  function finMes(mm) { if (!/^\d{4}-\d{2}$/.test(mm || "")) return ""; const [y, m] = mm.split("-").map(Number); try { return new Date(y, m, 0).toISOString().slice(0, 10); } catch (e) { return ""; } }
   function qs(o) { return Object.entries(o).map(([k, v]) => encodeURIComponent(k) + "=" + encodeURIComponent(Array.isArray(v) ? v.join(",") : v)).join("&"); }
   async function carga() {
+    const _fd = document.getElementById("f-desde"), _fh = document.getElementById("f-hasta");
+    if (!_fd || !_fd.value || !_fh || !_fh.value) return;
     const f = filtros();
     if (f.sels.length < 2 || f.sels.length > 4) {
       document.getElementById("sin-datos").hidden = false;
@@ -33,6 +35,9 @@
       return;
     }
     window.__comparadorStamp++;
+    window.__kpisVisibles = {};
+    ok.forEach((s) => IDS.forEach((id) => { if (vals[s][id]) window.__kpisVisibles["S" + s + "." + id] = vals[s][id].value; }));
+    UI.contexto("comparador");
     radar(ok, vals, dal);
     tabla(ok, vals, dal);
   }
@@ -109,6 +114,8 @@
     UI.vivo(document.getElementById("punto"), document.getElementById("estado-vivo"), document.getElementById("hace"));
     UI.franja();
     await sucursales();
+    try { await window.__estadoListo; } catch (e) { /* sin estado */ }
+    if (window.__estado) window.__estado.reaplica();
     document.getElementById("f-sucs").addEventListener("change", carga);
     document.getElementById("f-inactivas").addEventListener("change", () => { aplicaInactivas(); carga(); });
     ["f-desde", "f-hasta"].forEach((id) => document.getElementById(id).addEventListener("change", carga));
