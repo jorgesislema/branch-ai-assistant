@@ -71,9 +71,19 @@ main { padding: var(--esp-5); max-width: 1600px; margin: 0 auto; width: 100%; }
 .c6 { grid-column: span 6; } .c8 { grid-column: span 8; } .c12 { grid-column: span 12; }
 @media (max-width: 60rem) { .c2, .c3, .c4, .c6, .c8 { grid-column: span 12; } }
 
-/* Tarjeta KPI: alto fijo 128 px, mini de 32 con aire para que la linea no se corte. */
+/* Tarjeta KPI: alto fijo con todo dentro (mini y pie), nada se sale. */
 .tarjeta, .panel { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio-tarjeta); padding: var(--esp-4); box-shadow: var(--sombra); }
-.tarjeta { height: 128px; overflow: hidden; }
+.tarjeta { height: 184px; overflow: hidden; }
+.tarjeta.con-aviso { height: auto; min-height: 184px; }
+.aviso-kpi { font-size: 12px; color: var(--aviso); background: var(--aviso-suave); border-radius: 6px; padding: 2px 8px; margin-top: 4px; }
+.panel-cab { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.panel-cab h3 { margin: 0 0 2px; }
+.menu-env { position: relative; flex: 0 0 auto; }
+.menu-boton { width: 32px; height: 32px; border-radius: 999px; font-size: 16px; line-height: 1; }
+.menu-lista { position: absolute; right: 0; top: 36px; background: var(--superficie); border: 1px solid var(--borde); border-radius: 8px; box-shadow: var(--sombra); padding: 4px; z-index: 30; min-width: 12rem; }
+.menu-lista button { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 8px 10px; }
+.menu-lista button:hover { background: var(--superficie-2); }
+.chat-boton svg { width: 22px; height: 22px; }
 .tarjeta h3 { font-size: var(--t-13); color: var(--texto-2); font-weight: 400; margin: 0; display: flex; align-items: center; gap: 6px; }
 .tarjeta h3 .info { cursor: help; color: var(--texto-3); }
 .kpi-valor { font-size: var(--t-28); font-weight: 700; line-height: 1.15; }
@@ -82,8 +92,13 @@ main { padding: var(--esp-5); max-width: 1600px; margin: 0 auto; width: 100%; }
 .kpi-cambio.kpi-mal { background: var(--mal-suave); }
 .kpi-delta-subio { color: var(--ok); } .kpi-delta-bajo { color: var(--mal); }
 .datos-al { font-size: var(--t-12); color: var(--texto-3); margin-top: 2px; }
-.mini { width: 100%; height: 32px; }
-.mini svg { display: block; }
+/* Mini tendencia: barras SVG con viewBox fijo; nunca se salen de la caja. */
+.mini { width: 100%; height: 36px; margin-top: 8px; overflow: hidden; }
+.mini .sin-tendencia { font-size: 12px; color: var(--texto-3); line-height: 36px; }
+.mini svg.mini-barras { display: block; width: 100%; height: 32px; }
+.mini-barras .barra { fill: var(--texto-3); opacity: 0.45; }
+.mini-barras .ultima { fill: var(--acento); }
+.mini-barras .negativa { fill: var(--mal); opacity: 0.7; }
 
 /* Semaforo: texto en tono neutro, punto de color decorativo + etiqueta. */
 .semaforo { font-weight: 700; color: var(--texto-2); font-size: var(--t-13); }
@@ -94,13 +109,40 @@ main { padding: var(--esp-5); max-width: 1600px; margin: 0 auto; width: 100%; }
 
 /* Panel y graficos. */
 .ancho { width: 100%; }
+/* Pantalla de entrada: tarjeta centrada de 400 px. */
+.acceso { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.acceso-tarjeta { width: 400px; max-width: 100%; height: auto; overflow: visible; }
+.acceso-logo { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; margin-bottom: 8px; }
+.acceso-logo [data-icono] svg { width: 24px; height: 24px; }
+.acceso label { display: block; margin: 8px 0; font-size: 14px; }
+.acceso input[type="text"], .acceso input[type="password"] { width: 100%; padding: 8px; margin-top: 4px; }
+.acceso-opciones { display: flex; gap: 8px; align-items: center; margin-top: 12px; }
+.ancho { width: 100%; }
 .chat-boton { position: fixed; right: 1rem; bottom: 1rem; width: 3rem; height: 3rem; border-radius: 50%; z-index: 40; }
-.chat-panel { position: fixed; right: 1rem; bottom: 4.5rem; width: 360px; max-width: 92vw; max-height: 70vh; overflow: auto; z-index: 40; }
-.chat-pregunta { width: 70%; }
+.chat-panel { position: fixed; right: 1rem; bottom: 4.5rem; width: 400px; height: 600px; max-width: 92vw; max-height: 70vh; overflow: hidden; z-index: 40; display: flex; flex-direction: column; }
+.chat-panel .panel { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.chat-entrada { display: flex; gap: 8px; align-items: flex-end; width: 100%; }
+.chat-pregunta { flex: 1 1 auto; min-width: 0; font-size: 14px; line-height: 1.4; border-radius: 8px; resize: none; overflow-y: hidden; max-height: 140px; min-height: 2.2em; }
+.chat-enviar { flex: 0 0 auto; align-self: flex-end; }
+.chat-contador { font-size: 12px; color: var(--texto-3); text-align: right; margin: 2px 0 0; }
+.chat-contador.tope { color: var(--aviso); }
+.chat-globos { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; overflow-y: auto; flex: 1 1 auto; min-height: 0; }
+@media (max-width: 480px) { .chat-panel { right: 0; left: 0; width: 100%; max-width: 100%; } }
+.chat-globo-u { align-self: flex-end; background: var(--acento); color: #FFFFFF; border-radius: 10px; padding: 6px 10px; max-width: 90%; }
+.chat-globo-ia { align-self: flex-start; background: var(--superficie-2); border-radius: 10px; padding: 6px 10px; max-width: 90%; }
+.chat-globo-u p, .chat-globo-ia p { margin: 0; }
+.chat-texto { white-space: pre-wrap; word-break: break-word; }
+.chat-hora { font-size: 11px; opacity: 0.7; }
+.chat-fuente { font-size: 11px; color: var(--texto-3); }
+.chat-escribe { opacity: 0.7; }
+.chat-aviso { font-size: 12px; color: var(--aviso); }
+.chat-sug { margin: 2px 4px 2px 0; font-size: 12px; }
+.chat-panel details pre { white-space: pre-wrap; word-break: break-word; }
 .panel h3 { font-size: var(--t-16); margin: 0 0 2px; }
 .panel .cuerpo { overflow-x: auto; }
 .panel .sub { font-size: var(--t-12); color: var(--texto-3); margin-bottom: var(--esp-2); }
-.grafico { width: 100%; height: 18rem; }
+.grafico { width: 100%; height: 20rem; min-height: 320px; }
+.grafico > div { width: 100% !important; }
 table.datos { border-collapse: collapse; width: 100%; }
 table.datos th, table.datos td { border: 0; border-bottom: 1px solid var(--borde); padding: 0 0.6rem; height: 40px; text-align: left; }
 table.datos td.num { text-align: right; }
