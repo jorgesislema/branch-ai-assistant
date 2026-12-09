@@ -63,6 +63,7 @@
   }
   document.addEventListener("DOMContentLoaded", () => {
     inicio();
+    UI.contexto("gobierno");
     document.querySelectorAll("button[data-p]").forEach((b) => b.addEventListener("click", () => muestra(b.dataset.p)));
     document.getElementById("busca").addEventListener("input", (e) => pinta(e.target.value));
     document.getElementById("ver-linaje").addEventListener("click", linaje);
