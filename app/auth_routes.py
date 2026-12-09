@@ -185,8 +185,8 @@ def login(datos: LoginIn, request: Request, response: Response, conn=Depends(get
     if settings.mobile_policy_enforce and _es_movil(ua) and not fila["mobile_allowed"]:
         registra(conn, fila["username"], "acceso_denegado_movil", "", f"ip={ip}", ip)
         raise HTTPException(403, MSG_MOVIL)
-    # segundo factor obligatorio para admin y auditor
-    exige = fila["role"] in ("admin", "auditor") or bool(fila["totp_enabled"])
+    # segundo factor solo si el usuario ya lo activo (desactivado obligatorio por ahora)
+    exige = bool(fila["totp_enabled"])
     if exige and fila["totp_secret"]:
         paso = False
         if datos.totp and fila["totp_secret"] and verifica_totp(fila["totp_secret"], datos.totp):
@@ -256,7 +256,7 @@ def cambia_clave(datos: CambioClave, request: Request, response: Response, user:
     fila = conn.execute("SELECT * FROM users WHERE id=?", (user["id"],)).fetchone()
     if not verifica_clave(datos.actual, fila["pw_hash"]):
         raise HTTPException(401, MSG_MAL)
-    con_totp = bool(fila["totp_enabled"]) or fila["role"] in ("admin", "auditor")
+    con_totp = bool(fila["totp_enabled"])
     err = valida_clave(fila["username"], datos.nueva, con_totp)
     if err:
         raise HTTPException(400, err)
