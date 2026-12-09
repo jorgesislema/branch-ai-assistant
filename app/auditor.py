@@ -203,7 +203,7 @@ def evaluar(conn, ref: str | None = None, quar_dir: Path | None = None) -> list[
     try:
         from app.kpis import foto as _foto
         scope = [r[0] for r in conn.execute("SELECT id_sucursal FROM sucursales")]
-        cart = _foto(conn, ref, scope)["cartera"]
+        cart = _foto(conn, ref, scope)["vencida"]
         if cart > man["cartera_vencida_alerta"]:
             out.append(_h("cartera", "vencida_alta", f"Cartera vencida sobre ${man['cartera_vencida_alerta']:,.0f}", "Control interno",
                           "alta", f"Cartera vencida ${cart:,.2f} al {ref}", [{"monto": round(cart, 2), "corte": ref}]))
