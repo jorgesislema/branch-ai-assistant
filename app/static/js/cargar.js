@@ -14,15 +14,15 @@
   function hace() {
     const el = document.getElementById("hace");
     if (!el || !ultima) return;
-    el.textContent = "Datos actualizados hace " + Math.max(0, Math.round((Date.now() - ultima) / 1000)) + " s";
+    el.textContent = window.__t("vivo.hace") + " " + Math.max(0, Math.round((Date.now() - ultima) / 1000)) + " s";
   }
   setInterval(hace, 1000);
 
   function conecta() {
     const ev = new EventSource("/api/events");
-    ev.onopen = () => marcaVivo("En vivo", "green");
+    ev.onopen = () => marcaVivo(window.__t("vivo.en_vivo"), "green");
     ev.onmessage = (m) => { ultima = Date.now(); hace(); };
-    ev.onerror = () => { marcaVivo("Sin conexión", "orange"); ev.close(); setTimeout(conecta, 3000); };
+    ev.onerror = () => { marcaVivo(window.__t("vivo.sin_conexion"), "orange"); ev.close(); setTimeout(conecta, 3000); };
   }
 
   async function estado() {
@@ -46,11 +46,18 @@
     if (document.getElementById("es-prueba").checked) fd.append("es_prueba", "1");
     const r = await fetch("/api/upload/preview", { method: "POST", headers: { "X-CSRF-Token": csrf || "" }, body: fd });
     const j = await r.json();
-    if (!r.ok) { alert(j.detail || "Error"); return; }
+    if (!r.ok) { alert(j.detail || window.__t("chat.error")); return; }
     vista = j;
+    try {
+      sessionStorage.setItem("carga_pendiente", JSON.stringify({
+        id: j.id, tabla: j.table, nombre: j.filename,
+        leidas: j.rows_read, correctas: j.rows_ok, errores: j.total_errors,
+        puede: j.can_commit,
+      }));
+    } catch (e) { /* memoria */ }
     document.getElementById("tarjeta").hidden = false;
     document.getElementById("tabla").textContent = j.table || "(desconocida)";
-    document.getElementById("resumen").textContent = j.rows_read + " filas leídas, " + j.rows_ok + " correctas, " + j.total_errors + " con errores";
+    document.getElementById("resumen").textContent = j.rows_read + " " + window.__t("carga.r_leidas") + ", " + j.rows_ok + " " + window.__t("carga.r_correctas") + ", " + j.total_errors + " " + window.__t("carga.r_errores");
     const tb = document.querySelector("#errores tbody");
     tb.innerHTML = "";
     (j.errors || []).forEach((e) => {
@@ -58,6 +65,55 @@
       tr.innerHTML = "<td>" + (e.row || "") + "</td><td>" + (e.column || "") + "</td><td>" + (e.value || "") + "</td><td>" + e.message + "</td>";
       tb.appendChild(tr);
     });
+  }
+
+  // Si se cambio de pantalla con una vista previa abierta, al volver aparece
+  // el aviso con Seguir y Descartar. Seguir restaura el resumen y el commit
+  // usa el id guardado en el servidor; si ya vencio lo dice.
+  function pintaPendiente() {
+    let g = null;
+    try { g = JSON.parse(sessionStorage.getItem("carga_pendiente") || "null"); } catch (e) { g = null; }
+    if (!g || !g.id) return;
+    let b = document.getElementById("aviso-pendiente");
+    if (!b) {
+      b = document.createElement("div");
+      b.id = "aviso-pendiente";
+      b.className = "panel";
+      const p = document.createElement("p");
+      p.id = "aviso-pendiente-texto";
+      b.appendChild(p);
+      const s = document.createElement("button");
+      s.id = "aviso-seguir";
+      s.className = "primario";
+      const d = document.createElement("button");
+      d.id = "aviso-descartar";
+      b.appendChild(s);
+      b.appendChild(document.createTextNode(" "));
+      b.appendChild(d);
+      const zona = document.getElementById("zona");
+      if (zona && zona.parentNode) zona.parentNode.insertBefore(b, zona);
+      else document.body.prepend(b);
+      s.addEventListener("click", () => {
+        vista = { id: g.id, can_commit: g.puede };
+        document.getElementById("tarjeta").hidden = false;
+        document.getElementById("tabla").textContent = g.tabla || "";
+        document.getElementById("resumen").textContent =
+          g.leidas + " " + window.__t("carga.r_leidas") + ", " +
+          g.correctas + " " + window.__t("carga.r_correctas") + ", " +
+          g.errores + " " + window.__t("carga.r_errores") + " (" + (g.nombre || "") + ")";
+        b.hidden = true;
+      });
+      d.addEventListener("click", () => {
+        vista = null;
+        try { sessionStorage.removeItem("carga_pendiente"); } catch (e) { /* memoria */ }
+        document.getElementById("tarjeta").hidden = true;
+        b.hidden = true;
+      });
+    }
+    b.hidden = false;
+    b.querySelector("#aviso-pendiente-texto").textContent = window.__t("carga.sin_confirmar");
+    b.querySelector("#aviso-seguir").textContent = window.__t("carga.seguir");
+    b.querySelector("#aviso-descartar").textContent = window.__t("carga.descartar");
   }
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -71,17 +127,32 @@
     inp.addEventListener("change", () => { if (inp.files[0]) sube(inp.files[0]); });
     document.getElementById("cancelar").addEventListener("click", () => {
       vista = null;
+      try { sessionStorage.removeItem("carga_pendiente"); } catch (e) { /* memoria */ }
       document.getElementById("tarjeta").hidden = true;
+      const b = document.getElementById("aviso-pendiente");
+      if (b) b.hidden = true;
     });
     document.getElementById("confirmar").addEventListener("click", async () => {
-      if (!vista || !vista.can_commit) { alert("Hay errores. Corrige el archivo y vuelve a subirlo"); return; }
+      if (!vista || !vista.can_commit) { alert(window.__t("carga.hay_errores")); return; }
       const r = await fetch("/api/upload/commit", {
         method: "POST", headers: { "Content-Type": "application/json", "X-CSRF-Token": csrf || "" },
         body: JSON.stringify({ preview_id: vista.id, mode: "append" }),
       });
       const j = await r.json();
-      if (r.ok) { ultima = Date.now(); alert("Archivo listo para cargar"); }
-      else alert(j.detail || "Error");
+      if (r.ok) {
+        ultima = Date.now();
+        try { sessionStorage.removeItem("carga_pendiente"); } catch (e) { /* memoria */ }
+        const b = document.getElementById("aviso-pendiente");
+        if (b) b.hidden = true;
+        alert(window.__t("carga.listo"));
+      }
+      else if (r.status === 404) {
+        try { sessionStorage.removeItem("carga_pendiente"); } catch (e) { /* memoria */ }
+        alert(window.__t("carga.vencida"));
+      }
+      else alert(j.detail || window.__t("chat.error"));
     });
+    pintaPendiente();
+  UI.contexto("cargar");
   });
 })();
