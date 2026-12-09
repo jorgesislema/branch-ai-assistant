@@ -30,5 +30,6 @@
     "tolerancia": 5
   },
   "compras_partidas_limite": 500,
-  "cartera_vencida_alerta": 2000
+  "cartera_vencida_alerta": 13000,
+  "_nota_cartera": "Umbral recalibrado en la Tarea C4: con la definicion correcta (por cobrar con vencimiento anterior al cierre) la vencida de 2027-09 es $14518.75 frente a $11942.75 en agosto; 13000 marca ese salto."
 }
