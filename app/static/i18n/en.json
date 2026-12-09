@@ -23,7 +23,11 @@
   "r_errores": "with errors",
   "hay_errores": "There are errors. Fix the file and upload it again",
   "listo": "File ready to upload",
-  "desconocida": "(unknown)"
+  "desconocida": "(unknown)",
+  "sin_confirmar": "You have an unconfirmed upload",
+  "seguir": "Continue",
+  "descartar": "Discard",
+  "vencida": "Preview expired, upload the file again"
  },
  "vivo": {
   "conectando": "Connecting…",
@@ -44,6 +48,8 @@
   "comparar": "Compare with previous period",
   "quitar": "Remove",
   "sin_datos": "No data for this filter",
+  "sin_tendencia": "No trend",
+  "tendencia": "Trend of recent months",
   "explicame": "Explain",
   "ver_tabla": "View as table",
   "exportar_img": "Export image",
@@ -56,6 +62,7 @@
   "sema_rojo": "Bad",
   "cerrar": "Close",
   "copiar": "Copy",
+  "menu": "Menu",
   "sema_info": "Reference"
  },
  "shell": {
@@ -333,7 +340,16 @@
   "borrar": "Clear",
   "fuente": "Source",
   "ver": "View query",
-  "error": "Error"
+  "error": "Error",
+  "escribiendo": "Typing…",
+  "reintentar": "Retry",
+  "cancelar": "Cancel",
+  "expiro": "Your session expired. Sign in again",
+  "limite": "Too many questions, wait a minute",
+  "tiempo": "Took too long, try again",
+  "apagada": "AI off: searching manuals and screen only",
+  "apagada_corta": "AI off",
+  "activa": "AI on"
  },
  "sesion": {
   "titulo": "Sign in",
