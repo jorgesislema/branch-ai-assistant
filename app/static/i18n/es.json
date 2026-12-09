@@ -23,7 +23,11 @@
   "r_errores": "con errores",
   "hay_errores": "Hay errores. Corrige el archivo y vuelve a subirlo",
   "listo": "Archivo listo para cargar",
-  "desconocida": "(desconocida)"
+  "desconocida": "(desconocida)",
+  "sin_confirmar": "Tienes una carga sin confirmar",
+  "seguir": "Seguir",
+  "descartar": "Descartar",
+  "vencida": "Vista previa vencida, vuelve a subir el archivo"
  },
  "vivo": {
   "conectando": "Conectando…",
@@ -44,6 +48,8 @@
   "comparar": "Comparar con periodo anterior",
   "quitar": "Quitar",
   "sin_datos": "Sin datos para este filtro",
+  "sin_tendencia": "Sin tendencia",
+  "tendencia": "Tendencia de los últimos meses",
   "explicame": "Explícame",
   "ver_tabla": "Ver como tabla",
   "exportar_img": "Exportar imagen",
@@ -56,6 +62,7 @@
   "sema_rojo": "Mal",
   "cerrar": "Cerrar",
   "copiar": "Copiar",
+  "menu": "Menú",
   "sema_info": "Referencia"
  },
  "shell": {
@@ -333,7 +340,16 @@
   "borrar": "Borrar",
   "fuente": "Fuente",
   "ver": "Ver consulta",
-  "error": "Error"
+  "error": "Error",
+  "escribiendo": "Escribiendo…",
+  "reintentar": "Reintentar",
+  "cancelar": "Cancelar",
+  "expiro": "Tu sesión expiró. Entra de nuevo",
+  "limite": "Demasiadas preguntas, espera un minuto",
+  "tiempo": "Tardó demasiado, intenta de nuevo",
+  "apagada": "IA apagada: busco solo en manuales y pantalla",
+  "apagada_corta": "IA apagada",
+  "activa": "IA activa"
  },
  "sesion": {
   "titulo": "Iniciar sesión",
