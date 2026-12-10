@@ -4,11 +4,15 @@ Seguridad: STARTTLS siempre, cuerpo fijo (no lo escribe la IA), maximo 25 MB,
 dominios permitidos de SMTP_ALLOWED_DOMAINS. Todo queda en report_log y bitacora.
 """
 import hashlib
+import logging
 import smtplib
+import ssl
 from email.message import EmailMessage
 from pathlib import Path
 
 from app.config import settings
+
+log = logging.getLogger(__name__)
 
 MAX_MB = 25
 CUERPO_FIJO = (
@@ -27,6 +31,11 @@ def _smtp_listo() -> str | None:
 
 def _dominios() -> set[str]:
     return {d.strip().lower() for d in (settings.smtp_allowed_domains or "").split(",") if d.strip()}
+
+
+def _lee(ruta: str) -> bytes:
+    with open(ruta, "rb") as fh:
+        return fh.read()
 
 
 def validar_destinatarios(destinos: list[str]) -> tuple[list[str], str | None]:
@@ -96,8 +105,8 @@ def enviar(rid: int, destinos: list[str], usuario: str, titulo: str, hechos_sha:
         mt = "application/pdf" if ext == "pdf" else "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
         msg.add_attachment(data, maintype=mt.split("/")[0], subtype=mt.split("/")[1], filename=a["nombre"])
     with smtplib.SMTP(_s.smtp_host, _s.smtp_port, timeout=30) as cli:
-        cli.starttls()
+        cli.starttls(context=ssl.create_default_context())
         cli.login(_s.smtp_user, _s.smtp_password)
         cli.send_message(msg)
     return {"enviados": limpios, "adjuntos": len(adj), "bytes": total,
-            "sha256": hashlib.sha256(b"".join(open(a["ruta"], "rb").read() for a in adj)).hexdigest()}
+            "sha256": hashlib.sha256(b"".join(_lee(a["ruta"]) for a in adj)).hexdigest()}
