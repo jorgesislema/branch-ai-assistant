@@ -88,7 +88,7 @@ Las sucursales de Loja, Ambato y Cuenca Feria se encuentran inactivas y no está
 
 1. Recibir factura del proveedor
 2. Escanear o fotografiar la factura
-3. Registrar en `simulacion_servicios_basicos`
+3. Registrar en `servicios_basicos`
 4. Programar pago según vencimiento
 5. Archivar comprobante en carpeta digital
 
