@@ -4,6 +4,10 @@
   let csrf = null;
   let ultima = 0;
 
+  function esc(v) {
+    return String(v ?? "").replace(/[&<>"'`=]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;", "`": "&#96;", "=": "&#61;"}[c]));
+  }
+
   function marcaVivo(texto, color) {
     const e = document.getElementById("estado-vivo");
     const p = document.getElementById("punto");
@@ -62,7 +66,12 @@
     tb.innerHTML = "";
     (j.errors || []).forEach((e) => {
       const tr = document.createElement("tr");
-      tr.innerHTML = "<td>" + (e.row || "") + "</td><td>" + (e.column || "") + "</td><td>" + (e.value || "") + "</td><td>" + e.message + "</td>";
+      const tds = [e.row ?? "", e.column ?? "", e.value ?? "", e.message ?? ""];
+      tds.forEach((v) => {
+        const td = document.createElement("td");
+        td.textContent = String(v);
+        tr.appendChild(td);
+      });
       tb.appendChild(tr);
     });
   }
