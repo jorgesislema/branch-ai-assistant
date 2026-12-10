@@ -2,7 +2,10 @@
 import asyncio
 import hashlib
 import json
+import logging
+import os
 import secrets
+import threading
 import time
 import zipfile
 from datetime import datetime, timezone
@@ -25,8 +28,13 @@ from app.db import connect
 from app.etl_load import load_table
 from app.etl_reader import read_upload
 
+log = logging.getLogger(__name__)
+
 router = APIRouter()
 VISTAS: dict[str, dict] = {}
+VISTAS_LOCK = threading.Lock()
+VISTAS_TTL_S = 30 * 60  # 30 min: evita llenar RAM con previews abandonados
+VISTAS_MAX = 50
 COLAS: list[asyncio.Queue] = []
 
 
@@ -116,9 +124,16 @@ def _responde(nombre, contenido, det, filas, errores_archivo, avisos_rep, conn, 
     perfil = {"columnas": [c["name"] for c in load_contracts()[det]["columns"]]} if det else {"columnas": []}
     pid = secrets.token_urlsafe(16)
     n_rep = sum(1 for a in avisos if a["code"] == "REPAIRED")
-    VISTAS[pid] = {"tabla": det, "filas": filas, "limpias": limpias, "nombre": nombre,
-                   "sha": sha, "contenido": contenido, "prueba": prueba, "usuario": user["username"],
-                   "repaired": n_rep}
+    with VISTAS_LOCK:
+        # Expira previews viejos y limita cantidad: evita DoS de memoria.
+        ahora = time.time()
+        for k in [k for k, v in VISTAS.items() if ahora - v.get("ts", ahora) > VISTAS_TTL_S]:
+            VISTAS.pop(k, None)
+        while len(VISTAS) >= VISTAS_MAX:
+            VISTAS.pop(next(iter(VISTAS)), None)
+        VISTAS[pid] = {"tabla": det, "filas": filas, "limpias": limpias, "nombre": nombre,
+                       "sha": sha, "contenido": contenido, "prueba": prueba, "usuario": user["username"],
+                       "repaired": n_rep, "ts": ahora}
     return {"id": pid, "table": det, "filename": nombre, "sha256": sha,
             "rows_read": len(filas), "rows_ok": len(limpias),
             "repaired": n_rep,
@@ -142,7 +157,8 @@ def confirma(datos: Confirma, request: Request, user: dict = Depends(require_csr
         raise HTTPException(400, "Modo inválido")
     if datos.mode == "replace" and user["role"] != "admin":
         raise HTTPException(403, "No tienes permiso")
-    vista = VISTAS.get(datos.preview_id)
+    with VISTAS_LOCK:
+        vista = VISTAS.get(datos.preview_id)
     if not vista:
         raise HTTPException(404, "Vista previa vencida, vuelve a subir el archivo")
     tabla = vista["tabla"]
@@ -183,36 +199,53 @@ def confirma(datos: Confirma, request: Request, user: dict = Depends(require_csr
     cur = conn.execute("INSERT INTO upload_log (ts, username, filename, sha256, table_name, mode, rows_read, rows_loaded, status, is_test, repaired) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                        (ts, user["username"], vista["nombre"], vista["sha"], tabla, datos.mode, len(vista["filas"]), subidos, "ok", 1 if prueba else 0, reparadas))
     uid = int(cur.lastrowid)
-    uploads = Path(settings.upload_dir)
+    uploads = Path(settings.upload_dir).resolve()
+    # Evita path traversal via .env: upload_dir debe estar dentro del proyecto.
+    raiz = Path(__file__).resolve().parent.parent.resolve()
+    if uploads != raiz and raiz not in uploads.parents:
+        raise HTTPException(400, "Carpeta de subidas invalida")
     uploads.mkdir(parents=True, exist_ok=True)
-    (uploads / f"{vista['sha']}{Path(vista['nombre']).suffix.lower()}").write_bytes(vista["contenido"])
+    destino = uploads / f"{vista['sha']}{Path(vista['nombre']).suffix.lower()}"
+    destino.write_bytes(vista["contenido"])
     try:
-        import os
-        os.chmod(uploads / f"{vista['sha']}{Path(vista['nombre']).suffix.lower()}", 0o600)
-    except Exception:
-        pass
+        os.chmod(destino, 0o600)
+    except Exception as e:
+        # En Windows chmod es no-op: se informa en vez de silenciar.
+        log.debug("chmod %s: %s", destino, e)
     snap = {"tabla": tabla, "mode": datos.mode, "pk": pk, "es_int": es_int, "antes": antes}
     ruta_snap = uploads / f"undo_{uid}.json"
     ruta_snap.write_text(json.dumps(snap, ensure_ascii=False, default=str), encoding="utf-8")
+    try:
+        os.chmod(ruta_snap, 0o600)
+    except Exception as e:
+        log.debug("chmod %s: %s", ruta_snap, e)
     conn.execute("UPDATE upload_log SET undo_path=? WHERE id=?", (str(ruta_snap), uid))
     if prueba:
         conn.execute("CREATE TABLE IF NOT EXISTS _meta(clave TEXT PRIMARY KEY, valor TEXT)")
         conn.execute("INSERT OR REPLACE INTO _meta(clave, valor) VALUES ('test_data','1')")
     conn.commit()
     registra(conn, user["username"], "subida", tabla, f"archivo={vista['nombre']} filas={subidos} sha={vista['sha'][:12]}", "")
-    VISTAS.pop(datos.preview_id, None)
+    with VISTAS_LOCK:
+        VISTAS.pop(datos.preview_id, None)
     try:
         from app.alertas import evaluar_mes
         from app.auditor_routes import meses_afectados
         for _m in sorted(set(meses_afectados(tabla, limpias))):
             evaluar_mes(conn, _m)
-    except Exception:
-        pass
+    except Exception as e:
+        log.warning("evaluar_mes tras subida: %s", e)
     try:
         from app.kpi_routes import bump_kpis
         bump_kpis()
-    except Exception:
-        pass
+    except Exception as e:
+        log.warning("bump_kpis: %s", e)
+    try:
+        from app.config import settings as _cfg
+        if _cfg.powerbi_auto and _cfg.powerbi_salt:
+            from app import powerbi_export as _px
+            _px.exporta(conn)
+    except Exception as e:
+        log.warning("powerbi_auto: %s", e)
     aviso = {"tipo": "datos_actualizados", "tabla": tabla, "filas": subidos, "ts": time.time()}
     for q in list(COLAS):
         try:
@@ -274,6 +307,11 @@ def plantilla(tabla: str, user: dict = Depends(require_login), conn=Depends(get_
         celda.fill = PatternFill("solid", fgColor="D9D9D9")
     ejemplo = _fila_ejemplo(conn, tabla, cols)
     hoja.append(ejemplo)
+    from openpyxl.utils import get_column_letter
+    for i, c in enumerate(cols, 1):
+        # documentos (cedula, RUC) como texto para que Excel no quite el cero
+        if c["type"] == "id_text":
+            hoja.column_dimensions[get_column_letter(i)].number_format = "@"
     for c in cols:
         if c.get("allowed"):
             dv = DataValidation(type="list", formula1='"' + ",".join(str(v) for v in c["allowed"]) + '"', allow_blank=not c.get("required"))
@@ -312,6 +350,9 @@ def _fila_ejemplo(conn, tabla, cols) -> list:
                 continue
         if tipo == "integer":
             salida.append(1)
+        elif tipo == "id_text":
+            # documento con largo fijo: digitos del largo del contrato
+            salida.append("1" * int(c.get("largo", 10)))
         elif tipo == "number":
             salida.append(1.00)
         elif nombre == "mes":
@@ -362,3 +403,45 @@ def estado_prueba(user: dict = Depends(require_login), conn=Depends(get_db)):
         return {"test_data": n > 0}
     except Exception:
         return {"test_data": False}
+
+
+@router.get("/api/status/rango")
+def rango_datos(user: dict = Depends(require_login), conn=Depends(get_db)):
+    """Primer y ultimo mes con datos (AAAA-MM), para el periodo por defecto.
+
+    Respeta la sucursal del usuario. Une las fechas de facturacion, compras,
+    asistencia y mantenimiento. Si no hay datos devuelve nulls.
+    """
+    from app.auth_routes import branch_scope
+    scope = branch_scope(user)
+    cond = ""
+    params: list = []
+    if scope:
+        cond = " WHERE id_sucursal IN ({})".format(",".join("?" for _ in scope))
+        params = list(scope)
+    meses: list[str] = []
+    consultas = [
+        ("facturacion_clientes", "substr(fecha_emision,1,7)"),
+        ("compras_insumos", "substr(fecha_compra,1,7)"),
+        ("asistencia_personal", "substr(fecha,1,7)"),
+        ("eventos_mantenimiento", "substr(fecha_inicio,1,7)"),
+    ]
+    for tabla, expr in consultas:
+        try:
+            cols = {r[1] for r in conn.execute(f'PRAGMA table_info("{tabla}")').fetchall()}
+            if "id_sucursal" not in cols:
+                filas = conn.execute(
+                    f'SELECT DISTINCT {expr} AS m FROM "{tabla}" WHERE {expr} GLOB \'????-??\'').fetchall()
+            else:
+                filas = conn.execute(
+                    f'SELECT DISTINCT {expr} AS m FROM "{tabla}"{cond} AND {expr} GLOB \'????-??\''
+                    if cond else
+                    f'SELECT DISTINCT {expr} AS m FROM "{tabla}" WHERE {expr} GLOB \'????-??\'',
+                    params).fetchall()
+            meses += [r[0] for r in filas if r[0]]
+        except Exception:
+            continue
+    meses = sorted(set(meses))
+    if not meses:
+        return {"desde": None, "hasta": None}
+    return {"desde": meses[0], "hasta": meses[-1]}
