@@ -244,7 +244,7 @@ def evaluar(conn, ref: str | None = None, quar_dir: Path | None = None) -> list[
         for f in sorted(qdir.glob("*.csv")):
             try:
                 with open(f, encoding="utf-8", newline="") as fh:
-                    n = sum(1 for _ in __import__("csv").reader(fh)) - 1
+                    n = sum(1 for _ in csv.reader(fh)) - 1
                 if n > 0:
                     rej.append({"tabla": f.stem, "filas": n})
             except Exception:
