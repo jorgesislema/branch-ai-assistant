@@ -99,7 +99,9 @@ CREATE TABLE IF NOT EXISTS ai_usage_log (
   input_chars INTEGER,
   output_chars INTEGER,
   masked_items INTEGER,
-  status TEXT
+  status TEXT,
+  prompt_version TEXT NOT NULL DEFAULT 'v1',
+  reasoning_tokens INTEGER NOT NULL DEFAULT 0
 );
 CREATE TABLE IF NOT EXISTS report_log (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
