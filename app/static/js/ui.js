@@ -7,6 +7,11 @@
   UI.temaActual = function () {
     return document.documentElement.dataset.tema || localStorage.getItem("tema") || "sistema";
   };
+  UI.esc = function (v) {
+    return String(v ?? "").replace(/[&<>"'`=]/g, (c) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;", "`": "&#96;", "=": "&#61;",
+    }[c]));
+  };
   UI.aplicaTema = function (t) {
     if (t === "sistema") delete document.documentElement.dataset.tema;
     else document.documentElement.dataset.tema = t === "oscuro" ? "oscuro" : "claro";
@@ -304,11 +309,12 @@
       const tot = Math.max(1, Math.ceil(fs.length / POR));
       pag = Math.min(pag, tot - 1);
       const vis = fs.slice(pag * POR, pag * POR + POR);
-      el.innerHTML = `<input type="search" placeholder="${window.__t("ui.buscar")}" aria-label="${window.__t("ui.buscar")}">` +
-        `<table class="datos"><thead><tr>${columnas.map((c, i) => `<th><button data-i="${i}">${tit[i]}</button></th>`).join("")}</tr></thead>` +
-        `<tbody>${vis.map((r) => `<tr>${columnas.map((c) => `<td>${r[c]}</td>`).join("")}</tr>`).join("")}</tbody></table>` +
+      const esc = UI.esc;
+      el.innerHTML = `<input type="search" placeholder="${esc(window.__t("ui.buscar"))}" aria-label="${esc(window.__t("ui.buscar"))}">` +
+        `<table class="datos"><thead><tr>${columnas.map((c, i) => `<th><button data-i="${i}">${esc(tit[i])}</button></th>`).join("")}</tr></thead>` +
+        `<tbody>${vis.map((r) => `<tr>${columnas.map((c) => `<td>${esc(r[c])}</td>`).join("")}</tr>`).join("")}</tbody></table>` +
         `<div><button data-p="-1">‹</button> ${pag + 1}/${tot} <button data-p="1">›</button> ` +
-        `<button data-x="1">${window.__t("ui.exportar_datos")}</button></div>`;
+        `<button data-x="1">${esc(window.__t("ui.exportar_datos"))}</button></div>`;
       el.querySelector("input").value = q;
       el.querySelector("input").addEventListener("input", (e) => { q = e.target.value.toLowerCase(); pag = 0; pinta(); });
       el.querySelectorAll("th button").forEach((b) => b.addEventListener("click", () => {
