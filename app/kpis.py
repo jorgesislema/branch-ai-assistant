@@ -1,7 +1,8 @@
 """Capa de KPIs: medidas mensuales SQL, agregacion por periodo y semaforo.
 
-Ingresos por fecha_emision, cobranza por fecha_pago, cartera vencida =
-estado Vencida o Pendiente con vencimiento anterior al cierre.
+Ingresos por fecha_emision, cobranza por fecha_pago, cartera por cobrar al
+cierre = emitida y no pagada al cierre (Pendiente + Vencida), vencida al
+cierre = por cobrar con vencimiento anterior al cierre.
 Nomina estimada con salario_base de activos (sin tabla de nomina).
 Satisfaccion ignora 0 (sin calificar). Disponibilidad usa dias Lun-Vie
 x 8 h x sucursales activas. Ausentismo exige 50% de dias cubiertos.
@@ -15,6 +16,8 @@ from datetime import date, timedelta
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
+
+from app.auditor import habiles_entre
 
 REGLAS_PATH = Path(__file__).with_name("kpi_rules.json")
 ECUADOR_PATH = Path(__file__).with_name("rules") / "ecuador.json"
@@ -108,7 +111,7 @@ def medidas(conn: sqlite3.Connection, meses: list[str], scope: list[int]) -> dic
     """Cantidades base por mes. Claves con 0 cuando no hay filas (el KPI decide null)."""
     ph, par = _in(scope)
     base: dict[str, dict] = {m: {"ing": 0.0, "iva": 0.0, "nfac": 0, "cant": 0, "npag": 0, "dias_sum": 0.0, "dias_n": 0,
-                                 "sb": 0.0, "kwh": 0.0, "m3": 0.0, "ev_n": 0, "ev_costo": 0.0, "ev_horas": 0.0,
+                                 "sb": 0.0, "sb_n": 0, "kwh": 0.0, "m3": 0.0, "ev_n": 0, "ev_costo": 0.0, "ev_horas": 0.0,
                                  "com_n": 0, "com_monto": 0.0, "q_n": 0, "comp": 0.0, "sat_sum": 0.0, "sat_n": 0,
                                  "npag_em": 0, "nvenc": 0,
                                  "res_n": 0, "dres_sum": 0.0, "dres_n": 0, "prog": 0.0, "trab": 0.0, "extra": 0.0,
@@ -135,9 +138,10 @@ def medidas(conn: sqlite3.Connection, meses: list[str], scope: list[int]) -> dic
         base[m].update(npag=n, dias_sum=ds or 0, dias_n=dn or 0)
     if meses and scope:
         pm = [meses[0], meses[-1]] + par
-        for m, s in conn.execute(f'SELECT periodo, SUM(monto_total) FROM servicios_basicos WHERE periodo BETWEEN ? AND ? AND id_sucursal IN ({ph}) GROUP BY periodo', pm):
+        for m, s, n in conn.execute(f'SELECT periodo, SUM(monto_total), COUNT(*) FROM servicios_basicos WHERE periodo BETWEEN ? AND ? AND id_sucursal IN ({ph}) GROUP BY periodo', pm):
             if m in base:
                 base[m]["sb"] = s or 0
+                base[m]["sb_n"] = n or 0
         for m, k in conn.execute(f'SELECT periodo, SUM(consumo) FROM servicios_basicos WHERE periodo BETWEEN ? AND ? AND id_sucursal IN ({ph}) AND unidad=\'kWh\' GROUP BY periodo', pm):
             if m in base:
                 base[m]["kwh"] = k or 0
@@ -163,7 +167,9 @@ def medidas(conn: sqlite3.Connection, meses: list[str], scope: list[int]) -> dic
         if r[0] in base:
             plazo = {"Alta": 1, "Media": 2, "Baja": 3}.get(r[1], 3)
             try:
-                dias = (date.fromisoformat(r[3][:10]) - date.fromisoformat(r[2][:10])).days
+                a = date.fromisoformat(r[2][:10])
+                b = date.fromisoformat(r[3][:10])
+                dias = habiles_entre(a, b)
                 base[r[0]]["sla_n"] += 1
                 if dias <= plazo:
                     base[r[0]]["sla_ok"] += 1
@@ -179,33 +185,40 @@ def medidas(conn: sqlite3.Connection, meses: list[str], scope: list[int]) -> dic
 
 
 def foto(conn: sqlite3.Connection, ref: str, scope: list[int]) -> dict:
-    """Foto a fecha de referencia (cierre): cartera, equipos, empleados, backlog."""
+    """Foto a fecha de referencia (cierre): cartera, equipos, empleados, backlog.
+    Cartera por cobrar al cierre = emitida y no pagada al cierre (Pendiente +
+    Vencida por fechas, sin mirar el estado de hoy). Vencida al cierre = por
+    cobrar con vencimiento anterior al cierre."""
     ph, par = _in(scope) if scope else ("0", [])
     vacio = dict(cartera=0.0, vencida=0.0, b0=0.0, b1=0.0, b2=0.0, b3=0.0, emitidas=0,
                  eq_total=0, eq_venc=0, eq_prox=0, emp_act=0, nomina=0.0, bajo_sbu=0,
                  backlog_q=0, backlog_ev=0)
     if not scope:
         return vacio
-    cart = venc = b0 = b1 = b2 = b3 = 0.0
+    cierre = ref[:10]
+    cart = vencida = b0 = b1 = b2 = b3 = 0.0
     nfac = 0
-    for estado, total, vencimiento, emision in conn.execute(
-            f'SELECT estado, total, fecha_vencimiento, fecha_emision FROM facturacion_clientes WHERE id_sucursal IN ({ph}) AND fecha_emision<=?', par + [ref]):
+    for total, vencimiento, emision, pago in conn.execute(
+            f'SELECT total, fecha_vencimiento, fecha_emision, fecha_pago FROM facturacion_clientes WHERE id_sucursal IN ({ph}) AND fecha_emision<=?', par + [ref]):
         nfac += 1
-        if estado == "Vencida" or (estado == "Pendiente" and vencimiento and vencimiento < ref[:10]):
-            cart += total or 0
-            try:
-                mora = max(0, (date.fromisoformat(ref[:10]) - date.fromisoformat(vencimiento[:10])).days)
-            except (ValueError, TypeError):
-                mora = 0
-            if mora <= 30:
-                b0 += total or 0
-            elif mora <= 60:
-                b1 += total or 0
-            elif mora <= 90:
-                b2 += total or 0
-            else:
-                b3 += total or 0
-    venc2 = conn.execute(f'SELECT COALESCE(SUM(total),0) FROM facturacion_clientes WHERE id_sucursal IN ({ph}) AND estado=\'Vencida\' AND fecha_emision<=?', par + [ref]).fetchone()[0]
+        pago = (pago or "")[:10]
+        if pago and pago <= cierre:
+            continue  # ya cobrada al cierre (aunque hoy figure pagada o vencida)
+        cart += total or 0
+        try:
+            mora = max(0, (date.fromisoformat(cierre) - date.fromisoformat((vencimiento or "")[:10])).days)
+        except (ValueError, TypeError):
+            mora = 0
+        if vencimiento and vencimiento[:10] < cierre:
+            vencida += total or 0
+        if mora <= 30:
+            b0 += total or 0
+        elif mora <= 60:
+            b1 += total or 0
+        elif mora <= 90:
+            b2 += total or 0
+        else:
+            b3 += total or 0
     eq = conn.execute(f'SELECT fecha_compra, vida_util_meses, proximo_mantenimiento, costo_compra FROM inventario_equipos WHERE id_sucursal IN ({ph})', par).fetchall()
     ev = evp = 0
     vhist = vdep = vlib = 0.0
@@ -234,7 +247,7 @@ def foto(conn: sqlite3.Connection, ref: str, scope: list[int]) -> dict:
     bajo = sum(1 for sal, tc in emp if sal is not None and sal < (umbral if tc == "Tiempo completo" else umbral / 2))
     bq = conn.execute(f"SELECT COUNT(*) FROM quejas_reclamos WHERE id_sucursal IN ({ph}) AND estado IN ('Recibido','En proceso')", par).fetchone()[0]
     be = conn.execute(f"SELECT COUNT(*) FROM eventos_mantenimiento WHERE id_sucursal IN ({ph}) AND estado<>'Resuelto'", par).fetchone()[0]
-    return dict(cartera=cart, vencida=venc2, b0=b0, b1=b1, b2=b2, b3=b3, emitidas=nfac,
+    return dict(cartera=cart, vencida=vencida, b0=b0, b1=b1, b2=b2, b3=b3, emitidas=nfac,
                 eq_total=len(eq), eq_venc=ev, eq_prox=evp, eq_valor=round(vhist, 2), eq_dep=round(vdep, 2),
                 eq_libros=round(vlib, 2), emp_act=len(emp),
                 nomina=sum(e[0] or 0 for e in emp), bajo_sbu=bajo, backlog_q=bq, backlog_ev=be)
@@ -282,9 +295,9 @@ DEFINICIONES: list[dict] = [
     {"id": "puntualidad_pct", "cat": [], "es": "Puntualidad % (presentes sin tardanza / presentes + tardanzas)", "en": "Punctuality %", "formula": "Presente con <=5 min / (Presente + Tardanza) x 100. Manual de RR.HH.: > 95%.", "fuente": "asistencia_personal", "unidad": "%"},
     {"id": "ingreso_por_empleado", "cat": [10], "es": "Ingreso por empleado", "en": "Revenue per employee", "formula": "Ingresos / empleados_activos", "fuente": "facturacion + empleados", "unidad": "USD"},
     {"id": "costo_por_servicio", "cat": [24], "es": "Costo por servicio prestado", "en": "Cost per service", "formula": "Gastos_totales / SUM(cantidad)", "fuente": "5 tablas", "unidad": "USD"},
-    {"id": "cuentas_por_cobrar_total", "cat": [11], "es": "Cartera por cobrar (Vencida o Pendiente vencida al cierre)", "en": "Accounts receivable", "formula": "SUM(total) WHERE estado='Vencida' o Pendiente vencida", "fuente": "facturacion_clientes", "unidad": "USD"},
+    {"id": "cuentas_por_cobrar_total", "cat": [11], "es": "Cartera por cobrar al cierre (emitida y no pagada: Pendiente + Vencida por fechas)", "en": "Accounts receivable at close (issued and unpaid)", "formula": "SUM(total) WHERE emision<=cierre AND (pago IS NULL OR pago>cierre)", "fuente": "facturacion_clientes", "unidad": "USD"},
     {"id": "dias_cobro_promedio", "cat": [14], "es": "Dias promedio de cobro (pagadas; no es DSO contable)", "en": "Average collection days", "formula": "AVG(dias_cobro)", "fuente": "facturacion_clientes", "unidad": "dias"},
-    {"id": "tasa_morosidad_pct", "cat": [13], "es": "Mora: cartera vencida / facturado acumulado x 100", "en": "Delinquency rate", "formula": "Vencida / SUM(total) x 100", "fuente": "facturacion_clientes", "unidad": "%"},
+    {"id": "tasa_morosidad_pct", "cat": [13], "es": "Mora: cartera vencida al cierre / facturado acumulado x 100 (misma regla de vencida que cartera)", "en": "Delinquency rate (same past-due rule as receivables)", "formula": "Vencida_al_cierre / SUM(total) x 100", "fuente": "facturacion_clientes", "unidad": "%"},
     {"id": "ticket_promedio", "cat": [6], "es": "Ticket promedio", "en": "Average ticket", "formula": "Ingresos / facturas", "fuente": "facturacion_clientes", "unidad": "USD"},
     {"id": "top_clientes_pct", "cat": [58], "es": "Concentracion top 5 clientes", "en": "Top-5 customer concentration", "formula": "Top5 subtotal / ingresos x 100", "fuente": "facturacion_clientes", "unidad": "%"},
     {"id": "top_proveedores_pct", "cat": [110], "es": "Concentracion top 3 proveedores", "en": "Top-3 supplier concentration", "formula": "Top3 monto / compras x 100", "fuente": "compras_insumos", "unidad": "%"},
@@ -303,7 +316,7 @@ DEFINICIONES: list[dict] = [
     {"id": "tasa_cobro_pct", "cat": [15], "es": "% facturas pagadas", "en": "% invoices paid", "formula": "Pagadas / total x 100", "fuente": "facturacion_clientes", "unidad": "%"},
     {"id": "ratio_nomina_ingresos_pct", "cat": [22], "es": "Nomina / ingresos %", "en": "Payroll to revenue %", "formula": "Nomina / ingresos x 100", "fuente": "empleados + facturacion", "unidad": "%"},
     {"id": "intensidad_energetica", "cat": [82], "es": "Intensidad energetica (kWh por empleado)", "en": "Energy intensity", "formula": "SUM(kWh) / empleados_activos", "fuente": "servicios_basicos + empleados", "unidad": "kWh/emp"},
-    {"id": "cumplimiento_sla_pct", "cat": [47], "es": "% reclamos dentro del plazo del manual (Alta 1, Media 2, Baja 3 dias; aproximado en dias corridos)", "en": "% complaints within SLA", "formula": "Dentro de plazo / resueltos x 100", "fuente": "quejas + manual", "unidad": "%"},
+    {"id": "cumplimiento_sla_pct", "cat": [47], "es": "% reclamos dentro del plazo del manual (Alta 1, Media 2, Baja 3 dias habiles)", "en": "% complaints within SLA (business days)", "formula": "Dentro de plazo / resueltos x 100", "fuente": "quejas + manual", "unidad": "%"},
     {"id": "empleados_bajo_sbu", "cat": [155], "es": "Empleados bajo el SBU del ano (medio tiempo: mitad)", "en": "Employees below minimum wage", "formula": "COUNT(salario < SBU) con SBU de ecuador.json", "fuente": "empleados + ecuador.json", "unidad": "personas"},
     {"id": "cumplimiento_salario_pct", "cat": [155], "es": "% empleados con salario >= SBU del ano (medio tiempo: >= SBU/2)", "en": "% employees at or above minimum wage", "formula": "Cumplen / activos x 100 con SBU de ecuador.json", "fuente": "empleados + ecuador.json", "unidad": "%"},    {"id": "iva_correcto_pct", "cat": [156], "es": "% facturas con IVA de iva.json segun fecha_emision", "en": "% invoices with correct VAT", "formula": "Correctas / total x 100", "fuente": "facturacion + iva.json", "unidad": "%"},
 ]
@@ -316,41 +329,45 @@ def _agrega(nombre: str, base: dict[str, dict], foto_ref: dict, habiles: int, co
     comp = tot("comp")
     nom = foto_ref["nomina"] * max(1, len(base)) if base else 0.0
     gastos = gsb + gmt + gin + comp + nom
+    # hay_datos: alguna fila en el periodo (cualquier tabla). Sin filas todo es
+    # null, aunque la nomina o el calendario existan: no se inventan datos.
+    hay_datos = any(tot(k) for k in ("nfac", "com_n", "ev_n", "q_n", "sb_n", "trab",
+                                     "prog", "punt_base", "dias_n", "res_n"))
     if nombre == "ingresos_subtotal":
-        return round(ing, 2) or None
+        return round(ing, 2) if tot("nfac") else None
     if nombre == "iva_recaudado":
-        return round(tot("iva"), 2) or None
+        return round(tot("iva"), 2) if tot("nfac") else None
     if nombre == "facturas_emitidas":
         return tot("nfac") or None
     if nombre == "facturas_pagadas":
-        return tot("npag_em") or None
+        return tot("npag_em") if tot("nfac") else None
     if nombre == "facturas_vencidas":
-        return tot("nvenc") or None
+        return tot("nvenc") if tot("nfac") else None
     if nombre == "tardanzas":
-        return tot("tard") or None
+        return tot("tard") if tot("punt_base") else None
     if nombre == "servicios_prestados":
-        return tot("cant") or None
+        return tot("cant") if tot("nfac") else None
     if nombre == "gastos_servicios_basicos":
-        return round(gsb, 2) or None
+        return round(gsb, 2) if tot("sb_n") else None
     if nombre == "gastos_mantenimiento":
-        return round(gmt, 2) or None
+        return round(gmt, 2) if tot("ev_n") else None
     if nombre == "gastos_insumos":
-        return round(gin, 2) or None
+        return round(gin, 2) if tot("com_n") else None
     if nombre == "gastos_nomina":
-        return round(nom, 2) or None
+        return None if not hay_datos else round(nom, 2)
     if nombre == "compensaciones_clientes":
-        return round(comp, 2) or None
+        return round(comp, 2) if tot("q_n") else None
     if nombre == "gastos_totales":
-        return round(gastos, 2) or None
+        return round(gastos, 2) if hay_datos else None
     if nombre == "utilidad_operativa":
-        return round(ing - gastos, 2) if (ing or gastos) else None
+        return round(ing - gastos, 2) if hay_datos else None
     if nombre == "margen_operativo_pct":
         return round(100 * (ing - gastos) / ing, 2) if ing else None
     if nombre == "horas_parado":
-        return round(tot("ev_horas"), 2) or None
+        return round(tot("ev_horas"), 2) if tot("ev_n") else None
     if nombre == "disponibilidad_pct":
         hab = habiles or 0
-        return round(100 * (hab - tot("ev_horas")) / hab, 2) if hab else None
+        return round(100 * (hab - tot("ev_horas")) / hab, 2) if hab and hay_datos else None
     if nombre == "eventos_mantenimiento":
         return tot("ev_n") or None
     if nombre == "reclamos_recibidos":
@@ -361,15 +378,15 @@ def _agrega(nombre: str, base: dict[str, dict], foto_ref: dict, habiles: int, co
     if nombre == "empleados_activos":
         return foto_ref["emp_act"] or None
     if nombre == "horas_trabajadas":
-        return round(tot("trab"), 2) or None
+        return round(tot("trab"), 2) if tot("punt_base") else None
     if nombre == "horas_extra":
-        return round(tot("extra"), 2) or None
+        return round(tot("extra"), 2) if tot("punt_base") else None
     if nombre == "ingreso_por_empleado":
-        return round(ing / foto_ref["emp_act"], 2) if ing and foto_ref["emp_act"] else None
+        return round(ing / foto_ref["emp_act"], 2) if foto_ref["emp_act"] else None
     if nombre == "costo_por_servicio":
-        return round(gastos / tot("cant"), 2) if gastos and tot("cant") else None
+        return round(gastos / tot("cant"), 2) if tot("cant") else None
     if nombre == "cuentas_por_cobrar_total":
-        return round(foto_ref["cartera"], 2) or None
+        return round(foto_ref["cartera"], 2) if foto_ref["emitidas"] else None
     if nombre == "dias_cobro_promedio":
         return round(tot("dias_sum") / tot("dias_n"), 2) if tot("dias_n") else None
     if nombre == "tasa_morosidad_pct":
@@ -377,7 +394,7 @@ def _agrega(nombre: str, base: dict[str, dict], foto_ref: dict, habiles: int, co
         tot_fac = conn.execute(f"SELECT COALESCE(SUM(total),0) FROM facturacion_clientes WHERE id_sucursal IN ({ph})", scope or [0]).fetchone()[0] if conn is not None and scope else 0
         return round(100 * foto_ref["vencida"] / tot_fac, 2) if tot_fac else None
     if nombre == "ticket_promedio":
-        return round(ing / tot("nfac"), 2) if ing and tot("nfac") else None
+        return round(ing / tot("nfac"), 2) if tot("nfac") else None
     if nombre == "mtbf_horas":
         return round(habiles / tot("ev_n"), 1) if habiles and tot("ev_n") else None
     if nombre == "mttr_horas":
@@ -385,18 +402,18 @@ def _agrega(nombre: str, base: dict[str, dict], foto_ref: dict, habiles: int, co
     if nombre == "costo_mant_por_hora":
         return round(gmt / tot("ev_horas"), 2) if gmt and tot("ev_horas") else None
     if nombre == "equipos_vencidos":
-        return foto_ref["eq_venc"] or None
+        return foto_ref["eq_venc"] if foto_ref["eq_total"] else None
     if nombre == "costo_historico":
-        return foto_ref["eq_valor"] or None
+        return foto_ref["eq_valor"] if foto_ref["eq_total"] else None
     if nombre == "depreciacion_mensual":
-        return round(foto_ref["eq_dep"], 2) or None
+        return round(foto_ref["eq_dep"], 2) if foto_ref["eq_total"] else None
     if nombre == "valor_libros":
-        return round(foto_ref["eq_libros"], 2) or None
+        return round(foto_ref["eq_libros"], 2) if foto_ref["eq_total"] else None
     if nombre == "equipos_fuera_vida_pct":
         t = foto_ref["eq_total"]
         return round(100 * foto_ref["eq_venc"] / t, 1) if t else None
     if nombre == "mantenimientos_proximos_30d":
-        return foto_ref["eq_prox"] or None
+        return foto_ref["eq_prox"] if foto_ref["eq_total"] else None
     if nombre == "tasa_resolucion_pct":
         return round(100 * tot("res_n") / tot("q_n"), 1) if tot("q_n") else None
     if nombre == "tiempo_medio_resolucion":
@@ -414,7 +431,7 @@ def _agrega(nombre: str, base: dict[str, dict], foto_ref: dict, habiles: int, co
     if nombre == "cumplimiento_sla_pct":
         return round(100 * tot("sla_ok") / tot("sla_n"), 1) if tot("sla_n") else None
     if nombre == "empleados_bajo_sbu":
-        return foto_ref["bajo_sbu"] or None
+        return foto_ref["bajo_sbu"] if foto_ref["emp_act"] else None
     if nombre == "cumplimiento_salario_pct":
         t = foto_ref["emp_act"]
         return round(100 * (t - foto_ref["bajo_sbu"]) / t, 1) if t else None
