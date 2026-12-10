@@ -1,5 +1,6 @@
 """Acceso: claves con scrypt, TOTP con la libreria estandar y codigos de recupero."""
 import base64
+import binascii
 import hashlib
 import hmac
 import json
@@ -63,7 +64,12 @@ def codigo_totp(secreto_b32: str, momento: int | None = None, digitos: int = 6, 
     """Codigo TOTP segun RFC 6238 (SHA1). momento en segundos desde epoch."""
     if momento is None:
         momento = int(time.time())
-    clave = base64.b32decode(secreto_b32.upper())
+    if digitos not in (6, 8):
+        raise ValueError("digitos debe ser 6 u 8")
+    try:
+        clave = base64.b32decode(secreto_b32.upper())
+    except (binascii.Error, ValueError) as e:
+        raise ValueError("secreto TOTP invalido") from e
     contador = int(momento // paso)
     msg = struct.pack(">Q", contador)
     mac = hmac.new(clave, msg, hashlib.sha1).digest()
@@ -76,8 +82,14 @@ def verifica_totp(secreto_b32: str, codigo: str, momento: int | None = None, ven
     """Acepta el paso actual y los vecinos por reloj desviado."""
     if momento is None:
         momento = int(time.time())
+    digitos = len((codigo or "").strip())
+    if digitos not in (6, 8):
+        return False
     for d in range(-ventana, ventana + 1):
-        esperado = codigo_totp(secreto_b32, momento + d * 30, len(codigo.strip()))
+        try:
+            esperado = codigo_totp(secreto_b32, momento + d * 30, digitos)
+        except ValueError:
+            return False
         if hmac.compare_digest(esperado, codigo.strip()):
             return True
     return False
