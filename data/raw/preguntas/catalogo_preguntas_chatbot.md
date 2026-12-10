@@ -102,7 +102,7 @@ Cada pregunta incluye:
     - Tipo: Análisis multi-tabla
 
 20. ¿Qué sucursales activas no tienen guardianía contratada?
-    - Fuente: `sucursales` + `simulacion_servicios_basicos`
+    - Fuente: `sucursales` + `servicios_basicos`
     - Tipo: Análisis multi-tabla
 
 ---
@@ -222,99 +222,99 @@ Cada pregunta incluye:
 ### Nivel Básico 🟢
 
 46. ¿Cuánto pagamos de luz en total?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Agregación (SUM)
 
 47. ¿Cuánto gastamos en agua este mes?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Agregación con filtro
 
 48. ¿Cuántas líneas celulares tiene Quito Norte?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Consulta simple
 
 49. ¿Cuánto cuesta la guardianía en Manta?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Consulta simple
 
 50. ¿Hay facturas de servicios básicos pendientes de pago?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Consulta con filtro
 
 51. ¿Cuánto pagamos de internet en 2025?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Agregación con filtro
 
 52. ¿Qué servicios básicos consume la empresa?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Consulta DISTINCT
 
 53. ¿Cuál fue el consumo de agua de Cuenca en junio 2024?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Consulta simple
 
 54. ¿Cuántas facturas de servicios básicos están canceladas?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Agregación con filtro
 
 55. ¿Cuánto gastamos en telefonía fija en total?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Agregación
 
 ### Nivel Intermedio 🟡
 
 56. ¿Cuál sucursal gasta más en luz?
-    - Fuente: `simulacion_servicios_basicos` + `sucursales`
+    - Fuente: `servicios_basicos` + `sucursales`
     - Tipo: Agregación con JOIN
 
 57. ¿Cuál sucursal gasta más en guardianía?
-    - Fuente: `simulacion_servicios_basicos` + `sucursales`
+    - Fuente: `servicios_basicos` + `sucursales`
     - Tipo: Agregación con JOIN
 
 58. ¿Cuánto aumentó el precio del agua de 2022 a 2026?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Análisis temporal
 
 59. ¿Cómo evolucionó el gasto de luz por año?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Serie temporal
 
 60. ¿Cuál fue el mes con mayor gasto en servicios básicos?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Agregación temporal
 
 61. ¿Cuál es el gasto promedio mensual por sucursal?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Agregación
 
 62. ¿Qué servicio básico representa el mayor porcentaje del gasto?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Análisis de composición
 
 63. ¿Qué sucursal tiene mayor consumo de electricidad por empleado?
-    - Fuente: `simulacion_servicios_basicos` + `empleados`
+    - Fuente: `servicios_basicos` + `empleados`
     - Tipo: Análisis de eficiencia
 
 64. ¿Cuánto gastamos en servicios básicos vs ingresos?
-    - Fuente: `simulacion_servicios_basicos` + `facturacion_clientes`
+    - Fuente: `servicios_basicos` + `facturacion_clientes`
     - Tipo: Análisis financiero
 
 65. ¿Hay algún mes con consumo anormal de agua?
-    - Fuente: `simulacion_servicios_basicos` + `eventos_mantenimiento`
+    - Fuente: `servicios_basicos` + `eventos_mantenimiento`
     - Tipo: Detección de anomalías
 
 ### Nivel Avanzado 🔴
 
 66. ¿Qué sucursal es más eficiente energéticamente?
-    - Fuente: `simulacion_servicios_basicos` + `empleados` + `inventario_equipos`
+    - Fuente: `servicios_basicos` + `empleados` + `inventario_equipos`
     - Tipo: Análisis multi-tabla
 
 67. ¿Cuánto ahorraríamos si cambiamos todas las luminarias a LED?
-    - Fuente: `simulacion_servicios_basicos` + `eventos_mantenimiento`
+    - Fuente: `servicios_basicos` + `eventos_mantenimiento`
     - Tipo: Análisis de proyección
 
 68. ¿Hay correlación entre fugas de tubería y aumento de consumo de agua?
-    - Fuente: `simulacion_servicios_basicos` + `eventos_mantenimiento`
+    - Fuente: `servicios_basicos` + `eventos_mantenimiento`
     - Tipo: Análisis de correlación
 
 69. ¿Cuánto hemos perdido financieramente por horas parado?
@@ -322,11 +322,11 @@ Cada pregunta incluye:
     - Tipo: Análisis de impacto
 
 69. ¿Cuál es proyección de gasto en servicios básicos para 2027?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Análisis predictivo
 
 70. ¿Qué pasaría si renegociamos el contrato de internet con 10% de descuento?
-    - Fuente: `simulacion_servicios_basicos`
+    - Fuente: `servicios_basicos`
     - Tipo: Simulación de escenario
 
 ---
@@ -996,7 +996,7 @@ Cada pregunta incluye:
 ### Nivel Avanzado 🔴
 
 221. ¿Cuál sucursal es más rentable?
-     - Fuente: `facturacion_clientes` + `simulacion_servicios_basicos` + `eventos_mantenimiento` + `compras_insumos` + `empleados`
+     - Fuente: `facturacion_clientes` + `servicios_basicos` + `eventos_mantenimiento` + `compras_insumos` + `empleados`
      - Tipo: Análisis multi-tabla
 
 222. ¿Cuál es la utilidad operativa por sucursal?
@@ -1150,7 +1150,7 @@ Cada pregunta incluye:
      - Tipo: Análisis híbrido SQL + RAG
 
 257. ¿Qué establece el manual sobre consumo anormal de agua y qué dicen los datos reales?
-     - Fuente: `01_manual_operaciones.md` + `simulacion_servicios_basicos` + `eventos_mantenimiento`
+     - Fuente: `01_manual_operaciones.md` + `servicios_basicos` + `eventos_mantenimiento`
      - Tipo: Análisis híbrido SQL + RAG
 
 258. ¿Cuál es el procedimiento de respaldo y cuántos backup hemos fallado según registros?
