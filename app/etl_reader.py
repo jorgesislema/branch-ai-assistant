@@ -209,6 +209,9 @@ def read_upload(filename: str, content: bytes, table: str | None = None) -> tupl
             else:
                 fija, aviso = _reparar(detectada, headers, cruda, num)
                 if fija is None:
+                    errores.append(issue(num, "", "", "FILA_DESCARTADA",
+                                          f"fila con {len(cruda)} columnas no reparable (se esperaban {len(headers)})",
+                                          "error"))
                     continue
                 cruda = fija
                 if aviso is not None:
