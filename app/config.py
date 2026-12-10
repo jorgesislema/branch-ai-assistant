@@ -4,7 +4,7 @@ Ningun secreto va en el codigo. Ver .env.example.
 """
 from pathlib import Path
 
-from pydantic import Field
+from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -58,6 +58,30 @@ class Settings(BaseSettings):
 
     # Retencion (dias)
     audit_retention_days: int = Field(default=730, ge=30)
+
+    @field_validator("ai_base_url")
+    @classmethod
+    def _https_si_habilitado(cls, v: str) -> str:
+        v = (v or "").strip()
+        if not v:
+            return v
+        low = v.lower()
+        # http solo para pruebas/localhost; en red real la clave iria en claro.
+        if low.startswith("http://127.0.0.1") or low.startswith("http://localhost"):
+            return v
+        if not low.startswith("https://"):
+            raise ValueError("AI_BASE_URL debe empezar con https:// (la clave viajaria en claro con http://)")
+        return v
+
+    @field_validator("upload_dir", "report_dir", "powerbi_export_dir", "db_path")
+    @classmethod
+    def _dentro_del_proyecto(cls, v: Path) -> Path:
+        p = Path(v)
+        if p.is_absolute():
+            p = p.resolve()
+            if ROOT.resolve() not in p.parents and p != ROOT.resolve():
+                raise ValueError(f"ruta fuera del proyecto: {v}")
+        return v
 
 
 settings = Settings()
