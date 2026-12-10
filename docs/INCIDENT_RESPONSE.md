@@ -1,6 +1,6 @@
 # Respuesta a incidentes de seguridad
 
-Versión 0.1 · 2026-12-03 · Responsable: Administrador del sistema
+Versión 0.2 · 2026-12-04 · Responsable: Administrador del sistema
 
 Alineado con la función "Responder" y "Recuperar" de NIST CSF 2.0 y con ISO/IEC 27001:2022.
 
@@ -30,7 +30,7 @@ Cualquier hecho que ponga en riesgo los datos o el programa. Ejemplos:
 2. **Contener.** Desactivar la cuenta afectada. Si hace falta, detener el programa. Apagar la IA si está involucrada.
 3. **Guardar evidencia.** Copiar la bitácora y el resultado de `/api/audit/verify` antes de tocar nada.
 4. **Eliminar la causa.** Cambiar claves y cerrar el acceso usado.
-5. **Recuperar.** Restaurar desde la última copia sana y comprobar los conteos. Las herramientas de copia están **planeadas** (Tarea 22C, `docs/BACKUP_RESTORE.md`).
+5. **Recuperar.** Restaurar desde la última copia sana y comprobar los conteos. Las herramientas existen: `tools/backup.py`, `tools/restore.py` y `docs/BACKUP_RESTORE.md`. Estado: **Hecho** — `tests/test_backup.py::test_respaldo_y_restauracion_conteos`.
 6. **Aprender.** Escribir qué pasó y qué control se agrega, en menos de 2 semanas.
 
 ## 4. Quién avisa a quién
@@ -55,3 +55,9 @@ Cualquier hecho que ponga en riesgo los datos o el programa. Ejemplos:
 | ¿Hubo datos personales? ¿Se avisó a la Superintendencia? | |
 | Causa | |
 | Mejora acordada y responsable | |
+
+## Cambios de esta versión
+
+| Fecha | Cambio |
+| --- | --- |
+| 2026-12-04 | Versión 0.2: recuperación con herramientas reales (`tools/backup.py`, `tools/restore.py`, `docs/BACKUP_RESTORE.md`) y prueba; el resto del procedimiento sin cambios. |
