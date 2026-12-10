@@ -4,80 +4,93 @@
     "mejor": "alto",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "iva_recaudado": {
     "mejor": "info",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "estable"
   },
   "facturas_emitidas": {
     "mejor": "alto",
     "unidad": "facturas",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "facturas_pagadas": {
     "mejor": "alto",
     "unidad": "facturas",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "facturas_vencidas": {
     "mejor": "bajo",
     "unidad": "facturas",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "servicios_prestados": {
     "mejor": "alto",
     "unidad": "unidades",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "gastos_servicios_basicos": {
     "mejor": "bajo",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "gastos_mantenimiento": {
     "mejor": "bajo",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "gastos_insumos": {
     "mejor": "bajo",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "gastos_nomina": {
     "mejor": "info",
     "unidad": "USD",
     "meta": null,
-    "manual": "Estimacion con salario_base de activos; no hay tabla de nomina"
+    "manual": "Estimacion con salario_base de activos; no hay tabla de nomina",
+    "mejor_si": "estable"
   },
   "compensaciones_clientes": {
     "mejor": "bajo",
     "unidad": "USD",
     "meta": "menos de 2% de los ingresos",
-    "manual": "Manual de Atencion al Cliente: compensaciones < 2% de los ingresos"
+    "manual": "Manual de Atencion al Cliente: compensaciones < 2% de los ingresos",
+    "mejor_si": "baja"
   },
   "gastos_totales": {
     "mejor": "bajo",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "utilidad_operativa": {
     "mejor": "alto",
     "unidad": "USD",
     "verde_min": 0,
     "meta": 0,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "margen_operativo_pct": {
     "mejor": "alto",
@@ -85,7 +98,8 @@
     "verde_min": 0,
     "amarillo_min": -10,
     "meta": 0,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "horas_parado": {
     "mejor": "bajo",
@@ -93,7 +107,8 @@
     "verde_max": 10,
     "amarillo_max": 30,
     "meta": "menos de 10 por sucursal al ano",
-    "manual": "Manual de Mantenimiento: horas paradas < 10 por sucursal al ano"
+    "manual": "Manual de Mantenimiento: horas paradas < 10 por sucursal al ano",
+    "mejor_si": "baja"
   },
   "disponibilidad_pct": {
     "mejor": "alto",
@@ -101,19 +116,22 @@
     "verde_min": 99,
     "amarillo_min": 95,
     "meta": 99,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "eventos_mantenimiento": {
     "mejor": "bajo",
     "unidad": "eventos",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "reclamos_recibidos": {
     "mejor": "bajo",
     "unidad": "reclamos",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "satisfaccion_promedio": {
     "mejor": "alto",
@@ -121,25 +139,29 @@
     "verde_min": 4,
     "amarillo_min": 3,
     "meta": 4,
-    "manual": "Ignora 0 (sin calificar). Manual de Atencion al Cliente"
+    "manual": "Ignora 0 (sin calificar). Manual de Atencion al Cliente",
+    "mejor_si": "sube"
   },
   "empleados_activos": {
     "mejor": "info",
     "unidad": "personas",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "estable"
   },
   "horas_trabajadas": {
     "mejor": "info",
     "unidad": "h",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "estable"
   },
   "horas_extra": {
     "mejor": "bajo",
     "unidad": "h",
     "meta": "menos de 5% de la nomina",
-    "manual": "Manual de RR.HH.: horas extra < 5% de la nomina"
+    "manual": "Manual de RR.HH.: horas extra < 5% de la nomina",
+    "mejor_si": "baja"
   },
   "ausentismo_pct": {
     "mejor": "bajo",
@@ -147,7 +169,8 @@
     "verde_max": 3,
     "amarillo_max": 5,
     "meta": 3,
-    "manual": "Manual de RR.HH.: ausentismo < 3%"
+    "manual": "Manual de RR.HH.: ausentismo < 3%",
+    "mejor_si": "baja"
   },
   "puntualidad_pct": {
     "mejor": "alto",
@@ -155,31 +178,36 @@
     "verde_min": 95,
     "amarillo_min": 90,
     "meta": 95,
-    "manual": "Manual de RR.HH.: puntualidad > 95%"
+    "manual": "Manual de RR.HH.: puntualidad > 95%",
+    "mejor_si": "sube"
   },
   "ingreso_por_empleado": {
     "mejor": "alto",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "costo_por_servicio": {
     "mejor": "bajo",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "cuentas_por_cobrar_total": {
     "mejor": "bajo",
     "unidad": "USD",
     "meta": null,
-    "manual": "Vencida, o Pendiente con vencimiento anterior al cierre"
+    "manual": "Vencida, o Pendiente con vencimiento anterior al cierre",
+    "mejor_si": "baja"
   },
   "dias_cobro_promedio": {
     "mejor": "bajo",
     "unidad": "dias",
     "meta": null,
-    "manual": "Promedio de dias_cobro en pagadas; no es el DSO contable"
+    "manual": "Promedio de dias_cobro en pagadas; no es el DSO contable",
+    "mejor_si": "baja"
   },
   "tasa_morosidad_pct": {
     "mejor": "bajo",
@@ -187,43 +215,50 @@
     "verde_max": 5,
     "amarillo_max": 15,
     "meta": 5,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "ticket_promedio": {
     "mejor": "alto",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "top_clientes_pct": {
     "mejor": "info",
     "unidad": "%",
     "meta": null,
-    "manual": "Concentracion top 5 clientes"
+    "manual": "Concentracion top 5 clientes",
+    "mejor_si": "estable"
   },
   "top_proveedores_pct": {
     "mejor": "info",
     "unidad": "%",
     "meta": null,
-    "manual": "Concentracion top 3 proveedores"
+    "manual": "Concentracion top 3 proveedores",
+    "mejor_si": "estable"
   },
   "mtbf_horas": {
     "mejor": "alto",
     "unidad": "h",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "mttr_horas": {
     "mejor": "bajo",
     "unidad": "h",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "costo_mant_por_hora": {
     "mejor": "bajo",
     "unidad": "USD/h",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "equipos_vencidos": {
     "mejor": "bajo",
@@ -231,7 +266,8 @@
     "verde_max": 0,
     "amarillo_max": 5,
     "meta": 0,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "equipos_fuera_vida_pct": {
     "mejor": "bajo",
@@ -239,13 +275,15 @@
     "verde_max": 5,
     "amarillo_max": 15,
     "meta": 0,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "mantenimientos_proximos_30d": {
     "mejor": "info",
     "unidad": "equipos",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "estable"
   },
   "tasa_resolucion_pct": {
     "mejor": "alto",
@@ -253,7 +291,8 @@
     "verde_min": 90,
     "amarillo_min": 70,
     "meta": 90,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "tiempo_medio_resolucion": {
     "mejor": "bajo",
@@ -261,13 +300,15 @@
     "verde_max": 2,
     "amarillo_max": 5,
     "meta": 2,
-    "manual": "Manual de Atencion al Cliente: tiempo medio de resolucion < 2 dias"
+    "manual": "Manual de Atencion al Cliente: tiempo medio de resolucion < 2 dias",
+    "mejor_si": "baja"
   },
   "costo_hora_extra": {
     "mejor": "bajo",
     "unidad": "USD",
     "meta": null,
-    "manual": "Estimacion: horas_extra x salario/240 x recargo (ecuador.json)"
+    "manual": "Estimacion: horas_extra x salario/240 x recargo (ecuador.json)",
+    "mejor_si": "baja"
   },
   "backlog_reclamos": {
     "mejor": "bajo",
@@ -275,7 +316,8 @@
     "verde_max": 0,
     "amarillo_max": 5,
     "meta": 0,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "backlog_eventos": {
     "mejor": "bajo",
@@ -283,13 +325,15 @@
     "verde_max": 0,
     "amarillo_max": 3,
     "meta": 0,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "clientes_activos": {
     "mejor": "alto",
     "unidad": "clientes",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "tasa_cobro_pct": {
     "mejor": "alto",
@@ -297,19 +341,22 @@
     "verde_min": 90,
     "amarillo_min": 70,
     "meta": 90,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "sube"
   },
   "ratio_nomina_ingresos_pct": {
     "mejor": "bajo",
     "unidad": "%",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "intensidad_energetica": {
     "mejor": "bajo",
     "unidad": "kWh/emp",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "baja"
   },
   "cumplimiento_sla_pct": {
     "mejor": "alto",
@@ -317,7 +364,8 @@
     "verde_min": 95,
     "amarillo_min": 80,
     "meta": 95,
-    "manual": "Plazos del Manual de Atencion al Cliente (Alta 1, Media 2, Baja 3 dias; aproximado en dias corridos)"
+    "manual": "Plazos del Manual de Atencion al Cliente (Alta 1, Media 2, Baja 3 dias; aproximado en dias corridos)",
+    "mejor_si": "sube"
   },
   "empleados_bajo_sbu": {
     "mejor": "bajo",
@@ -325,7 +373,8 @@
     "verde_max": 0,
     "amarillo_max": 0,
     "meta": 0,
-    "manual": "SBU del ano (ecuador.json); medio tiempo cumple con la mitad"
+    "manual": "SBU del ano (ecuador.json); medio tiempo cumple con la mitad",
+    "mejor_si": "baja"
   },
   "cumplimiento_salario_pct": {
     "mejor": "alto",
@@ -333,7 +382,8 @@
     "verde_min": 100,
     "amarillo_min": 95,
     "meta": 100,
-    "manual": "Catalogo 155: % empleados con salario >= SBU"
+    "manual": "Catalogo 155: % empleados con salario >= SBU",
+    "mejor_si": "sube"
   },
   "iva_correcto_pct": {
     "mejor": "alto",
@@ -341,31 +391,36 @@
     "verde_min": 100,
     "amarillo_min": 95,
     "meta": 100,
-    "manual": "Tarifa general de iva.json segun fecha_emision"
+    "manual": "Tarifa general de iva.json segun fecha_emision",
+    "mejor_si": "sube"
   },
   "tardanzas": {
     "mejor": "bajo",
     "unidad": "jornadas",
     "meta": null,
-    "manual": "Manual de RR.HH.: tolerancia 5 minutos"
+    "manual": "Manual de RR.HH.: tolerancia 5 minutos",
+    "mejor_si": "baja"
   },
   "costo_historico": {
     "mejor": "info",
     "unidad": "USD",
     "meta": null,
-    "manual": ""
+    "manual": "",
+    "mejor_si": "estable"
   },
   "depreciacion_mensual": {
     "mejor": "info",
     "unidad": "USD",
     "meta": null,
-    "manual": "Lineal: costo / vida util"
+    "manual": "Lineal: costo / vida util",
+    "mejor_si": "estable"
   },
   "valor_libros": {
     "mejor": "info",
     "unidad": "USD",
     "meta": null,
-    "manual": "Lineal sin bajar de cero"
+    "manual": "Lineal sin bajar de cero",
+    "mejor_si": "estable"
   },
   "alertas": {
     "gasto_mant_suc2": {
@@ -408,12 +463,12 @@
         5
       ],
       "cond": ">",
-      "umbral": 2000,
+      "umbral": 13000,
       "tipo": "snapshot",
-      "mensaje": "Cartera vencida sobre 2000 USD",
+      "mensaje": "Cartera vencida sobre 13000 USD",
       "avisar": false,
       "avisa_a": [],
-      "porque": "La foto de cartera vencida pasa de 1955.00 (2027-08) a 2012.50 (2027-09). Umbral 2000: marca el salto de septiembre sin repetir en octubre-diciembre (solo transiciones). En datos reales equivale al salto documentado de 299 a 2875 sobre filas nuevas."
+      "porque": "La cartera vencida al cierre (por cobrar con vencimiento anterior al cierre) pasa de 11942.75 (2027-08) a 14518.75 (2027-09). Umbral 13000: marca el salto de septiembre sin repetir en octubre-diciembre (solo transiciones). En datos reales equivale al salto documentado de 299 a 2875 sobre filas nuevas."
     },
     "satisfaccion_baja_suc3": {
       "kpi": "satisfaccion_promedio",
