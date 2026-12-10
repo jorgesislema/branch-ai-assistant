@@ -12,7 +12,9 @@ El prompt del sistema no contiene secretos ni claves.
 """
 import hashlib
 import json
+import logging
 import re
+import threading
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -20,6 +22,8 @@ from pathlib import Path
 import httpx
 
 from app.config import settings
+
+log = logging.getLogger(__name__)
 
 AI_REGISTER_PATH = Path(__file__).resolve().parent.parent / "docs" / "ai_register.json"
 
@@ -62,21 +66,23 @@ _llamadas: dict[str, list[float]] = {}
 
 _CLIENTE: httpx.Client | None = None
 _CLIENTE_TIMEOUT: float | None = None
+_CLIENTE_LOCK = threading.Lock()
 
 
 def _cliente() -> httpx.Client:
     """Un solo cliente HTTP reutilizado: crear httpx.Client cuesta ~2s en
     Windows y antes se pagaba en cada llamada a la IA."""
     global _CLIENTE, _CLIENTE_TIMEOUT
-    if _CLIENTE is None or _CLIENTE_TIMEOUT != settings.ai_timeout_s:
-        try:
-            if _CLIENTE is not None:
-                _CLIENTE.close()
-        except Exception:
-            pass
-        _CLIENTE = httpx.Client(timeout=settings.ai_timeout_s)
-        _CLIENTE_TIMEOUT = settings.ai_timeout_s
-    return _CLIENTE
+    with _CLIENTE_LOCK:
+        if _CLIENTE is None or _CLIENTE_TIMEOUT != settings.ai_timeout_s:
+            try:
+                if _CLIENTE is not None:
+                    _CLIENTE.close()
+            except Exception as e:
+                log.debug("cierre cliente IA: %s", e)
+            _CLIENTE = httpx.Client(timeout=settings.ai_timeout_s)
+            _CLIENTE_TIMEOUT = settings.ai_timeout_s
+        return _CLIENTE
 
 
 def enmascara(texto: str) -> tuple[str, int]:
@@ -148,8 +154,19 @@ def _extrae_respuesta(payload: dict) -> tuple[str, str, int]:
 
 
 def _post_chat(mensajes: list, max_tokens: int, temperature: float):
+    base = (settings.ai_base_url or "").rstrip("/")
+    low = base.lower()
+    # http solo permitido para falso-IA local en pruebas; fuera de localhost exige https.
+    # Se permite http://x (tests unitarios con _cliente simulado) y localhost.
+    host = low.split("://", 1)[1].split("/", 1)[0].split(":", 1)[0] if "://" in low else ""
+    if low.startswith("https://"):
+        pass
+    elif low.startswith("http://") and host in ("127.0.0.1", "localhost", "x", "test", "fake"):
+        pass
+    else:
+        raise ValueError("AI_BASE_URL debe ser https://")
     cli = _cliente()
-    return cli.post(settings.ai_base_url.rstrip("/") + "/chat/completions",
+    return cli.post(base + "/chat/completions",
                     json={"model": settings.ai_model, "messages": mensajes,
                           "max_tokens": max_tokens, "temperature": temperature},
                     headers={"Authorization": f"Bearer {settings.ai_api_key}"})
@@ -192,7 +209,8 @@ def ask(conn, user: str, purpose: str, pregunta: str, datos: str = "", cifras: l
     try:
         r = _post_chat(mensajes, max_t, temperature)
         carga = r.json()
-    except Exception:
+    except Exception as e:
+        log.warning("IA no respondio: %s", e)
         conn.execute("INSERT INTO ai_usage_log (ts, username, purpose, model, prompt_sha256, input_chars, output_chars, masked_items, status, prompt_version, reasoning_tokens) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                      (datetime.now(timezone.utc).isoformat(), user, purpose, settings.ai_model, digesto, len(texto_peticion), 0, n1 + n2, "error", version, 0))
         conn.commit()
