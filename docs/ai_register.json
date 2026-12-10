@@ -4,7 +4,7 @@
     {
       "nombre": "branch-ai-assistant-redaccion",
       "proposito": "Redactar resúmenes y explicar cifras ya calculadas por SQL. Nunca calcula números ni ejecuta acciones.",
-      "modelo": "",
+      "modelo": "sensenova-6.8-flash-lite",
       "proveedor": "Configurable por .env (AI_BASE_URL, formato compatible con OpenAI). Solo modelos gratuitos o muy baratos.",
       "datos_que_usa": "Solo agregados sin PII (KPIs, conteos, textos de manuales en bloque DATOS no confiable).",
       "riesgo": "Medio: alucinación de cifras, fuga de datos, inyección de prompts. Controles en app/ai_gateway.py.",
