@@ -5,25 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ventas - Branch AI Assistant</title>
 <link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/tokens.css">
 <link rel="stylesheet" href="/static/css/theme.css">
 </head>
 <body>
-<div id="franja-prueba" hidden><strong>DATOS DE PRUEBA / TEST DATA</strong></div>
-<header class="barra">
-<button id="menu" aria-label="menu">☰</button>
-<nav><a href="/" data-i18n="app.inicio">Inicio</a> · <a href="/ventas" data-i18n="ventas.titulo">Ventas y cobranza</a> · <a href="/gastos" data-i18n="gastos.titulo">Gastos</a></nav>
-<span data-i18n="ui.filtros">Filtros</span>
-<select id="f-suc" aria-label="sucursal"></select>
-<input id="f-desde" type="month" value="2027-01" aria-label="desde">
-<input id="f-hasta" type="month" value="2027-12" aria-label="hasta">
-<span class="franja-vivo"><span id="punto" aria-hidden="true">●</span><span id="estado-vivo" data-i18n="vivo.conectando">Conectando…</span> <span id="hace"></span></span>
-<button id="tema" type="button">Claro/Oscuro</button>
-<button id="idioma" type="button">ES/EN</button>
-</header>
-<div style="display:flex">
-<aside class="lateral" id="lateral"><nav><a href="/resumen">Resumen</a><br><a href="/ventas">Ventas</a><br><a href="/gastos">Gastos</a></nav></aside>
-<main class="rejilla">
-<div data-chips class="c12"></div>
+<div id="app" data-menu="ventas" data-titulo="ventas.titulo" data-ruta="app.inicio,ventas.titulo" data-filtros="1"><div data-pagina>
 <div class="c12"><p id="sin-datos" class="vacio" data-i18n="ui.sin_datos" hidden>Sin datos para este filtro</p></div>
 <section class="c4" id="kpi-facturas_emitidas"></section>
 <section class="c4" id="kpi-ticket_promedio"></section>
@@ -34,11 +20,12 @@
 <section class="c6" id="p-top"></section>
 <section class="c6" id="p-dias"></section>
 <section class="c6" id="p-venc"></section>
-</main>
-</div>
+</div></div>
 <script src="/static/vendor/echarts.min.js"></script>
 <script src="/static/js/i18n.js" defer></script>
+<script src="/static/js/formato.js" defer></script>
 <script src="/static/js/ui.js" defer></script>
+<script src="/static/js/shell.js" defer></script>
 <script src="/static/js/ventas.js" defer></script>
 <script src="/static/js/chat.js" defer></script>
 <script src="/static/js/campana.js" defer></script>
