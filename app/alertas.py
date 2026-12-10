@@ -4,12 +4,15 @@ Cada regla dispara solo en transicion (el mes anterior no cumplia), asi no
 repite avisos de condiciones persistentes.
 """
 import json
+import logging
 import threading
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from app.config import settings
+
+log = logging.getLogger(__name__)
 
 REGLAS_PATH = Path(__file__).with_name("kpi_rules.json")
 
@@ -201,8 +204,8 @@ def arranca_planificador() -> None:
                     ejecutar_programados(conn)
                 finally:
                     conn.close()
-            except Exception:
-                pass
+            except Exception as e:
+                log.warning("planificador: %s", e)
             time.sleep(60)
 
     _hilo = threading.Thread(target=bucle, daemon=True)
@@ -222,8 +225,9 @@ def avisar_por_correo_si_toca(regla_id: str, novedad: dict) -> None:
     m.set_content(f"Regla {regla_id}: {novedad.get('mensaje')} (valor {novedad.get('valor')}, umbral {r.get('umbral')}, periodo {novedad.get('periodo')}). Texto fijo, sin contenido de IA.")
     try:
         with _s.SMTP(settings.smtp_host, settings.smtp_port, timeout=30) as cli:
-            cli.starttls()
+            import ssl
+            cli.starttls(context=ssl.create_default_context())
             cli.login(settings.smtp_user, settings.smtp_password)
             cli.send_message(m)
-    except Exception:
-        pass
+    except Exception as e:
+        log.warning("alerta por correo no enviada: %s", e)
