@@ -32,7 +32,10 @@ DB_TXT = ("lista", "listar", "muestra", "muéstrame", "dame", "busca", "buscar",
           "promedio", "top", "cuántos", "cuántas", "cuantos", "cuantas", "agrupad",
           "detalle", "consulta", "cuenta de", "cuenta con", "suma", "cuenta",
           "nombres", "resueltos", "resueltas", "mayor a", "operativos", "operativas",
-          "pagadas", "pagados", "pagada", "sin resolver", "asistencias", "asistencia",
+          "pagadas", "pagados", "pagada", "pago", "pagos", "pagado", "pagar", "pagamos",
+          "monto", "montos", "gasto", "gastos", "gastamos", "gasta", "gastado",
+          "costo", "costos", "consumo", "consumos",
+          "sin resolver", "asistencias", "asistencia",
           "próximos", "proximos", "sucursal", "sucursa")
 FUNCIONES = {"count", "sum", "avg", "min", "max"}
 
@@ -279,9 +282,14 @@ def _responde_manual(conn, ask, user: dict, pregunta: str, hits: list,
     """Redacta desde los trozos del manual y cita la fuente. Sin IA, devuelve el texto."""
     cuerpo = "\n\n".join(f"[{h['source']} — {h['title']}]\n{h['body']}" for h in hits)
     fuente = f"{hits[0]['source']}, {hits[0]['title'][:60]}"
+    # El sistema v2 ordena responder SOLO con SQL ante consultas de datos; en la
+    # ruta de manual eso filtraría SQL inventado (p. ej. tabla inexistente
+    # simulacion_servicios_basicos). Se refuerza prosa sin código.
+    sistema_manual = (sistema or "") + ("\nResponde en prosa clara citando el manual. "
+                                        "Nunca escribas SQL ni bloques de código.")
     try:
         r = ask(conn, user["username"], "chat", pregunta, cuerpo, cifras=[],
-                sistema=sistema, version=version)
+                sistema=sistema_manual, version=version)
         if r.get("desactivada") or apagada:
             return {"ruta": "manual", "texto": cuerpo[:2000], "sql": None,
                     "fuente": fuente, "version": version, "ia_apagada": True}
