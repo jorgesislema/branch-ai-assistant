@@ -1,6 +1,9 @@
 // Panel del auditor: hallazgos, seguimiento, muestreo y meses cerrados.
 (function () {
   window.__audStamp = 0;
+  function esc(v) {
+    return String(v ?? "").replace(/[&<>"'`=]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;", "`": "&#96;", "=": "&#61;"}[c]));
+  }
   async function carga() {
     const r = await (await fetch("/api/auditoria/hallazgos")).json();
     const c = await (await fetch("/api/auditoria/contadores")).json();
@@ -22,25 +25,20 @@
     cont.appendChild(det);
     hs.slice(0, 5).forEach((h) => {
       const d = document.createElement("details");
-      d.innerHTML = `<summary>${h.clave} — ${h.estado}</summary><pre>${JSON.stringify(h.filas.slice(0, 10), null, 1)}</pre>` +
-        `<button data-id="${h.id}" data-a="rev">${window.__t("auditoria.revisado")}</button> <button data-id="${h.id}" data-a="csv">${window.__t("auditoria.exportar_h")}</button>`;
+      const sum = document.createElement("summary");
+      sum.textContent = `${h.clave} — ${h.estado}`;
+      const pre = document.createElement("pre");
+      pre.textContent = JSON.stringify(h.filas.slice(0, 10), null, 1);
+      d.appendChild(sum);
+      d.appendChild(pre);
       det.appendChild(d);
     });
-    det.querySelectorAll("button").forEach((b) => b.addEventListener("click", async () => {
-      if (b.dataset.a === "rev") {
-        const csrf = window.__csrf || "";
-        await fetch(`/api/hallazgos/${b.dataset.id}/revision`, { method: "POST", headers: { "Content-Type": "application/json", "X-CSRF-Token": csrf }, body: JSON.stringify({ nota: "revisado en panel" }) });
-        carga();
-      } else {
-        window.location.href = "/api/auditoria/exportar";
-      }
-    }));
     const v = await (await fetch("/api/audit/verify")).json().catch(() => null);
     document.getElementById("bitacora").textContent = v ? (v.integra ? window.__t("auditoria.integra") : window.__t("auditoria.rota")) : "—";
-    muestra();
+    muestraFn();
     periodos();
   }
-  async function muestra() {
+  async function muestraFn() {
     const el = document.getElementById("p-muestra");
     const cuerpo = UI.panel(el, window.__t("auditoria.muestra"));
     cuerpo.innerHTML = `<input id="m-tabla" value="facturacion_clientes"> <input id="m-n" type="number" value="10"> <input id="m-sem" type="number" value="1"> <button id="m-go">${window.__t("auditoria.muestra")}</button><div id="m-out"></div>`;
@@ -54,7 +52,7 @@
     const el = document.getElementById("p-periodos");
     const cuerpo = UI.panel(el, window.__t("auditoria.meses"));
     const r = await (await fetch("/api/periodos")).json();
-    cuerpo.innerHTML = (r.cerrados || []).map((x) => `<div>${x.mes} · ${x.motivo || ""}</div>`).join("") || `<p class="vacio">${window.__t("ui.sin_datos")}</p>`;
+    cuerpo.innerHTML = (r.cerrados || []).map((x) => `<div>${esc(x.mes)} · ${esc(x.motivo || "")}</div>`).join("") || `<p class="vacio">${window.__t("ui.sin_datos")}</p>`;
   }
   document.addEventListener("DOMContentLoaded", async () => {
     await (window.__listo || Promise.resolve());
