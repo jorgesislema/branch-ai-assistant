@@ -1,6 +1,6 @@
 # Política de uso de celulares
 
-Versión 0.1 · 2026-12-03 · Aprueba: Gerencia General · Aplica a: todo el personal de todas las sucursales
+Versión 0.2 · 2026-12-04 · Aprueba: Gerencia General · Aplica a: todo el personal de todas las sucursales
 
 ## 1. Objetivo
 
@@ -37,7 +37,7 @@ El permiso se revisa cada 6 meses. Se retira al cambiar de cargo, al terminar la
 | Capa | Qué hace | Límite |
 | --- | --- | --- |
 | Política firmada | Cada empleado firma que la conoce | Depende de que se cumpla |
-| Control del sistema | Bloquea el ingreso desde teléfonos sin permiso y lo registra. Estado: **Planeado** (Tarea 04B) | Detecta el teléfono por el tipo de navegador, y eso **se puede falsear**. Es una barrera de aviso, no un control fuerte |
+| Control del sistema | Bloquea el ingreso desde teléfonos sin permiso y lo registra. Estado: **Hecho** — `app/auth_routes.py`; `tests/test_auth.py::test_celular_bloquea_y_registra` | Detecta el teléfono por el tipo de navegador, y eso **se puede falsear**. Es una barrera de aviso, no un control fuerte |
 | Red y gestión de dispositivos (MDM) | Red Wi-Fi separada para teléfonos; acceso al sistema solo desde equipos de la empresa | Requiere equipos y configuración de red |
 
 ## 6. Excepciones
@@ -63,3 +63,9 @@ El incumplimiento se trata según el reglamento interno de trabajo: primero un l
 | Firma del jefe directo | |
 | Aprobación de Gerencia | |
 | Activado en el sistema por / fecha | |
+
+## Cambios de esta versión
+
+| Fecha | Cambio |
+| --- | --- |
+| 2026-12-04 | Versión 0.2: control técnico del sistema verificado como Hecho con archivo y prueba; MDM, firmas y sanciones siguen en proceso. |
