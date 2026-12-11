@@ -105,7 +105,8 @@ def test_gastos_cifras_y_presupuesto(serv):
         pg = ctx.new_page()
         pg.goto(serv + "/gastos")
         espera(pg, "gastos_insumos")
-        assert "Sube el presupuesto" in pg.content()
+        pg.wait_for_selector("#p-pres:has-text('Sube el presupuesto')", timeout=30000)
+        assert "Sube el presupuesto" in pg.inner_text("#p-pres")
         api = ctx.request.get(serv + "/api/kpis", params={"ids": "gastos_insumos,gastos_servicios_basicos,gastos_mantenimiento", "desde": "2027-01-01", "hasta": "2027-12-31"}).json()
         for kid, k in api["kpis"].items():
             dom = pg.get_attribute(f"#kpi-{kid}", "data-valor")
@@ -135,7 +136,7 @@ def test_gastos_cifras_y_presupuesto(serv):
         assert f["estado"] in ("verde", "amarillo", "rojo")
         pg.reload()
         espera(pg, "gastos_insumos")
-        pg.wait_for_timeout(2000)
+        pg.wait_for_selector("text=insumos", timeout=30000)
         assert "insumos" in pg.content()
         ctx.close()
     finally:
