@@ -41,7 +41,7 @@ def test_nota_manual(tmp_path):
     f = hoy.isoformat()
     for i in (1, 2, 3):
         conn.execute("INSERT INTO empresas (id_empresa, nombre, identificacion_fiscal, pais, moneda, telefono, email, activa, creado_en, actualizado_en) VALUES (?,?,?,?,?,?,?,?,?,?)",
-                     (i, f"E{i}", 1000 + i, "Ecuador", "USD", "1", f"e{i}@x.com", 1, f, f))
+                     (i, f"E{i}", f"100000000000{i}", "Ecuador", "USD", "1", f"e{i}@x.com", 1, f, f))
     conn.commit()
     q = quality_score(conn, "empresas", hoy=hoy)
     assert q["partes"] == {"completitud": 100.0, "validez": 100.0, "unicidad": 100.0, "actualidad": 100.0}
@@ -60,16 +60,16 @@ def test_reglas_bajan_nota(tmp_path):
     db = tmp_path / "r.db"
     conn = connect(db)
     init_schema(conn)
-    conn.execute("INSERT INTO empresas VALUES (1,'E',1,'Ecuador','USD','1','e@x.com',1,'2026-12-01','2026-12-01')")
+    conn.execute("INSERT INTO empresas VALUES (1,'E','1000000000001','Ecuador','USD','1','e@x.com',1,'2026-12-01','2026-12-01')")
     conn.execute("INSERT INTO sucursales VALUES (1,1,'S','D','C','P','Ecuador','1','1','e@x.com','H',0,0,1,'2026-12-01','2026-12-01')")
     conn.execute("INSERT INTO servicios VALUES (1,'S','D','Soporte','hora',1.0,'USD',60,1,'2026-12-01','2026-12-01')")
     conn.execute("INSERT INTO empleados VALUES (8,1,'N',1234567890,'V','Ventas','2020-01-01',500.0,'Tiempo completo','e@x.com','1','Activo','2026-12-01')")
     base = {"id_sucursal": 1, "id_servicio": 1, "numero_factura": "001", "fecha_emision": "2026-12-01",
-            "fecha_vencimiento": "2026-12-31", "cliente_nombre": "C", "cliente_ruc": 1, "cantidad": 2,
+            "fecha_vencimiento": "2026-12-31", "cliente_nombre": "C", "cliente_ruc": "1000000000001", "cantidad": 2,
             "precio_unitario": 10.0, "subtotal": 20.0, "iva_porcentaje": 15, "iva": 3.0, "metodo_pago": "Efectivo",
             "vendedor_id": 8, "creado_en": "2026-12-01"}
-    conn.execute("INSERT INTO facturacion_clientes VALUES (1,1,1,'001','2026-12-01','2026-12-31','C',1,2,10.0,20.0,15,3.0,23.0,'Pagada','2026-12-06',5,'Efectivo',8,'2026-12-01')")
-    conn.execute("INSERT INTO facturacion_clientes VALUES (2,1,1,'002','2026-12-01','2026-12-31','C',1,2,10.0,20.0,15,3.0,99.0,'Pagada','2026-12-06',5,'Efectivo',8,'2026-12-01')")
+    conn.execute("INSERT INTO facturacion_clientes VALUES (1,1,1,'001','2026-12-01','2026-12-31','C','1000000000001',2,10.0,20.0,15,3.0,23.0,'Pagada','2026-12-06',5,'Efectivo',8,'2026-12-01')")
+    conn.execute("INSERT INTO facturacion_clientes VALUES (2,1,1,'002','2026-12-01','2026-12-31','C','1000000000001',2,10.0,20.0,15,3.0,99.0,'Pagada','2026-12-06',5,'Efectivo',8,'2026-12-01')")
     conn.commit()
     q = quality_score(conn, "facturacion_clientes", hoy=date(2026, 12, 4))
     assert q["partes"]["validez"] == 100.0  # celdas bien, la regla es aviso
