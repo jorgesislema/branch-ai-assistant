@@ -47,7 +47,7 @@ def repair(name, head, r):
     empties = [i for i, v in enumerate(r) if v == ""]
     if len(empties) >= extra:
         out = list(r)
-        for i in sorted(empties[-extra:], reverse=True) if False else sorted(empties[:extra], reverse=True):
+        for i in sorted(empties[:extra], reverse=True):
             del out[i]
         return out
     return None
@@ -277,10 +277,9 @@ def main():
                    ("eventos_mantenimiento", "fecha_inicio"), ("quejas_reclamos", "fecha_reclamo"),
                    ("asistencia_personal", "fecha")]:
         ms = sorted({r[col][:7] for _, r in data[t] if r[col]})
-        cover[t] = (ms[0], ms[-1], len(ms))
-    cover["servicios_basicos"] = (min(r["periodo"] for _, r in data["servicios_basicos"]),
-                                  max(r["periodo"] for _, r in data["servicios_basicos"]),
-                                  len({r["periodo"] for _, r in data["servicios_basicos"]}))
+        cover[t] = (ms[0], ms[-1], len(ms)) if ms else (None, None, 0)
+    sb_periodos = sorted({r["periodo"] for _, r in data["servicios_basicos"] if r.get("periodo")})
+    cover["servicios_basicos"] = (sb_periodos[0], sb_periodos[-1], len(sb_periodos)) if sb_periodos else (None, None, 0)
     # sucursales con facturas
     inv_by_branch = Counter(r["id_sucursal"] for _, r in F)
     no_sales = [s for s in ids["sucursales"] if inv_by_branch.get(s, 0) == 0]
