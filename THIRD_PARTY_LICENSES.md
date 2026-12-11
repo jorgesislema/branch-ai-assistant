@@ -15,6 +15,7 @@ instalada, licencia y enlace. Ninguna exige mas que conservar su aviso.
 | reportlab | 4.2.5 | BSD-3-Clause | https://github.com/Megapoid/reportlab |
 | matplotlib | 3.10.1 | PSF / Matplotlib (compatible BSD) | https://github.com/matplotlib/matplotlib |
 | httpx | 0.28.1 | BSD-3-Clause | https://github.com/encode/httpx |
+| cryptography | 51.0.1 | Apache-2.0 AND BSD-3-Clause | https://github.com/pyca/cryptography |
 | pytest | 9.1.1 | MIT | https://github.com/pytest-dev/pytest |
 | pytest-cov | 6.0.0 | MIT | https://github.com/pytest-dev/pytest-cov |
 | Apache ECharts | 5.5.1 | Apache-2.0 | https://github.com/apache/echarts |
