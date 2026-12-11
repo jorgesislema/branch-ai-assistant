@@ -55,12 +55,25 @@ DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 DATETIME = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}(:\d{2})?$")
 TIME = re.compile(r"^\d{2}:\d{2}$")
 
+# Nombres que casi siempre son documentos o codigos, nunca cantidades.
+ID_NOMBRES = ("cedula", "ruc", "identificacion", "telefono", "codigo", "numero", "serie")
 
-def infer(series: pd.Series) -> str:
+
+def infer(series: pd.Series, col: str = "") -> str:
     vals = [v for v in series if v != ""]
     if not vals:
         return "text"
     if all(re.fullmatch(r"-?\d+", v) for v in vals):
+        # Todo digitos: puede ser un documento (cedula, RUC) y no una cantidad.
+        # Es id_text si alguna fila tiene un cero inicial de verdad (largo>1 que
+        # empieza con 0; un simple 0/1 de activo/inactivo no cuenta), si el
+        # nombre lo sugiere, o si todos los valores tienen el mismo largo de
+        # 10 o mas (largos fijos de documentos).
+        largos = {len(v.lstrip("-")) for v in vals}
+        if (any(len(v) > 1 and v.startswith("0") for v in vals)
+                or any(k in col for k in ID_NOMBRES)
+                or (len(largos) == 1 and next(iter(largos)) >= 10)):
+            return "id_text"
         return "integer"
     if all(re.fullmatch(r"-?\d+(\.\d+)?", v) for v in vals):
         return "number"
@@ -93,7 +106,12 @@ def main() -> None:
         cols = []
         for c in df.columns:
             s = df[c].str.strip()
-            col = {"name": c, "type": infer(s), "required": bool((s != "").all())}
+            tipo = infer(s, c)
+            col = {"name": c, "type": tipo, "required": bool((s != "").all())}
+            if tipo == "id_text":
+                # largo fijo del documento (10 cedula, 13 RUC); con ceros a la
+                # izquierda si hiciera falta al migrar bases viejas
+                col["largo"] = int(max(len(v) for v in s if v != ""))
             if c == PK[name]:
                 col["primary_key"] = True
                 col["required"] = True
