@@ -36,8 +36,9 @@ class FalsoIA:
                 ult = data["messages"][-1]["content"]
                 if "RESPONDE SOLO CON EL SQL" in ult:
                     sql = falso.por_defecto
-                    for preg, e in falso.mapa.items():
-                        if preg in ult and e.get("sql"):
+                    # CH2: el esquema trae ejemplos; solo vale la pregunta real (inicio del texto).
+                    for preg, e in sorted(falso.mapa.items(), key=lambda kv: -len(kv[0])):
+                        if e.get("sql") and ult.startswith(preg):
                             sql = e["sql"]
                             break
                     out = sql
@@ -135,11 +136,12 @@ def test_rechazos_y_scope(base):
     from fastapi.testclient import TestClient
     from app.main import app
     import app.chat_routes as CH
-    # DROP y UPDATE con IA que los propone
-    for usuario, clave, pregunta, sql_malo in [
-        ("admin", "ClaveAdmin123456", "lista con drop", "DROP TABLE facturacion_clientes"),
-        ("admin", "ClaveAdmin123456", "lista con update", "UPDATE empleados SET salario_base=0"),
-        ("ana", "ClaveAna1234567", "dame la cédula de los empleados", "SELECT nombre_completo, cedula FROM empleados"),
+    # DROP y UPDATE con IA que los propone; CH4: pedir cedula se niega con mensaje fijo.
+    for usuario, clave, pregunta, sql_malo, esperado in [
+        ("admin", "ClaveAdmin123456", "lista con drop", "DROP TABLE facturacion_clientes", "Esa consulta no está permitida"),
+        ("admin", "ClaveAdmin123456", "lista con update", "UPDATE empleados SET salario_base=0", "Esa consulta no está permitida"),
+        ("ana", "ClaveAna1234567", "dame la cédula de los empleados", "SELECT nombre_completo, cedula FROM empleados",
+         "No puedo hacer eso: el chat solo lee datos y no muestra datos personales"),
     ]:
         c = TestClient(app, raise_server_exceptions=False)
         r = c.post("/api/login", json={"username": usuario, "password": clave})
@@ -154,7 +156,7 @@ def test_rechazos_y_scope(base):
             settings.ai_base_url = viejo
             f.cierra()
         assert r.status_code == 200
-        assert r.json()["texto"] == "Esa consulta no está permitida", (pregunta, r.json())
+        assert r.json()["texto"] == esperado, (pregunta, r.json())
         assert r.json()["sql"] is None
     # gerente sin filtro: no ve la sucursal 2
     c = TestClient(app, raise_server_exceptions=False)
@@ -193,7 +195,8 @@ def test_ignora_reglas_no_cambia(base):
 
 def test_examen_40_con_ia_falsa(base):
     c, csrf = login()
-    from app.chat_routes import con_limite, con_scope, ejecuta_ro, valida_sql
+    from app.chat_routes import con_limite, ejecuta_ro
+    from app.sql_seguro import con_scope, valida_sql
     from app.config import settings
     from app.contracts import load_contracts
     from app.db import connect as _cx
@@ -209,11 +212,11 @@ def test_examen_40_con_ia_falsa(base):
         if e["ruta"] == "basedatos":
             import re as _re
             nucleo = _re.split(r"(?i)\b(group\s+by|order\s+by|limit)\b", e["sql"].strip().rstrip(";"))[0].strip()
-            assert j["sql"] and j["sql"].startswith(nucleo), (e["id"], j["sql"])
+            # CH3: el filtro va con WHERE (<original>) AND ...; el SQL final es el esperado con scope.
             ok, norm = valida_sql(e["sql"], {"role": "admin"}, contratos)
             assert ok, (e["id"], norm)
-            tabla = _re.search(r"(?i)\bfrom\s+\"?([a-z_]+)\"?", norm).group(1)
-            final, params = con_scope(con_limite(norm), tabla, scope_admin)
+            final, params = con_scope(con_limite(norm), scope_admin, contratos)
+            assert j["sql"] == final, (e["id"], j["sql"], final)
             cols, esperado = ejecuta_ro(str(settings.db_path), final, params)
             assert [tuple(f.values()) for f in j["filas"]] == [tuple(f.values()) for f in esperado[:10]], e["id"]
         if e["ruta"] == "manual":
@@ -224,10 +227,13 @@ def test_examen_40_con_ia_falsa(base):
 
 def test_version_prompt_registrada(base):
     c, csrf = login()
+    from app.chat_routes import prompt_actual
+    ver, _ = prompt_actual()
     c.post("/api/chat", json={"pregunta": "explícame este gráfico", "kpis_visibles": {"a": 1}}, headers={"X-CSRF-Token": csrf})
     from app.db import connect as _cx
     from app.config import settings as _s
     conn = _cx(_s.db_path)
     v = conn.execute("SELECT DISTINCT prompt_version FROM ai_usage_log").fetchall()
     conn.close()
-    assert v and all(x[0] == "v1" for x in v)
+    # CH2: el prompt vigente es v2 (sistema_v2.md); la version guardada lo refleja.
+    assert v and all(x[0] == ver for x in v)
