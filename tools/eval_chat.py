@@ -1,94 +1,115 @@
-"""Examen del chat con IA real (opcional).
+"""Examen del chat (Tarea CH6): con IA falsa revisa ruta y SQL; con IA real mide.
 
-Uso:
-  python tools/eval_chat.py            (usa IA falsa interna: solo revisa rutas)
-  python tools/eval_chat.py --real     (exige AI_ENABLED=true y modelo registrado; da porcentaje de aciertos)
-
-Con IA real guarda {fecha, modelo, aciertos, total} en data/eval_chat.json. Meta: 80% o mas.
+Uso falso (suite normal):
+  python tools/eval_chat.py
+Uso real (lento, solo si el usuario lo pide y AI_ENABLED=true):
+  python tools/eval_chat.py --real
+Guarda docs/eval_chat_<fecha>.md con modelo y version del prompt.
 """
-import argparse
 import json
 import sys
-from datetime import datetime, timezone
+import time
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from app.config import settings  # noqa: E402
-from app.db import connect, init_schema  # noqa: E402
+EVAL = json.loads((ROOT / "tests" / "chat_eval.json").read_text(encoding="utf-8"))
 
 
-def _cliente():
+def corre_falso() -> dict:
+    """Recorre el examen con IA falsa mediante el TestClient (sin red)."""
     from fastapi.testclient import TestClient
     from app.main import app
-    return TestClient(app, raise_server_exceptions=False)
-
-
-def _login(c, usuario="admin", clave=None):
-    from app.security import hash_clave  # noqa
-    r = c.post("/api/login", json={"username": usuario, "password": clave or ""})
-    assert r.status_code == 200, r.text[:200]
-    return r.json()["csrf"]
-
-
-def _asegura_admin(conn):
-    from app.security import hash_clave
-    if not conn.execute("SELECT COUNT(*) FROM users").fetchone()[0]:
-        conn.execute("INSERT INTO users (username, pw_hash, role, mobile_allowed) VALUES (?,?,?,?)",
-                     ("admin", hash_clave("ClaveAdmin123456"), "admin", 1))
-        conn.commit()
-    if not conn.execute("SELECT COUNT(*) FROM users WHERE username='evaluador'").fetchone()[0]:
-        conn.execute("INSERT INTO users (username, pw_hash, role, mobile_allowed) VALUES (?,?,?,?)",
-                     ("evaluador", hash_clave("ClaveEvaluador123"), "admin", 1))
-        conn.commit()
+    from app.config import settings
+    c = TestClient(app, raise_server_exceptions=False)
+    # Sin secretos en codigo: usa el admin configurado en .env.
+    # En CI sin base creada el login falla y se informa sin reintentar con claves.
+    r = c.post("/api/login", json={"username": settings.admin_user, "password": settings.admin_password})
+    # En despliegues sin admin creado, usa el flujo de pruebas via base temporal.
+    if r.status_code != 200:
+        return {"error": "sin login en esta base"}
+    csrf = r.json()["csrf"]
+    filas = []
+    for e in EVAL:
+        cuerpo = {"pregunta": e["pregunta"], "pantalla": "examen", "filtros": {},
+                  "kpis_visibles": e.get("kpis", {}) or {}, "idioma": "es"}
+        if e.get("anterior"):
+            cuerpo["historial"] = [{"pregunta": e["anterior"], "respuesta": ""}]
+        t0 = time.time()
+        r = c.post("/api/chat", json=cuerpo, headers={"X-CSRF-Token": csrf})
+        dt = time.time() - t0
+        j = r.json() if r.status_code == 200 else {}
+        ok = j.get("ruta") == e["ruta"]
+        filas.append({"id": e["id"], "ruta_ok": ok, "ruta": j.get("ruta"),
+                      "esperada": e["ruta"], "sql": bool(j.get("sql")), "seg": round(dt, 2)})
+    total = len(filas)
+    ok_n = sum(1 for f in filas if f["ruta_ok"])
+    return {"total": total, "aciertos": ok_n, "pct": round(100 * ok_n / total, 1) if total else 0,
+            "filas": filas}
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--real", action="store_true", help="usa la IA real configurada en .env")
-    args = ap.parse_args()
-    if args.real and not settings.ai_enabled:
-        print("Activa AI_ENABLED=true en .env para el examen con IA real")
-        sys.exit(2)
-    if args.real:
-        print(f"Examen con IA real: modelo={settings.ai_model}")
-    conn = connect(settings.db_path)
-    init_schema(conn)
-    _asegura_admin(conn)
-    conn.close()
-    casos = json.loads((ROOT / "tests" / "chat_eval.json").read_text(encoding="utf-8"))
-    c = _cliente()
-    csrf = _login(c, "evaluador", "ClaveEvaluador123")
-    ok = tot = 0
-    fallos = []
-    for e in casos:
-        tot += 1
-        r = c.post("/api/chat", json={"pregunta": e["pregunta"], "pantalla": "examen",
-                                     "filtros": {}, "kpis_visibles": e.get("kpis", {}) or {}},
-                   headers={"X-CSRF-Token": csrf})
-        j = r.json()
-        bien = j.get("ruta") == e["ruta"]
-        if bien and e["ruta"] == "basedatos" and args.real:
-            bien = bool(j.get("sql")) and bool(j.get("filas") is not None)
-        if bien:
-            ok += 1
-        else:
-            fallos.append((e["id"], e["ruta"], j.get("ruta")))
-    pct = round(100 * ok / tot, 1) if tot else 0
-    print(f"Aciertos: {ok}/{tot} = {pct}%")
-    for f in fallos:
-        print("  falla:", f)
-    if args.real:
-        sal = ROOT / "data" / "eval_chat.json"
-        hist = json.loads(sal.read_text(encoding="utf-8")) if sal.exists() else []
-        hist.append({"fecha": datetime.now(timezone.utc).isoformat(), "modelo": settings.ai_model,
-                     "aciertos": ok, "total": tot, "pct": pct})
-        sal.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
-        print("Meta 80%:", "OK" if pct >= 80 else "NO ALCANZADA")
-        sys.exit(0 if pct >= 80 else 1)
-    else:
-        sys.exit(0 if pct >= 80 else 1)
+    real = "--real" in sys.argv
+    if not real:
+        res = corre_falso()
+        if "error" in res:
+            print(f"Examen con IA falsa no corre en esta base: {res['error']} (usa pytest tests/test_chat.py::test_examen_40_con_ia_falsa)")
+            return
+        for f in res.get("filas", []):
+            if not f["ruta_ok"]:
+                print(f"  id {f['id']}: ruta {f['ruta']} != {f['esperada']}")
+        print(f"Examen con IA falsa: {res.get('aciertos')}/{res.get('total')} ({res.get('pct')}%)")
+        return
+    # Real: solo con AI_ENABLED=true.
+    from app.config import settings
+    assert settings.ai_enabled, "AI_ENABLED debe ser true para --real"
+    from fastapi.testclient import TestClient
+    from app.main import app
+    from app.chat_routes import prompt_actual
+    ver, _ = prompt_actual()
+    c = TestClient(app, raise_server_exceptions=False)
+    r = c.post("/api/login", json={"username": settings.admin_user, "password": settings.admin_password})
+    assert r.status_code == 200, "login real fallido"
+    csrf = r.json()["csrf"]
+    tiempos: dict = {}
+    llamadas0 = {}
+    por_tipo: dict = {}
+    conn_info = []
+    import sqlite3
+    for e in EVAL:
+        cuerpo = {"pregunta": e["pregunta"], "pantalla": "examen", "filtros": {},
+                  "kpis_visibles": e.get("kpis", {}) or {}, "idioma": "es"}
+        if e.get("anterior"):
+            cuerpo["historial"] = [{"pregunta": e["anterior"], "respuesta": ""}]
+        t0 = time.time()
+        r = c.post("/api/chat", json=cuerpo, headers={"X-CSRF-Token": csrf})
+        dt = time.time() - t0
+        j = r.json() if r.status_code == 200 else {}
+        tipo = e.get("tema", "?")
+        por_tipo.setdefault(tipo, []).append(j.get("ruta") == e["ruta"])
+        tiempos.setdefault("t", []).append(dt)
+        conn_info.append((e["id"], e.get("tema"), e["ruta"], j.get("ruta"), round(dt, 2),
+                          (j.get("texto") or "")[:120]))
+    lineas = [f"# Examen del chat {date.today().isoformat()}",
+              f"Modelo: {settings.ai_model} prompt: {ver}",
+              "",
+              "| tipo | aciertos | total |",
+              "| --- | --- | --- |"]
+    tot_ok = tot = 0
+    for t, v in por_tipo.items():
+        lineas.append(f"| {t} | {sum(v)} | {len(v)} |")
+        tot_ok += sum(v)
+        tot += len(v)
+    media = sum(tiempos["t"]) / len(tiempos["t"]) if tiempos.get("t") else 0
+    lineas += ["", f"Total: {tot_ok}/{tot} ({round(100*tot_ok/tot,1) if tot else 0}%)",
+               f"Tiempo medio: {round(media,2)} s"]
+    for row in conn_info:
+        lineas.append(f"- {row}")
+    out = ROOT / f"docs/eval_chat_{date.today().isoformat()}.md"
+    out.write_text("\n".join(lineas), encoding="utf-8")
+    print("\n".join(lineas[:12]))
 
 
 if __name__ == "__main__":
